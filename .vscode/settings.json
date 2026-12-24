@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "BOB_FPS_V.2-FPS_Counter.slnx"
+    "dotnet.defaultSolution": "FPS_Counter.slnx"
 }

@@ -77,6 +77,7 @@ MeshRenderer:
   m_RendererPriority: 0
   m_Materials:
   - {fileID: -8348091590682046006}
+  - {fileID: -7984849669435546615}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -108,42 +109,39 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Optimized Bark Material
-  m_Shader: {fileID: 10604, guid: 0000000000000000f000000000000000, type: 0}
-  m_Parent: {fileID: 0}
+  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Parent: {fileID: 2100000, guid: b247a472180346c4984738cfbfcd5b18, type: 2}
   m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
+  m_ValidKeywords:
+  - _NORMALMAP
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses:
+  - MOTIONVECTORS
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
-    - _BumpSpecMap:
-        m_Texture: {fileID: 2800000, guid: e574ae65c2c518f4c89d836756887541, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _MainTex:
+    - _BumpMap:
         m_Texture: {fileID: 2800000, guid: 7bdc32857f629a346814f8a8baae77f9, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _TranslucencyMap:
-        m_Texture: {fileID: 2800000, guid: 7a9014c37804f484392a3e715972675a, type: 3}
+    - _MainTex:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Cutoff: 0.3
-    - _SquashAmount: 1
+    - _Cutoff: 0.227
     m_Colors:
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _BaseColor: {r: 0.8490566, g: 0.46456593, b: 0.043253757, a: 1}
+    - _Color: {r: 0.8490566, g: 0.46456593, b: 0.043253735, a: 1}
     - _SpecColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
-    - _TreeInstanceColor: {r: 1, g: 1, b: 1, a: 1}
-    - _TreeInstanceScale: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!21 &-7984849669435546615
@@ -154,49 +152,38 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Optimized Leaf Material
-  m_Shader: {fileID: 10605, guid: 0000000000000000f000000000000000, type: 0}
-  m_Parent: {fileID: 0}
+  m_Shader: {fileID: 4800000, guid: 933532a4fcc9baf4fa0491de14d08ed7, type: 3}
+  m_Parent: {fileID: 2100000, guid: 58546392cfdab5e4abaefd429e340cb6, type: 2}
   m_ModifiedSerializedProperties: 0
-  m_ValidKeywords: []
+  m_ValidKeywords:
+  - _NORMALMAP
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
-  stringTagMap: {}
-  disabledShaderPasses: []
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses:
+  - MOTIONVECTORS
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
-    - _BumpSpecMap:
-        m_Texture: {fileID: 2800000, guid: e574ae65c2c518f4c89d836756887541, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _MainTex:
+    - _BumpMap:
         m_Texture: {fileID: 2800000, guid: 7bdc32857f629a346814f8a8baae77f9, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
-    - _ShadowTex:
-        m_Texture: {fileID: 2800000, guid: de614fa5eddfc0545ac7cedb6616b100, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _TranslucencyMap:
-        m_Texture: {fileID: 2800000, guid: 7a9014c37804f484392a3e715972675a, type: 3}
+    - _MainTex:
+        m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Cutoff: 0.3
-    - _ShadowOffsetScale: 1
-    - _ShadowStrength: 0.8
-    - _SquashAmount: 1
-    - _TranslucencyViewDependency: 0.7
+    - _Cutoff: 0.462
     m_Colors:
-    - _Color: {r: 1, g: 1, b: 1, a: 1}
-    - _TranslucencyColor: {r: 0.73, g: 0.85, b: 0.40999997, a: 1}
-    - _TreeInstanceColor: {r: 1, g: 1, b: 1, a: 1}
-    - _TreeInstanceScale: {r: 1, g: 1, b: 1, a: 1}
+    - _BaseColor: {r: 0.02488693, g: 0.85660374, b: 0.024243355, a: 1}
+    - _Color: {r: 0.02488693, g: 0.85660374, b: 0.024243355, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &-5177587983880897593
@@ -211,12 +198,12 @@ MonoBehaviour:
   m_Script: {fileID: 12106, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: Tree Data
   m_EditorClassIdentifier: UnityEditor.dll::TreeEditor.TreeData
-  _uniqueID: 5
+  _uniqueID: 180
   materialHash: 31d6cfe0d16ae931b73c59d7e0c089c0-583008256
   root:
     _uniqueID: 1
-    seed: 1234
-    _internalSeed: 2727
+    seed: 6058609
+    _internalSeed: 13389526
     m_Hash: 
     distributionFrequency: 1
     distributionMode: 0
@@ -304,14 +291,14 @@ MonoBehaviour:
     lockFlags: 0
     nodeIDs: 02000000
     parentGroupID: -1
-    childGroupIDs: 03000000
+    childGroupIDs: 0300000042000000
     adaptiveLODQuality: 0.8
     shadowTextureQuality: 3
     enableWelding: 1
     enableAmbientOcclusion: 1
     enableMaterialOptimize: 1
     aoDensity: 1
-    rootSpread: 5
+    rootSpread: 4.3
     groundOffset: 0
     rootMatrix:
       e00: 1
@@ -332,8 +319,8 @@ MonoBehaviour:
       e33: 1
   branchGroups:
   - _uniqueID: 3
-    seed: 1234
-    _internalSeed: 2727
+    seed: 384100
+    _internalSeed: 6523370
     m_Hash: 
     distributionFrequency: 1
     distributionMode: 0
@@ -421,7 +408,7 @@ MonoBehaviour:
     lockFlags: 0
     nodeIDs: 04000000
     parentGroupID: 1
-    childGroupIDs: 
+    childGroupIDs: 95000000
     lodQualityMultiplier: 1
     geometryMode: 0
     materialBranch: {fileID: 0}
@@ -569,12 +556,444 @@ MonoBehaviour:
     frondRange: {x: 0.1, y: 1}
     frondRotation: 0
     frondCrease: 0
-  leafGroups: []
+  - _uniqueID: 66
+    seed: 1234
+    _internalSeed: 6060102
+    m_Hash: 
+    distributionFrequency: 1
+    distributionMode: 0
+    distributionCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionNodes: 5
+    distributionTwirl: 0
+    distributionPitch: 0
+    distributionPitchCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionScale: 1
+    distributionScaleCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0.3
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    showAnimationProps: 1
+    animationPrimary: 0.5
+    animationSecondary: 0
+    animationEdge: 1
+    visible: 1
+    lockFlags: 0
+    nodeIDs: 43000000
+    parentGroupID: 1
+    childGroupIDs: 44000000
+    lodQualityMultiplier: 1
+    geometryMode: 0
+    materialBranch: {fileID: 0}
+    materialBreak: {fileID: 0}
+    materialFrond: {fileID: 0}
+    height: {x: 10, y: 15}
+    radius: 0.5
+    radiusCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: -1
+        outSlope: -1
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: -1
+        outSlope: -1
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    radiusMode: 1
+    capSmoothing: 0
+    crinklyness: 0.1
+    crinkCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    seekBlend: 0
+    seekCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    noise: 0.1
+    noiseCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    noiseScaleU: 0.2
+    noiseScaleV: 0.1
+    flareSize: 0
+    flareHeight: 0.1
+    flareNoise: 0.3
+    weldHeight: 0.1
+    weldSpreadTop: 0
+    weldSpreadBottom: 0
+    breakingChance: 0
+    breakingSpot: {x: 0.4, y: 0.6}
+    frondCount: 1
+    frondWidth: 1
+    frondCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    frondRange: {x: 0.1, y: 1}
+    frondRotation: 0
+    frondCrease: 0
+  leafGroups:
+  - _uniqueID: 68
+    seed: 300419
+    _internalSeed: 6422116
+    m_Hash: 
+    distributionFrequency: 33
+    distributionMode: 0
+    distributionCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionNodes: 5
+    distributionTwirl: 0
+    distributionPitch: 0.029
+    distributionPitchCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionScale: 0.826
+    distributionScaleCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0.3
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    showAnimationProps: 1
+    animationPrimary: 0.5
+    animationSecondary: 0.5
+    animationEdge: 1
+    visible: 1
+    lockFlags: 0
+    nodeIDs: 45000000460000004700000048000000490000004a0000004b0000004c0000004d0000004e0000004f000000500000005100000052000000530000005400000055000000560000005700000058000000590000005a0000005b0000005c0000005d0000005e000000
+    parentGroupID: 66
+    childGroupIDs: 
+    geometryMode: 0
+    materialLeaf: {fileID: 0}
+    instanceMesh: {fileID: 0}
+    size: {x: 0.955583, y: 0.955583}
+    perpendicularAlign: 0
+    horizontalAlign: 0
+  - _uniqueID: 149
+    seed: 1234
+    _internalSeed: 6060102
+    m_Hash: 
+    distributionFrequency: 12
+    distributionMode: 0
+    distributionCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionNodes: 5
+    distributionTwirl: 0
+    distributionPitch: 0
+    distributionPitchCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    distributionScale: 1
+    distributionScaleCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 1
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0.3
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    showAnimationProps: 1
+    animationPrimary: 0.5
+    animationSecondary: 0.5
+    animationEdge: 1
+    visible: 1
+    lockFlags: 0
+    nodeIDs: 960000009700000098000000990000009a0000009b0000009c0000009d0000009e0000009f000000a0000000a1000000
+    parentGroupID: 3
+    childGroupIDs: 
+    geometryMode: 0
+    materialLeaf: {fileID: 0}
+    instanceMesh: {fileID: 0}
+    size: {x: 1, y: 1}
+    perpendicularAlign: 0
+    horizontalAlign: 0
   nodes:
   - spline:
       nodes: []
       tension: 0.5
-    seed: 3961
+    seed: 19448135
     animSeed: 0
     visible: 1
     triStart: 0
@@ -583,7 +1002,7 @@ MonoBehaviour:
     vertEnd: 0
     capRange: 0
     breakOffset: 1
-    size: 5
+    size: 4.3
     scale: 1
     offset: 0
     baseAngle: 0
@@ -617,93 +1036,68 @@ MonoBehaviour:
         normal: {x: 0, y: 0, z: 1}
         tangent: {x: 0, y: 1, z: 0}
         time: 0
-      - point: {x: -0.06821081, y: 0.98925984, z: 0.12927605}
-        rot: {x: 0.062532425, y: 0.00029901002, z: -0.004931399, w: 0.9980308}
-        normal: {x: 0, y: -0.1248219, z: 0.9921792}
-        tangent: {x: 0.009876993, y: 0.99213076, z: 0.12481581}
-        time: 0.066715024
-      - point: {x: 0.019693486, y: 1.978184, z: 0.24886703}
-        rot: {x: 0.017959693, y: 0.0010780959, z: -0.0353372, w: 0.9992136}
-        normal: {x: 0.0008796331, y: -0.03596792, z: 0.9993526}
-        tangent: {x: 0.07065757, y: 0.99685746, z: 0.035815924}
-        time: 0.13343005
-      - point: {x: 0.07258296, y: 2.9756193, z: 0.20064364}
-        rot: {x: 0.003932862, y: 0.0014850495, z: -0.013233232, w: 0.9999036}
-        normal: {x: 0.0028675718, y: -0.0079023475, z: 0.99996465}
-        tangent: {x: 0.026475683, y: 0.9996188, z: 0.007823691}
-        time: 0.20014508
-      - point: {x: 0.072543085, y: 3.9735794, z: 0.26448435}
-        rot: {x: 0.0066592684, y: 0.0012802843, z: 0.012649453, w: 0.999897}
-        normal: {x: 0.0027249975, y: -0.013283711, z: 0.99990803}
-        tangent: {x: -0.025278961, y: 0.9995913, z: 0.013348394}
-        time: 0.2668601
-      - point: {x: 0.022105657, y: 4.971614, z: 0.22729787}
-        rot: {x: -0.027515689, y: 0.001979648, z: 0.053853765, w: 0.9981677}
-        normal: {x: 0.0009889271, y: 0.055143304, z: 0.99847794}
-        tangent: {x: -0.10761923, y: 0.9926853, z: -0.054716803}
-        time: 0.33357513
-      - point: {x: -0.14230731, y: 5.9553704, z: 0.15524805}
-        rot: {x: -0.02848871, y: 0.0027295751, z: 0.08218061, w: 0.99620646}
-        normal: {x: 0.0007647872, y: 0.05721065, z: 0.9983619}
-        tangent: {x: -0.16389334, y: 0.9848695, z: -0.056311924}
-        time: 0.40029016
-      - point: {x: -0.30564016, y: 6.9411073, z: 0.11468807}
-        rot: {x: -0.024010643, y: 0.0027755902, z: 0.06834139, w: 0.99736917}
-        normal: {x: 0.0022513496, y: 0.048275046, z: 0.99883157}
-        tangent: {x: -0.13645615, y: 0.9895059, z: -0.047516752}
-        time: 0.46700516
-      - point: {x: -0.41511247, y: 7.933605, z: 0.060251866}
-        rot: {x: -0.015887443, y: 0.002660461, z: 0.025856156, w: 0.999536}
-        normal: {x: 0.00450867, y: 0.031897344, z: 0.999481}
-        tangent: {x: -0.05177255, y: 0.9981581, z: -0.03162158}
-        time: 0.5337202
-      - point: {x: -0.40898427, y: 8.933549, z: 0.05156767}
-        rot: {x: -0.03152512, y: 0.0016692866, z: 0.0070262053, w: 0.99947697}
-        normal: {x: 0.0028903147, y: 0.0630408, z: 0.99800676}
-        tangent: {x: -0.014150493, y: 0.9979136, z: -0.062993936}
-        time: 0.60043526
-      - point: {x: -0.44336584, y: 9.926075, z: -0.06552407}
-        rot: {x: -0.089410156, y: 0.0014749814, z: 0.009552734, w: 0.9959481}
-        normal: {x: 0.0012329891, y: 0.17812409, z: 0.9840073}
-        tangent: {x: -0.019291101, y: 0.98382914, z: -0.17806767}
-        time: 0.66715026
-      - point: {x: -0.4474889, y: 10.897251, z: -0.3038516}
-        rot: {x: -0.12451831, y: -0.0037386217, z: -0.029239347, w: 0.99177945}
-        normal: {x: -0.000133437, y: 0.24720798, z: 0.96896243}
-        tangent: {x: 0.05892924, y: 0.9672805, z: -0.24677077}
-        time: 0.73386526
-      - point: {x: -0.32574677, y: 11.856707, z: -0.55806315}
-        rot: {x: -0.14460535, y: -0.001953125, z: -0.02113897, w: 0.9892617}
-        normal: {x: 0.0022537718, y: 0.2861876, z: 0.95817095}
-        tangent: {x: 0.04238849, y: 0.95728487, z: -0.28602266}
-        time: 0.8005803
-      - point: {x: -0.36302197, y: 12.804819, z: -0.8738048}
-        rot: {x: -0.14044851, y: 0.0045033856, z: 0.024964796, w: 0.98976296}
-        normal: {x: 0.0019024905, y: 0.2782463, z: 0.96050787}
-        tangent: {x: -0.05068393, y: 0.95930195, z: -0.2777966}
-        time: 0.8672953
-      - point: {x: -0.4270262, y: 13.773637, z: -1.1131716}
-        rot: {x: -0.108110145, y: 0.0025106159, z: -0.0010139922, w: 0.9941353}
-        normal: {x: 0.005211346, y: 0.21494707, z: 0.9766118}
-        tangent: {x: 0.0014779901, y: 0.97662234, z: -0.21495728}
-        time: 0.9340103
-      - point: {x: -0.36080128, y: 14.742584, z: -1.3005964}
-        rot: {x: -0.095250204, y: -0.0006224389, z: -0.033589527, w: 0.99488634}
-        normal: {x: 0.0051712976, y: 0.18956788, z: 0.981854}
-        tangent: {x: 0.06695289, y: 0.9795983, z: -0.18948498}
+      - point: {x: 0.0987092, y: 0.9928046, z: 0.06779057}
+        rot: {x: 0.02651119, y: 0.0017133387, z: -0.06453665, w: 0.99756175}
+        normal: {x: 0, y: -0.05311473, z: 0.99858844}
+        tangent: {x: 0.12884963, y: 0.99026436, z: 0.052671976}
+        time: 0.09526994
+      - point: {x: 0.2575519, y: 1.9793963, z: 0.10528372}
+        rot: {x: 0.04798994, y: -0.00017263349, z: -0.054635976, w: 0.9973524}
+        normal: {x: -0.0055486984, y: -0.09570958, z: 0.9953939}
+        tangent: {x: 0.10896762, y: 0.98942375, z: 0.095742956}
+        time: 0.19053988
+      - point: {x: 0.3160028, y: 2.9658258, z: 0.2587127}
+        rot: {x: 0.05013569, y: -0.00054591504, z: -0.049169645, w: 0.9975312}
+        normal: {x: -0.0060179527, y: -0.099969976, z: 0.9949722}
+        tangent: {x: 0.09804207, y: 0.9901375, z: 0.100077204}
+        time: 0.28580981
+      - point: {x: 0.45320195, y: 3.9552875, z: 0.30499503}
+        rot: {x: -0.010548316, y: 0.0020823635, z: -0.08312522, w: 0.9964811}
+        normal: {x: 0.00589971, y: 0.02067628, z: 0.9997688}
+        tangent: {x: 0.16562155, y: 0.98595786, z: -0.021368}
+        time: 0.38107976
+      - point: {x: 0.6463521, y: 4.9324207, z: 0.21609202}
+        rot: {x: -0.05526322, y: 0.004077953, z: -0.11387598, w: 0.9919485}
+        normal: {x: 0.020677548, y: 0.10870769, z: 0.9938587}
+        tangent: {x: 0.22546747, y: 0.9679565, z: -0.11056545}
+        time: 0.47634968
+      - point: {x: 0.9037766, y: 5.8896537, z: 0.08404085}
+        rot: {x: -0.066219404, y: 0.005750276, z: -0.10768712, w: 0.9919604}
+        normal: {x: 0.025670003, y: 0.13013594, z: 0.99116385}
+        tangent: {x: 0.21288109, y: 0.96803695, z: -0.13261284}
+        time: 0.57161963
+      - point: {x: 1.071667, y: 6.8664603, z: -0.048855007}
+        rot: {x: -0.077864304, y: 0.008635989, z: -0.08717709, w: 0.9931076}
+        normal: {x: 0.030731667, y: 0.15314913, z: 0.98772514}
+        tangent: {x: 0.1718073, y: 0.9726746, z: -0.15616105}
+        time: 0.66688955
+      - point: {x: 1.2472926, y: 7.834445, z: -0.22819164}
+        rot: {x: -0.05630857, y: 0.008267505, z: -0.06078428, w: 0.9965272}
+        normal: {x: 0.02332233, y: 0.11122094, z: 0.993522}
+        tangent: {x: 0.120215826, y: 0.98626924, z: -0.11323102}
+        time: 0.7621595
+      - point: {x: 1.311164, y: 8.831331, z: -0.27443674}
+        rot: {x: -0.03553379, y: 0.008649783, z: -0.015405546, w: 0.9992124}
+        normal: {x: 0.018380575, y: 0.07074521, z: 0.99732506}
+        tangent: {x: 0.030172724, y: 0.99700004, z: -0.07127823}
+        time: 0.85742944
+      - point: {x: 1.305808, y: 10.320873, z: -0.41837776}
+        rot: {x: -0.048163816, y: 0.009648961, z: 0.001326023, w: 0.998792}
+        normal: {x: 0.019146727, y: 0.09623693, z: 0.9951743}
+        tangent: {x: -0.0035790901, y: 0.995357, z: -0.09618574}
         time: 1
       tension: 0.5
-    seed: 3961
+    seed: 12581979
     animSeed: 0
     visible: 1
     triStart: 0
-    triEnd: 140
+    triEnd: 88
     vertStart: 0
-    vertEnd: 88
+    vertEnd: 59
     capRange: 0
     breakOffset: 1
-    size: 0.49963757
-    scale: 0.99927515
+    size: 0.34988302
+    scale: 0.69976604
     offset: 0
     baseAngle: 0
     angle: 0
@@ -729,6 +1123,3903 @@ MonoBehaviour:
     parentID: 2
     groupID: 3
     _uniqueID: 4
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804468
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.086176686
+    offset: 0.6363636
+    baseAngle: 218.71176
+    angle: 218.71176
+    pitch: -44.475
+    rotation: {x: 0.057023223, y: 0.038246542, z: -0.0021861054, w: 0.9976376}
+    matrix:
+      e00: 0.10433975
+      e01: 0.2841173
+      e02: 0.953095
+      e03: -2.6370552
+      e10: -0.33684722
+      e11: 0.9117807
+      e12: -0.23492533
+      e13: 0.07857424
+      e20: -0.93576014
+      e21: -0.2965354
+      e22: 0.19083916
+      e23: -2.1587465
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 6
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804471
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.25335753
+    offset: 0.6969697
+    baseAngle: 327.4567
+    angle: 327.4567
+    pitch: -44.475
+    rotation: {x: 0.09110745, y: -0.5235254, z: 0.05642999, w: 0.8452433}
+    matrix:
+      e00: -0.6913054
+      e01: -0.23792057
+      e02: -0.6822687
+      e03: 3.0889094
+      e10: 0.01975716
+      e11: 0.93765754
+      e12: -0.3469985
+      e13: 0.2375626
+      e20: 0.72229254
+      e21: -0.2533617
+      e22: -0.64350706
+      e23: -2.073793
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 7
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804475
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.09027995
+    offset: 0.6666667
+    baseAngle: 209.9288
+    angle: 209.9288
+    pitch: -44.475
+    rotation: {x: -0.13885434, y: -0.64813805, z: -0.12181799, w: 0.7387807}
+    matrix:
+      e00: 0.96179664
+      e01: 0.14090885
+      e02: -0.2347161
+      e03: -3.084094
+      e10: -0.03883697
+      e11: 0.9189225
+      e12: 0.39252135
+      e13: 0.08296028
+      e20: 0.27099568
+      e21: -0.36841023
+      e22: 0.889289
+      e23: -1.81608
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 8
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804479
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.14552136
+    offset: 0.6363636
+    baseAngle: 170.39265
+    angle: 170.39265
+    pitch: -44.475
+    rotation: {x: 0.32171997, y: -0.6203377, z: 0.309461, w: 0.64491177}
+    matrix:
+      e00: 0.35426196
+      e01: -0.9272259
+      e02: 0.12145101
+      e03: -3.4980009
+      e10: -0.7300217
+      e11: -0.35537934
+      e12: -0.58375806
+      e13: -0.051715285
+      e20: 0.58443683
+      e21: 0.118141465
+      e22: -0.8027926
+      e23: 0.5864567
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 9
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804482
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.13469447
+    offset: 0.6060606
+    baseAngle: 180.29008
+    angle: 180.29008
+    pitch: -44.475
+    rotation: {x: 0.6250861, y: -0.001190121, z: 0.000953077, w: 0.7805542}
+    matrix:
+      e00: 0.71506286
+      e01: 0.38450566
+      e02: 0.583815
+      e03: -3.1966527
+      e10: 0.69897735
+      e11: -0.38043523
+      e12: -0.6055571
+      e13: -0.051242523
+      e20: -0.010736333
+      e21: 0.84108484
+      e22: -0.54079586
+      e23: 0.09684277
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 10
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804486
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.26076275
+    offset: 0.5151515
+    baseAngle: 297.98892
+    angle: 297.98892
+    pitch: -44.475
+    rotation: {x: -0.13385795, y: -0.55014306, z: -0.08987653, w: 0.8193576}
+    matrix:
+      e00: -0.935398
+      e01: -0.34524745
+      e02: 0.076383255
+      e03: 1.2058111
+      e10: -0.3021571
+      e11: 0.6682479
+      e12: -0.679813
+      e13: 0.17425415
+      e20: 0.1836609
+      e21: -0.65897566
+      e22: -0.72939676
+      e23: -2.6100926
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 11
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804490
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.04489683
+    offset: 0.74747473
+    baseAngle: 114.562225
+    angle: 114.562225
+    pitch: -44.475
+    rotation: {x: -0.37757504, y: -0.4640225, z: -0.22807561, w: 0.7681808}
+    matrix:
+      e00: -0.5332269
+      e01: -0.7814858
+      e02: -0.3239578
+      e03: -1.7004983
+      e10: -0.60742974
+      e11: 0.08715196
+      e12: 0.789578
+      e13: 0.0039128466
+      e20: -0.5888105
+      e21: 0.61780596
+      e22: -0.5211694
+      e23: 3.6716585
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 12
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804494
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.081688985
+    offset: 0.959596
+    baseAngle: 305.28482
+    angle: 305.28482
+    pitch: -44.475
+    rotation: {x: 0.4856209, y: -0.50831205, z: 0.44487745, w: 0.554865}
+    matrix:
+      e00: -0.92745954
+      e01: 0.17750679
+      e02: 0.3291047
+      e03: 2.9855604
+      e10: -0.36477858
+      e11: -0.62296855
+      e12: -0.6919874
+      e13: -0.05088967
+      e20: 0.082189575
+      e21: -0.7618408
+      e22: 0.64252883
+      e23: -4.2607718
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 13
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804497
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.21559338
+    offset: 0.34343433
+    baseAngle: 97.07718
+    angle: 97.07718
+    pitch: -44.475
+    rotation: {x: -0.584234, y: -0.11201713, z: -0.08184206, w: 0.79964036}
+    matrix:
+      e00: -0.9561936
+      e01: -0.23199679
+      e02: -0.17852499
+      e03: -0.27681595
+      e10: -0.24093844
+      e11: 0.27734625
+      e12: 0.9300686
+      e13: 0.059794016
+      e20: -0.16625972
+      e21: 0.93233925
+      e22: -0.32109368
+      e23: 2.027789
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 14
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804501
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.3485653
+    offset: 0.47474748
+    baseAngle: 331.92435
+    angle: 331.92435
+    pitch: -44.475
+    rotation: {x: -0.09244285, y: -0.54669577, z: -0.060890604, w: 0.8299822}
+    matrix:
+      e00: -0.6584138
+      e01: 0.15017459
+      e02: -0.7375223
+      e03: 2.297556
+      e10: -0.043085296
+      e11: 0.9707655
+      e12: 0.23613161
+      e13: 0.33837518
+      e20: 0.7514221
+      e21: 0.18724866
+      e22: -0.632695
+      e23: -1.1323361
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 15
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804505
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.10686062
+    offset: 0.9292929
+    baseAngle: 99.16497
+    angle: 99.16497
+    pitch: -44.475
+    rotation: {x: 0.28575602, y: 0.49532068, z: -0.17667985, w: 0.8011149}
+    matrix:
+      e00: -0.30409163
+      e01: -0.8096013
+      e02: -0.50206995
+      e03: -0.87987787
+      e10: -0.07384248
+      e11: 0.5454747
+      e12: -0.8348681
+      e13: 0.058289766
+      e20: 0.9497766
+      e21: -0.21680228
+      e22: -0.2256572
+      e23: 4.8942537
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 16
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804509
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.18887682
+    offset: 0.68686867
+    baseAngle: 148.59718
+    angle: 148.59718
+    pitch: -44.475
+    rotation: {x: 0.029626207, y: 0.3776677, z: -0.012090992, w: 0.92538816}
+    matrix:
+      e00: 0.2940904
+      e01: -0.9157157
+      e02: 0.27381653
+      e03: -3.3153095
+      e10: 0.63117117
+      e11: -0.029063074
+      e12: -0.775099
+      e13: -0.005489341
+      e20: 0.71772826
+      e21: 0.40077418
+      e22: 0.5694261
+      e23: 1.9940087
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 17
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804512
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.15867735
+    offset: 0.82828283
+    baseAngle: 211.6427
+    angle: 211.6427
+    pitch: -44.475
+    rotation: {x: 0.4354122, y: -0.34632957, z: 0.18621095, w: 0.8098133}
+    matrix:
+      e00: 0.9190917
+      e01: 0.36334988
+      e02: 0.15246943
+      e03: -3.7219336
+      e10: -0.09817344
+      e11: 0.58588403
+      e12: -0.8044265
+      e13: 0.09296653
+      e20: -0.3816176
+      e21: 0.72437334
+      e22: 0.5741525
+      e23: -2.2141616
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 18
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804516
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.083123885
+    offset: 0.90909094
+    baseAngle: 279.77866
+    angle: 279.77866
+    pitch: -44.475
+    rotation: {x: -0.19976732, y: -0.16849954, z: -0.034895457, w: 0.96461564}
+    matrix:
+      e00: -0.989429
+      e01: -0.13665047
+      e02: -0.048547044
+      e03: 0.81623596
+      e10: -0.01829269
+      e11: 0.44969818
+      e12: -0.8929932
+      e13: 0.037380658
+      e20: 0.1438595
+      e21: -0.88266534
+      e22: -0.4474441
+      e23: -4.8753033
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 19
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804520
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.28338903
+    offset: 0.09090909
+    baseAngle: 54.672523
+    angle: 54.672523
+    pitch: -44.475
+    rotation: {x: 0.40730408, y: 0.34868708, z: -0.17184936, w: 0.8264312}
+    matrix:
+      e00: -0.41305858
+      e01: 0.5433621
+      e02: -0.7308488
+      e03: 0.4357478
+      e10: 0.9089317
+      e11: 0.29601377
+      e12: -0.29363048
+      e13: 0.083887056
+      e20: 0.056793623
+      e21: -0.78557837
+      e22: -0.61615014
+      e23: 0.17492224
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 20
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804524
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.40841362
+    offset: 0.04040404
+    baseAngle: 149.71693
+    angle: 149.71693
+    pitch: -44.475
+    rotation: {x: 0.1878047, y: -0.6769078, z: 0.18497942, w: 0.6872465}
+    matrix:
+      e00: -0.029018942
+      e01: -0.9901429
+      e02: 0.13702123
+      e03: -0.59140193
+      e10: -0.9992474
+      e11: 0.032263465
+      e12: 0.021516731
+      e13: 0.013176839
+      e20: -0.025725467
+      e21: -0.13629356
+      e22: -0.99033415
+      e23: 0.05354397
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 21
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804527
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.16967222
+    offset: 0.7676768
+    baseAngle: 193.68924
+    angle: 193.68924
+    pitch: -44.475
+    rotation: {x: 0.39744255, y: 0.5360688, z: -0.31589845, w: 0.67444634}
+    matrix:
+      e00: -0.5586659
+      e01: 0.577826
+      e02: 0.59498745
+      e03: -3.8998213
+      e10: 0.2920657
+      e11: 0.8084854
+      e12: -0.51092964
+      e13: 0.13717751
+      e20: -0.7762671
+      e21: -0.11166354
+      e22: -0.6204362
+      e23: -0.99272424
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 22
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804531
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.31471306
+    offset: 0.3030303
+    baseAngle: 316.15176
+    angle: 316.15176
+    pitch: -44.475
+    rotation: {x: -0.30405894, y: 0.07518728, z: 0.024080409, w: 0.94937617}
+    matrix:
+      e00: 0.18664609
+      e01: 0.36565503
+      e02: -0.911844
+      e03: 1.286443
+      e10: 0.5165146
+      e11: 0.7529988
+      e12: 0.40768284
+      e13: 0.23697856
+      e20: 0.8356888
+      e21: -0.5470732
+      e22: -0.048321906
+      e23: -1.2973663
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 23
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804535
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.09841263
+    offset: 0.7777778
+    baseAngle: 139.89594
+    angle: 139.89594
+    pitch: -44.475
+    rotation: {x: -0.05507716, y: -0.37573662, z: -0.02237685, w: 0.9248177}
+    matrix:
+      e00: -0.019664334
+      e01: -0.9414976
+      e02: -0.33644545
+      e03: -3.2813373
+      e10: -0.916988
+      e11: 0.15108517
+      e12: -0.36919641
+      e13: 0.014868689
+      e20: 0.3984294
+      e21: 0.30125657
+      e22: -0.86631304
+      e23: 2.7151537
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 24
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804539
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.3485982
+    offset: 0.14141414
+    baseAngle: 298.27216
+    angle: 298.27216
+    pitch: -44.475
+    rotation: {x: 0.5782399, y: -0.037814077, z: 0.026843863, w: 0.8145478}
+    matrix:
+      e00: -0.58653176
+      e01: -0.8089833
+      e02: 0.03907018
+      e03: 0.077014685
+      e10: 0.6223285
+      e11: -0.48102582
+      e12: -0.61751217
+      e13: -0.16768473
+      e20: 0.5183508
+      e21: -0.33787602
+      e22: 0.78559023
+      e23: -0.7853416
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 25
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804542
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.15928397
+    offset: 0.6060606
+    baseAngle: 9.67887
+    angle: 9.67887
+    pitch: -44.475
+    rotation: {x: 0.5197014, y: -0.24117355, z: 0.15576482, w: 0.8046633}
+    matrix:
+      e00: 0.38856736
+      e01: -0.32014945
+      e02: -0.8640137
+      e03: 3.15125
+      e10: -0.92081577
+      e11: -0.16888079
+      e12: -0.35153598
+      e13: -0.026900003
+      e20: -0.03337123
+      e21: 0.9321929
+      e22: -0.3604203
+      e23: 0.6946377
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 26
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804546
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.17155515
+    offset: 0.4040404
+    baseAngle: 61.78793
+    angle: 61.78793
+    pitch: -44.475
+    rotation: {x: 0.31000122, y: 0.6023923, z: -0.27349234, w: 0.6828065}
+    matrix:
+      e00: -0.35093442
+      e01: 0.1721989
+      e02: -0.9204307
+      e03: 1.0533264
+      e10: 0.51509386
+      e11: 0.85637
+      e12: -0.036176648
+      e13: 0.14691468
+      e20: 0.7819997
+      e21: -0.4868038
+      e22: -0.38922828
+      e23: 1.8248712
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 27
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804550
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.20377745
+    offset: 0.01010101
+    baseAngle: 104.53127
+    angle: 104.53127
+    pitch: -44.475
+    rotation: {x: -0.16459762, y: 0.20932242, z: 0.0357692, w: 0.9632301}
+    matrix:
+      e00: -0.6989604
+      e01: -0.27132815
+      e02: -0.66169125
+      e03: -0.06887509
+      e10: -0.3553904
+      e11: 0.9346848
+      e12: -0.007862413
+      e13: 0.19046769
+      e20: 0.62060606
+      e21: 0.22966316
+      e22: -0.74973524
+      e23: 0.09920965
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 28
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804554
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.23805547
+    offset: 0.4040404
+    baseAngle: 285.2706
+    angle: 285.2706
+    pitch: -44.475
+    rotation: {x: -0.3478124, y: -0.17730488, z: -0.06716325, w: 0.9181931}
+    matrix:
+      e00: -0.9664237
+      e01: -0.06399593
+      e02: -0.24885616
+      e03: 0.55515224
+      e10: 0.11616413
+      e11: 0.75505465
+      e12: -0.64528906
+      e13: 0.17974488
+      e20: 0.22919604
+      e21: -0.65253097
+      e22: -0.7222689
+      e23: -2.2445314
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 29
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804557
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.24540648
+    offset: 0.2020202
+    baseAngle: 292.11456
+    angle: 292.11456
+    pitch: -44.475
+    rotation: {x: -0.40009192, y: 0.17463708, z: 0.07795491, w: 0.8962987}
+    matrix:
+      e00: -0.38311878
+      e01: 0.4730143
+      e02: -0.7933961
+      e03: 0.5237221
+      e10: 0.8472207
+      e11: 0.52216053
+      e12: -0.0978033
+      e13: 0.12814158
+      e20: 0.36801776
+      e21: -0.70965195
+      e22: -0.600797
+      e23: -1.1773211
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 30
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804561
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.24394953
+    offset: 0.4848485
+    baseAngle: 193.92386
+    angle: 193.92386
+    pitch: -44.475
+    rotation: {x: -0.30044642, y: 0.4191814, z: 0.149283, w: 0.84364295}
+    matrix:
+      e00: -0.18978548
+      e01: -0.7854096
+      e02: 0.589163
+      e03: -2.7140267
+      e10: 0.44716012
+      e11: 0.4650782
+      e12: 0.7640353
+      e13: 0.11345561
+      e20: -0.87408763
+      e21: 0.4084531
+      e22: 0.26293877
+      e23: -0.5257099
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 31
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804565
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.32395044
+    offset: 0.5050505
+    baseAngle: 138.70134
+    angle: 138.70134
+    pitch: -44.475
+    rotation: {x: 0.57961714, y: 0.37526417, z: -0.3409548, w: 0.63794243}
+    matrix:
+      e00: 0.21569239
+      e01: -0.09020282
+      e02: 0.97228587
+      e03: -2.062988
+      e10: 0.5777713
+      e11: -0.7909219
+      e12: -0.2015501
+      e13: -0.2562195
+      e20: 0.78718275
+      e21: 0.60523176
+      e22: -0.11847937
+      e23: 1.9826888
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 32
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804569
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.17870034
+    offset: 0.3030303
+    baseAngle: 230.78557
+    angle: 230.78557
+    pitch: -44.475
+    rotation: {x: 0.67162126, y: 0.00045303942, z: -0.00041068057, w: 0.7408944}
+    matrix:
+      e00: -0.17806219
+      e01: 0.9649324
+      e02: -0.19287142
+      e03: -0.85445225
+      e10: -0.63185114
+      e11: -0.26237658
+      e12: -0.7293302
+      e13: -0.046886783
+      e20: -0.75435936
+      e21: -0.00800018
+      e22: 0.65641296
+      e23: -1.2598687
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 33
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804572
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.16932036
+    offset: 0.46464646
+    baseAngle: 217.67175
+    angle: 217.67175
+    pitch: -44.475
+    rotation: {x: 0.2809399, y: 0.12590876, z: -0.037207004, w: 0.9507026}
+    matrix:
+      e00: -0.05162623
+      e01: 0.67026836
+      e02: 0.7403209
+      e03: -1.8578067
+      e10: -0.27795506
+      e11: 0.7023739
+      e12: -0.65529513
+      e13: 0.118926205
+      e20: -0.9592058
+      e21: -0.23960635
+      e22: 0.15004349
+      e23: -1.5626097
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 34
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804576
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.3096781
+    offset: 0.1010101
+    baseAngle: 262.2543
+    angle: 262.2543
+    pitch: -44.475
+    rotation: {x: 0.12338169, y: -0.1381358, z: 0.017346209, w: 0.9825449}
+    matrix:
+      e00: -0.8493893
+      e01: 0.24004643
+      e02: 0.47001624
+      e03: 0.0013671202
+      e10: -0.51426953
+      e11: -0.17633139
+      e12: -0.83930564
+      e13: -0.05460597
+      e20: -0.11859368
+      e21: -0.9546123
+      e22: 0.27322263
+      e23: -0.8320968
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 35
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804580
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.17231832
+    offset: 0.34343433
+    baseAngle: 217.49026
+    angle: 217.49026
+    pitch: -44.475
+    rotation: {x: 0.11726584, y: 0.6762619, z: -0.11031812, w: 0.7188522}
+    matrix:
+      e00: -0.9498485
+      e01: 0.23542209
+      e02: 0.2058247
+      e03: -1.4200343
+      e10: 0.06908872
+      e11: 0.7999209
+      e12: -0.5961152
+      e13: 0.13784103
+      e20: -0.30498213
+      e21: -0.551999
+      e22: -0.7760687
+      e23: -1.2154843
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 36
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804584
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.19285208
+    offset: 0.121212125
+    baseAngle: 138.455
+    angle: 138.455
+    pitch: -44.475
+    rotation: {x: 0.33463076, y: 0.5417099, z: -0.24831617, w: 0.73000807}
+    matrix:
+      e00: 0.21078163
+      e01: -0.6062297
+      e02: 0.76684856
+      e03: -0.60316867
+      e10: 0.7296177
+      e11: -0.42450985
+      e12: -0.536143
+      e13: -0.081867605
+      e20: 0.6505605
+      e21: 0.67251545
+      e22: 0.3528371
+      e23: 0.5605803
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 37
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804587
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.13013494
+    offset: 0.94949496
+    baseAngle: 103.23922
+    angle: 103.23922
+    pitch: -44.475
+    rotation: {x: -0.39829883, y: 0.1152663, z: 0.050529845, w: 0.9085805}
+    matrix:
+      e00: -0.8078232
+      e01: -0.0052618408
+      e02: -0.5894014
+      e03: -1.1662204
+      e10: -0.3773092
+      e11: 0.7728514
+      e12: 0.51023364
+      e13: 0.10057497
+      e20: 0.45283502
+      e21: 0.6345651
+      e22: -0.6263126
+      e23: 5.0366106
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 38
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804591
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.22047915
+    offset: 0.11111111
+    baseAngle: 121.24659
+    angle: 121.24659
+    pitch: -44.475
+    rotation: {x: 0.46342516, y: 0.42609158, z: -0.27120015, w: 0.7281027}
+    matrix:
+      e00: 0.046533994
+      e01: -0.82798207
+      e02: 0.5588201
+      e03: -0.49148086
+      e10: 0.10691003
+      e11: -0.55208474
+      e12: -0.8269052
+      e13: -0.121723175
+      e20: 0.99317884
+      e21: 0.09822276
+      e22: 0.06282872
+      e23: 0.530822
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 39
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804595
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.44134656
+    offset: 0.3838384
+    baseAngle: 52.59928
+    angle: 52.59928
+    pitch: -44.475
+    rotation: {x: 0.4022418, y: 0.010454975, z: -0.004593775, w: 0.91546226}
+    matrix:
+      e00: -0.23985595
+      e01: 0.8311108
+      e02: -0.50172085
+      e03: 1.6164275
+      e10: 0.6701887
+      e11: -0.23214646
+      e12: -0.70495033
+      e13: -0.10245704
+      e20: -0.70236474
+      e21: -0.5053342
+      e22: -0.5013192
+      e23: 1.4113647
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 40
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804599
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.12199145
+    offset: 0.8787879
+    baseAngle: 70.28775
+    angle: 70.28775
+    pitch: -44.475
+    rotation: {x: -0.52098775, y: 0.413311, z: 0.31884745, w: 0.6753385}
+    matrix:
+      e00: -0.5577309
+      e01: 0.6919304
+      e02: 0.45844093
+      e03: 1.6731788
+      e10: 0.47238562
+      e11: -0.18954007
+      e12: 0.86077076
+      e13: -0.023122268
+      e20: 0.68248636
+      e21: 0.6966395
+      e22: -0.22114573
+      e23: 4.519256
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 41
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804602
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.22030787
+    offset: 0.4949495
+    baseAngle: 138.81317
+    angle: 138.81317
+    pitch: -44.475
+    rotation: {x: 0.29411894, y: 0.033351775, z: -0.010270198, w: 0.95513153}
+    matrix:
+      e00: 0.12338918
+      e01: -0.9070951
+      e02: 0.4024342
+      e03: -2.1963453
+      e10: -0.35732204
+      e11: -0.41894343
+      e12: -0.8347498
+      e13: -0.09229653
+      e20: 0.9257947
+      e21: -0.04079958
+      e22: -0.3758182
+      e23: 1.7380091
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 42
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804606
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.22587167
+    offset: 0.5252525
+    baseAngle: 145.04128
+    angle: 145.04128
+    pitch: -44.475
+    rotation: {x: 0.42338106, y: 0.5385062, z: -0.3599524, w: 0.6333986}
+    matrix:
+      e00: 0.14840442
+      e01: -0.12904967
+      e02: 0.9804704
+      e03: -2.336514
+      e10: 0.9264466
+      e11: -0.3286775
+      e12: -0.18348785
+      e13: -0.07423893
+      e20: 0.34593767
+      e21: 0.935584
+      e22: 0.070780545
+      e23: 1.8244805
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 43
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804610
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.06508434
+    offset: 0.8989899
+    baseAngle: 170.19794
+    angle: 170.19794
+    pitch: -44.475
+    rotation: {x: -0.13376924, y: 0.29762825, z: 0.042160902, w: 0.9443229}
+    matrix:
+      e00: 0.37072423
+      e01: -0.81406075
+      e02: 0.44706652
+      e03: -4.8012257
+      e10: 0.9285492
+      e11: 0.31504777
+      e12: -0.19631924
+      e13: 0.020504676
+      e20: 0.018968543
+      e21: 0.48790362
+      e22: 0.87269133
+      e23: 0.85209537
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 44
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804614
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.11694884
+    offset: 0.94949496
+    baseAngle: 71.233734
+    angle: 71.233734
+    pitch: -44.475
+    rotation: {x: -0.06675893, y: 0.17540686, z: 0.011922704, w: 0.9821576}
+    matrix:
+      e00: -0.80302304
+      e01: 0.59477264
+      e02: 0.037409563
+      e03: 1.7068255
+      e10: 0.5953394
+      e11: 0.79778475
+      e12: 0.09544889
+      e13: 0.0933
+      e20: 0.026925636
+      e21: 0.09891905
+      e22: -0.99473107
+      e23: 4.830309
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 45
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804617
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.1151972
+    offset: 0.8888889
+    baseAngle: 58.713474
+    angle: 58.713474
+    pitch: -44.475
+    rotation: {x: 0.2370767, y: -0.19856486, z: 0.04956896, w: 0.94968915}
+    matrix:
+      e00: -0.27117682
+      e01: 0.9623808
+      e02: -0.0169119
+      e03: 2.5851264
+      e10: 0.42661485
+      e11: 0.10442293
+      e12: -0.898385
+      e13: 0.012029229
+      e20: -0.86282253
+      e21: -0.25083613
+      e22: -0.4388829
+      e23: 4.0427084
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 46
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804621
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.15225837
+    offset: 0.4949495
+    baseAngle: 180.47093
+    angle: 180.47093
+    pitch: -44.475
+    rotation: {x: 0.56629336, y: -0.39951256, z: 0.36336398, w: 0.62263}
+    matrix:
+      e00: 0.7592163
+      e01: -0.48050085
+      e02: 0.4389868
+      e03: -2.7259998
+      e10: -0.15960275
+      e11: -0.7913522
+      e12: -0.59015983
+      e13: -0.12048999
+      e20: 0.6309655
+      e21: 0.3779955
+      e22: -0.67749673
+      e23: 0.035747923
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 47
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804625
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.3059925
+    offset: 0.5151515
+    baseAngle: 121.17556
+    angle: 121.17556
+    pitch: -44.475
+    rotation: {x: 0.4823436, y: -0.14808108, z: 0.0831148, w: 0.8593652}
+    matrix:
+      e00: -0.5002184
+      e01: -0.5586654
+      e02: 0.6615694
+      e03: -1.6003224
+      e10: -0.8191557
+      e11: 0.057679575
+      e12: -0.5706631
+      e13: 0.017649518
+      e20: 0.2806507
+      e21: -0.82738453
+      e22: -0.48648658
+      e23: 2.1092784
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 48
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804629
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.1386603
+    offset: 0.35353535
+    baseAngle: 239.67621
+    angle: 239.67621
+    pitch: -44.475
+    rotation: {x: 0.08926521, y: -0.47205338, z: 0.048118163, w: 0.875718}
+    matrix:
+      e00: 0.45009458
+      e01: 0.4700608
+      e02: 0.7592485
+      e03: -0.89155513
+      e10: -0.8354352
+      e11: 0.52194214
+      e12: 0.17211774
+      e13: 0.07237265
+      e20: -0.315378
+      e21: -0.7117719
+      e22: 0.6276287
+      e23: -1.7343882
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 49
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804632
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.13325948
+    offset: 0.3030303
+    baseAngle: 184.48146
+    angle: 184.48146
+    pitch: -44.475
+    rotation: {x: 0.34619263, y: 0.6020661, z: -0.32460585, w: 0.64210445}
+    matrix:
+      e00: -0.53015536
+      e01: 0.3945956
+      e02: 0.7504865
+      e03: -1.5666932
+      e10: 0.4342048
+      e11: 0.8865937
+      e12: -0.15942974
+      e13: 0.11814701
+      e20: -0.72828686
+      e21: 0.24134225
+      e22: -0.64136773
+      e23: -0.09475138
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 50
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804636
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.20152885
+    offset: 0.56565654
+    baseAngle: 75.341545
+    angle: 75.341545
+    pitch: -44.475
+    rotation: {x: -0.1200156, y: -0.5929789, z: -0.08995625, w: 0.7911259}
+    matrix:
+      e00: -0.050670695
+      e01: 0.19799134
+      e02: 0.9788931
+      e03: 0.807148
+      e10: -0.009301381
+      e11: 0.9800162
+      e12: -0.19870001
+      e13: 0.19750153
+      e20: -0.99867195
+      e21: -0.019173363
+      e22: -0.047816563
+      e23: 2.9293709
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 51
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804640
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.14623943
+    offset: 0.959596
+    baseAngle: 80.39002
+    angle: 80.39002
+    pitch: -44.475
+    rotation: {x: 0.57534754, y: -0.19530822, z: 0.14385933, w: 0.781111}
+    matrix:
+      e00: -0.7619135
+      e01: 0.6318068
+      e02: -0.14250556
+      e03: 0.95104235
+      e10: 0.2442941
+      e11: 0.07656531
+      e12: -0.9666738
+      e13: 0.011196868
+      e20: -0.59984004
+      e21: -0.77133495
+      e22: -0.21268272
+      e23: 4.958457
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 52
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804644
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.1737415
+    offset: 0.42424244
+    baseAngle: 304.1307
+    angle: 304.1307
+    pitch: -44.475
+    rotation: {x: 0.47921872, y: 0.20029886, z: -0.113327585, w: 0.8469868}
+    matrix:
+      e00: 0.098897375
+      e01: -0.96909034
+      e02: -0.22601572
+      e03: 1.1074967
+      e10: 0.81268036
+      e11: 0.20972985
+      e12: -0.5436579
+      e13: 0.036438778
+      e20: 0.5742559
+      e21: -0.12991212
+      e22: 0.8083025
+      e23: -1.9048469
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 53
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804647
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.30769292
+    offset: 0.13131313
+    baseAngle: 26.82351
+    angle: 26.82351
+    pitch: -44.475
+    rotation: {x: 0.35893774, y: 0.5071332, z: -0.2445185, w: 0.74443954}
+    matrix:
+      e00: 0.18697666
+      e01: 0.8799922
+      e02: -0.43663865
+      e03: 0.8988733
+      e10: 0.8985529
+      e11: -0.33284625
+      e12: -0.28603455
+      e13: -0.10241444
+      e20: -0.39704177
+      e21: -0.33886132
+      e22: -0.8529541
+      e23: 0.21333744
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 54
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804651
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.046147898
+    offset: 0.8989899
+    baseAngle: 314.3905
+    angle: 314.3905
+    pitch: -44.475
+    rotation: {x: 0.27568716, y: 0.1383432, z: -0.040130176, w: 0.9503932}
+    matrix:
+      e00: 0.25861838
+      e01: -0.7096368
+      e02: -0.6553869
+      e03: 3.3380685
+      e10: 0.57624316
+      e11: 0.6578643
+      e12: -0.4849313
+      e13: 0.030359054
+      e20: 0.7752809
+      e21: -0.25225013
+      e22: 0.5790592
+      e23: -3.4549482
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 55
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804655
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.22385648
+    offset: 0.68686867
+    baseAngle: 137.42825
+    angle: 137.42825
+    pitch: -44.475
+    rotation: {x: -0.13718049, y: 0.43997008, z: 0.06820984, w: 0.8848475}
+    matrix:
+      e00: 0.20327716
+      e01: -0.91157514
+      e02: -0.3573638
+      e03: -2.9153175
+      e10: 0.42070475
+      e11: 0.41089255
+      e12: -0.80881065
+      e13: 0.09198096
+      e20: 0.8841298
+      e21: 0.014068093
+      e22: 0.46702898
+      e23: 2.49381
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 56
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804659
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.07961361
+    offset: 0.90909094
+    baseAngle: 262.51486
+    angle: 262.51486
+    pitch: -44.475
+    rotation: {x: -0.38448477, y: -0.5925484, z: -0.38251403, w: 0.59560126}
+    matrix:
+      e00: 0.24714197
+      e01: -0.83067393
+      e02: 0.4989003
+      e03: -0.70089924
+      e10: -0.9689642
+      e11: -0.20899871
+      e12: 0.13201411
+      e13: -0.016639141
+      e20: -0.0053912415
+      e21: -0.51604277
+      e22: -0.85654575
+      e23: -4.872289
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 57
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804662
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.13907966
+    offset: 0.90909094
+    baseAngle: 119.10284
+    angle: 119.10284
+    pitch: -44.475
+    rotation: {x: -0.1240061, y: -0.052271396, z: -0.006541617, w: 0.99088216}
+    matrix:
+      e00: -0.51761013
+      e01: -0.7381955
+      e02: -0.43260533
+      e03: -2.4726582
+      e10: -0.72867143
+      e11: 0.6453262
+      e12: -0.22932942
+      e13: 0.08975175
+      e20: 0.4484616
+      e21: 0.19652389
+      e22: -0.8719293
+      e23: 4.284869
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 58
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804666
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.25240213
+    offset: 0.1919192
+    baseAngle: 212.98076
+    angle: 212.98076
+    pitch: -44.475
+    rotation: {x: 0.50519973, y: 0.16091664, z: -0.09650903, w: 0.84235686}
+    matrix:
+      e00: -0.04582563
+      e01: 0.9214899
+      e02: 0.3856901
+      e03: -0.63033146
+      e10: -0.12153537
+      e11: 0.37808463
+      e12: -0.91775876
+      e13: 0.09542937
+      e20: -0.9915289
+      e21: -0.08893186
+      e22: 0.09466755
+      e23: -0.58241993
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 59
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804670
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.31280637
+    offset: 0.5252525
+    baseAngle: 195.89195
+    angle: 195.89195
+    pitch: -44.475
+    rotation: {x: -0.072078206, y: -0.6814093, z: -0.06772684, w: 0.725189}
+    matrix:
+      e00: 0.79280037
+      e01: -0.08267058
+      e02: -0.60384846
+      e03: -2.73361
+      e10: -0.11292481
+      e11: 0.95367944
+      e12: -0.278825
+      e13: 0.29831702
+      e20: 0.5989284
+      e21: 0.28924206
+      e22: 0.7467419
+      e23: -0.6804352
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 60
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804674
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.33991137
+    offset: 0.07070707
+    baseAngle: 97.47136
+    angle: 97.47136
+    pitch: -44.475
+    rotation: {x: -0.19939749, y: 0.5357173, z: 0.1319026, w: 0.80984515}
+    matrix:
+      e00: -0.2768268
+      e01: 0.20566456
+      e02: -0.93865246
+      e03: 0.02062747
+      e10: -0.049819753
+      e11: 0.9724417
+      e12: 0.22776069
+      e13: 0.330544
+      e20: 0.9596272
+      e21: 0.109813735
+      e22: -0.25895172
+      e23: 0.4130992
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 61
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804677
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.14459535
+    offset: 0.8989899
+    baseAngle: 176.56808
+    angle: 176.56808
+    pitch: -44.475
+    rotation: {x: 0.5328192, y: 0.017354261, z: -0.010930139, w: 0.8459805}
+    matrix:
+      e00: 0.69079375
+      e01: 0.18413058
+      e02: 0.6992136
+      e03: -4.78332
+      e10: 0.7123213
+      e11: -0.33928782
+      e12: -0.6143957
+      e13: -0.049059443
+      e20: 0.124105625
+      e21: 0.9224855
+      e22: -0.36553806
+      e23: 0.42183962
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 62
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7804681
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 148
+    vertStart: 93
+    vertEnd: 93
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.17739463
+    offset: 0.7676768
+    baseAngle: 272.30026
+    angle: 272.30026
+    pitch: -44.475
+    rotation: {x: -0.5816599, y: -0.10692273, z: -0.07748487, w: 0.80264276}
+    matrix:
+      e00: -0.982073
+      e01: -0.1869644
+      e02: 0.024020981
+      e03: 0.1319852
+      e10: -0.18537955
+      e11: 0.93483996
+      e12: -0.30283457
+      e13: 0.16583559
+      e20: 0.034163468
+      e21: -0.30185854
+      e22: -0.95274043
+      e23: -4.16498
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 5
+    _uniqueID: 63
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 7312849
+    animSeed: 0
+    visible: 1
+    triStart: 148
+    triEnd: 152
+    vertStart: 93
+    vertEnd: 101
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 1
+    offset: 0
+    baseAngle: 0
+    angle: 0
+    pitch: -0
+    rotation: {x: -0.61154383, y: 0.22983406, z: 0.19191751, w: 0.73236465}
+    matrix:
+      e00: 0.82068795
+      e01: -0.5622144
+      e02: 0.10191274
+      e03: -0.5622144
+      e10: 0.57137656
+      e11: 0.8075277
+      e12: -0.14638083
+      e13: 0.8075277
+      e20: -0.00000006385902
+      e21: 0.17836356
+      e22: 0.9839645
+      e23: 0.17836356
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 64
+    _uniqueID: 65
+  - spline:
+      nodes:
+      - point: {x: 0, y: 0, z: 0}
+        rot: {x: 0, y: 0, z: 0, w: 1}
+        normal: {x: 0, y: 0, z: 1}
+        tangent: {x: 0, y: 1, z: 0}
+        time: 0
+      - point: {x: -0.10726153, y: 0.98661673, z: 0.12281035}
+        rot: {x: 0.09136855, y: -0.006080278, z: 0.06611874, w: 0.9936011}
+        normal: {x: 0, y: -0.18237184, z: 0.98322964}
+        tangent: {x: -0.13250242, y: 0.9745602, z: 0.18076381}
+        time: 0.07333176
+      - point: {x: -0.26445612, y: 1.9450846, z: 0.36077905}
+        rot: {x: 0.09949113, y: -0.0043089264, z: 0.053833146, w: 0.9935718}
+        normal: {x: 0.0021508117, y: -0.19816712, z: 0.9801659}
+        tangent: {x: -0.10783161, y: 0.974407, z: 0.19723941}
+        time: 0.14666352
+      - point: {x: -0.32245573, y: 2.9311924, z: 0.5164313}
+        rot: {x: 0.07573713, y: -0.00092965993, z: -0.007831551, w: 0.9970967}
+        normal: {x: -0.0030437426, y: -0.15101986, z: 0.98852605}
+        tangent: {x: 0.015476847, y: 0.9884051, z: 0.15104903}
+        time: 0.21999528
+      - point: {x: -0.2335864, y: 3.9165325, z: 0.66205764}
+        rot: {x: 0.10271497, y: 0.0050787707, z: -0.06795655, w: 0.9923738}
+        normal: {x: -0.0038809897, y: -0.20455354, z: 0.9788477}
+        tangent: {x: 0.13591973, y: 0.9696631, z: 0.2031731}
+        time: 0.29332703
+      - point: {x: -0.051400706, y: 4.8649225, z: 0.92160493}
+        rot: {x: 0.101705745, y: 0.009791531, z: -0.11332202, w: 0.98829055}
+        normal: {x: -0.0036981252, y: -0.20324881, z: 0.97912014}
+        tangent: {x: 0.22598183, y: 0.9536281, z: 0.19881064}
+        time: 0.36665878
+      - point: {x: 0.21710397, y: 5.8184156, z: 1.0585587}
+        rot: {x: 0.064325616, y: 0.016308157, z: -0.14821701, w: 0.986726}
+        normal: {x: 0.013115359, y: -0.13177757, z: 0.9911925}
+        tangent: {x: 0.29459718, y: 0.9477879, z: 0.12210891}
+        time: 0.43999055
+      - point: {x: 0.53751856, y: 6.7596135, z: 1.1657088}
+        rot: {x: 0.050968267, y: 0.01723441, z: -0.1258153, w: 0.9905936}
+        normal: {x: 0.0213197, y: -0.10531473, z: 0.9942104}
+        tangent: {x: 0.25102058, y: 0.9631455, z: 0.09664124}
+        time: 0.5133223
+      - point: {x: 0.7177876, y: 7.739498, z: 1.2513186}
+        rot: {x: 0.06987627, y: 0.014008865, z: -0.11416936, w: 0.9909018}
+        normal: {x: 0.011807064, y: -0.14167996, z: 0.9898421}
+        tangent: {x: 0.22821878, y: 0.96416533, z: 0.13528249}
+        time: 0.58665407
+      - point: {x: 0.9928119, y: 8.68311, z: 1.4355955}
+        rot: {x: 0.097205, y: 0.01574707, z: -0.16474558, w: 0.98140824}
+        normal: {x: -0.0011193601, y: -0.19598413, z: 0.98060644}
+        tangent: {x: 0.32642683, y: 0.92682016, z: 0.18560702}
+        time: 0.65998584
+      - point: {x: 1.3696861, y: 9.590426, z: 1.6219895}
+        rot: {x: 0.08769509, y: 0.016145617, z: -0.15069866, w: 0.98455006}
+        normal: {x: 0.005360874, y: -0.17754687, z: 0.9840978}
+        tangent: {x: 0.2995724, y: 0.939199, z: 0.1678145}
+        time: 0.73331755
+      - point: {x: 1.5897588, y: 10.554617, z: 1.7699932}
+        rot: {x: 0.035796173, y: 0.022451982, z: -0.09966226, w: 0.9941238}
+        normal: {x: 0.03750481, y: -0.07564717, z: 0.9964291}
+        tangent: {x: 0.19976075, y: 0.97757214, z: 0.06669674}
+        time: 0.8066493
+      - point: {x: 1.767769, y: 11.53853, z: 1.7549026}
+        rot: {x: -0.028294519, y: 0.02931467, z: -0.082413465, w: 0.9957651}
+        normal: {x: 0.063044615, y: 0.051517528, z: 0.99668014}
+        tangent: {x: 0.16247033, y: 0.9848149, z: -0.06118122}
+        time: 0.8799811
+      - point: {x: 1.914315, y: 12.521916, z: 1.6477755}
+        rot: {x: -0.070552215, y: 0.033475325, z: -0.071775064, w: 0.99435925}
+        normal: {x: 0.07670058, y: 0.13550316, z: 0.9878036}
+        tangent: {x: 0.13801679, y: 0.97974145, z: -0.1451139}
+        time: 0.9533128
+      - point: {x: 1.9966198, y: 13.142402, z: 1.5313444}
+        rot: {x: -0.08966927, y: 0.03511469, z: -0.06826406, w: 0.99300885}
+        normal: {x: 0.081980616, y: 0.17329054, z: 0.98145276}
+        tangent: {x: 0.12927654, y: 0.9745989, z: -0.18287882}
+        time: 1
+      tension: 0.5
+    seed: 12118711
+    animSeed: 0
+    visible: 1
+    triStart: 136
+    triEnd: 276
+    vertStart: 155
+    vertEnd: 244
+    capRange: 0
+    breakOffset: 1
+    size: 0.4545552
+    scale: 0.9091104
+    offset: 0
+    baseAngle: 0
+    angle: 0
+    pitch: -0
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+    matrix:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: -0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 2
+    groupID: 66
+    _uniqueID: 67
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480725
+    animSeed: 0.7863546
+    visible: 1
+    triStart: 276
+    triEnd: 280
+    vertStart: 244
+    vertEnd: 252
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.3362247
+    offset: 0.989899
+    baseAngle: 288.3871
+    angle: 288.3871
+    pitch: -2.175
+    rotation: {x: -0.370534, y: 0.3285532, z: 0.142041, w: 0.8570775}
+    matrix:
+      e00: 0.4219094
+      e01: -0.6981347
+      e02: -0.5784466
+      e03: 1.7475232
+      e10: 0.7261492
+      e11: 0.6422249
+      e12: -0.2454683
+      e13: 13.274914
+      e20: 0.5428626
+      e21: -0.3164731
+      e22: 0.7779106
+      e23: 1.4411118
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 69
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480728
+    animSeed: 0.093103096
+    visible: 1
+    triStart: 280
+    triEnd: 284
+    vertStart: 252
+    vertEnd: 260
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.3518838
+    offset: 0.8888889
+    baseAngle: 194.62672
+    angle: 194.62672
+    pitch: -2.175
+    rotation: {x: 0.18225147, y: -0.17402758, z: 0.03279329, w: 0.96717286}
+    matrix:
+      e00: -0.94088477
+      e01: -0.2220367
+      e02: 0.255804
+      e03: 1.6981163
+      e10: -0.17996255
+      e11: -0.31211573
+      e12: -0.9328437
+      e13: 11.53477
+      e20: 0.28696597
+      e21: -0.9237335
+      e22: 0.25370666
+      e23: 1.3745633
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 70
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480732
+    animSeed: 0.50210106
+    visible: 1
+    triStart: 284
+    triEnd: 288
+    vertStart: 260
+    vertEnd: 268
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7781211
+    offset: 0.121212125
+    baseAngle: 155.80573
+    angle: 155.80573
+    pitch: -2.175
+    rotation: {x: -0.26670143, y: -0.05399741, z: -0.01496773, w: 0.96214896}
+    matrix:
+      e00: -0.88214177
+      e01: 0.20443079
+      e02: 0.42430356
+      e03: 0.025460139
+      e10: -0.13910408
+      e11: 0.74761236
+      e12: -0.64940417
+      e13: 2.4918618
+      e20: -0.44997275
+      e21: -0.63188916
+      e22: -0.63106287
+      e23: -0.4643512
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 71
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480736
+    animSeed: 0.911099
+    visible: 1
+    triStart: 288
+    triEnd: 292
+    vertStart: 268
+    vertEnd: 276
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.65833366
+    offset: 0.36363637
+    baseAngle: 250.16772
+    angle: 250.16772
+    pitch: -2.175
+    rotation: {x: 0.053303413, y: -0.6962193, z: 0.05197908, w: 0.71395767}
+    matrix:
+      e00: -0.29574645
+      e01: -0.8389722
+      e02: 0.4567925
+      e03: -0.8556276
+      e10: -0.9346936
+      e11: 0.35285434
+      e12: 0.042913437
+      e13: 5.1601305
+      e20: -0.19718425
+      e21: -0.41426966
+      e22: -0.8885374
+      e23: 0.52057695
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 72
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480739
+    animSeed: 0.21784751
+    visible: 1
+    triStart: 292
+    triEnd: 296
+    vertStart: 276
+    vertEnd: 284
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.34923667
+    offset: 0.8989899
+    baseAngle: 336.46066
+    angle: 336.46066
+    pitch: -2.175
+    rotation: {x: 0.27882758, y: -0.5310406, z: 0.19052994, w: 0.77714175}
+    matrix:
+      e00: 0.17279893
+      e01: -0.8392789
+      e02: -0.5155108
+      e03: 1.4779507
+      e10: -0.9478265
+      e11: 0.0006601203
+      e12: -0.31878564
+      e13: 11.802772
+      e20: 0.2678903
+      e21: 0.5437007
+      e22: -0.79537684
+      e23: 1.9487549
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 73
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480743
+    animSeed: 0.6268455
+    visible: 1
+    triStart: 296
+    triEnd: 300
+    vertStart: 284
+    vertEnd: 292
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.771753
+    offset: 0.14141414
+    baseAngle: 205.85175
+    angle: 205.85175
+    pitch: -2.175
+    rotation: {x: 0.33936885, y: -0.034083314, z: 0.01230571, w: 0.9399551}
+    matrix:
+      e00: -0.88487685
+      e01: -0.24693485
+      e02: 0.39498857
+      e03: -0.54309016
+      e10: -0.2561506
+      e11: -0.45028993
+      e12: -0.8553514
+      e13: 1.3524386
+      e20: 0.38907543
+      e21: -0.8580572
+      e22: 0.33519858
+      e23: -0.6510763
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 74
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480747
+    animSeed: 0.03584344
+    visible: 1
+    triStart: 300
+    triEnd: 304
+    vertStart: 292
+    vertEnd: 300
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.3362247
+    offset: 0.989899
+    baseAngle: 26.242264
+    angle: 26.242264
+    pitch: -2.175
+    rotation: {x: 0.12288343, y: 0.08959346, z: -0.011139822, w: 0.9883059}
+    matrix:
+      e00: 0.8529352
+      e01: 0.5178268
+      e02: -0.06600704
+      e03: 2.1619425
+      e10: -0.025278838
+      e11: -0.08532563
+      e12: -0.9960324
+      e13: 13.026953
+      e20: -0.5214043
+      e21: 0.8512196
+      e22: -0.059687145
+      e23: 1.8390803
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 75
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480751
+    animSeed: 0.4448414
+    visible: 1
+    triStart: 304
+    triEnd: 308
+    vertStart: 300
+    vertEnd: 308
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7523928
+    offset: 0.1919192
+    baseAngle: 54.41649
+    angle: 54.41649
+    pitch: -2.175
+    rotation: {x: 0.43947074, y: -0.1729682, z: 0.08665816, w: 0.87717605}
+    matrix:
+      e00: 0.57507807
+      e01: 0.37529656
+      e02: -0.7269372
+      e03: 0.10477895
+      e10: -0.23216413
+      e11: -0.7771722
+      e12: -0.58489585
+      e13: 1.6822454
+      e20: -0.78446484
+      e21: 0.5051296
+      e22: -0.3598043
+      e23: 1.0268906
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 76
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480754
+    animSeed: 0.7515899
+    visible: 1
+    triStart: 308
+    triEnd: 312
+    vertStart: 308
+    vertEnd: 316
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.36829534
+    offset: 0.83838385
+    baseAngle: 293.1601
+    angle: 293.1601
+    pitch: -2.175
+    rotation: {x: -0.13475214, y: 0.16401123, z: 0.022622319, w: 0.9769496}
+    matrix:
+      e00: 0.4869987
+      e01: -0.813124
+      e02: -0.3188443
+      e03: 1.3121883
+      e10: 0.23336734
+      e11: 0.47292972
+      e12: -0.8496335
+      e13: 11.1879835
+      e20: 0.8416483
+      e21: 0.33936253
+      e22: 0.42007273
+      e23: 1.9296228
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 77
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480758
+    animSeed: 0.16058785
+    visible: 1
+    triStart: 312
+    triEnd: 316
+    vertStart: 316
+    vertEnd: 324
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7919151
+    offset: 0.060606062
+    baseAngle: 115.72652
+    angle: 115.72652
+    pitch: -2.175
+    rotation: {x: 0.59609485, y: -0.36657944, z: 0.35132128, w: 0.6219837}
+    matrix:
+      e00: -0.052013133
+      e01: 0.4995942
+      e02: -0.8646967
+      e03: 0.5246125
+      e10: -0.8005349
+      e11: -0.53850424
+      e12: -0.26297697
+      e13: 0.14839935
+      e20: -0.5970246
+      e21: 0.67854166
+      e22: 0.4279518
+      e23: 0.9202341
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 78
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480762
+    animSeed: 0.5695858
+    visible: 1
+    triStart: 316
+    triEnd: 320
+    vertStart: 324
+    vertEnd: 332
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.5489997
+    offset: 0.5252525
+    baseAngle: 103.277115
+    angle: 103.277115
+    pitch: -2.175
+    rotation: {x: 0.23475254, y: -0.103814706, z: 0.02522419, w: 0.96616644}
+    matrix:
+      e00: -0.27487886
+      e01: 0.7916207
+      e02: -0.5456906
+      e03: 1.1792191
+      e10: -0.05126472
+      e11: -0.578813
+      e12: -0.8138473
+      e13: 6.47455
+      e20: -0.96011114
+      e21: -0.19573477
+      e22: 0.19968565
+      e23: 1.0300739
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 79
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480766
+    animSeed: 0.97858375
+    visible: 1
+    triStart: 320
+    triEnd: 324
+    vertStart: 332
+    vertEnd: 340
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.63193464
+    offset: 0.4040404
+    baseAngle: 268.80087
+    angle: 268.80087
+    pitch: -2.175
+    rotation: {x: 0.3047734, y: 0.3254054, z: -0.11166854, w: 0.88811857}
+    matrix:
+      e00: 0.20552474
+      e01: -0.90751636
+      e02: 0.36629707
+      e03: -0.74245584
+      e10: 0.47535342
+      e11: -0.2345976
+      e12: -0.8479405
+      e13: 5.1396437
+      e20: 0.8554523
+      e21: 0.34839332
+      e22: 0.38317543
+      e23: 1.315367
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 80
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480769
+    animSeed: 0.28533226
+    visible: 1
+    triStart: 324
+    triEnd: 328
+    vertStart: 340
+    vertEnd: 348
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.34923667
+    offset: 0.8989899
+    baseAngle: 216.8498
+    angle: 216.8498
+    pitch: -2.175
+    rotation: {x: 0.32162157, y: 0.31992018, z: -0.11645522, w: 0.8835434}
+    matrix:
+      e00: -0.44712332
+      e01: -0.8911141
+      e02: -0.07743339
+      e03: 1.4574679
+      e10: 0.7609847
+      e11: -0.33347228
+      e12: -0.5565055
+      e13: 11.670738
+      e20: 0.47008786
+      e21: -0.30775228
+      e22: 0.8272277
+      e23: 1.6123022
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 81
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480773
+    animSeed: 0.6943302
+    visible: 1
+    triStart: 328
+    triEnd: 332
+    vertStart: 348
+    vertEnd: 356
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.3518838
+    offset: 0.8888889
+    baseAngle: 223.57475
+    angle: 223.57475
+    pitch: -2.175
+    rotation: {x: 0.4888404, y: -0.33687577, z: 0.21215007, w: 0.7762359}
+    matrix:
+      e00: -0.6099269
+      e01: 0.003156583
+      e02: 0.79245156
+      e03: 1.7887318
+      e10: -0.6031629
+      e11: -0.6504441
+      e12: -0.461646
+      e13: 11.39863
+      e20: 0.5139882
+      e21: -0.75954753
+      e22: 0.39862722
+      e23: 1.4406301
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 82
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480777
+    animSeed: 0.10332818
+    visible: 1
+    triStart: 332
+    triEnd: 336
+    vertStart: 356
+    vertEnd: 364
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7070752
+    offset: 0.28282827
+    baseAngle: 288.16736
+    angle: 288.16736
+    pitch: -2.175
+    rotation: {x: 0.5347562, y: 0.2991297, z: -0.20995343, w: 0.7618903}
+    matrix:
+      e00: 0.35182106
+      e01: -0.25047693
+      e02: 0.90193313
+      e03: -0.51126355
+      e10: 0.49209505
+      e11: -0.7701563
+      e12: -0.40583467
+      e13: 2.981787
+      e20: 0.79628164
+      e21: 0.58661807
+      e22: -0.1476988
+      e23: 1.2413267
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 83
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480781
+    animSeed: 0.5123261
+    visible: 1
+    triStart: 336
+    triEnd: 340
+    vertStart: 364
+    vertEnd: 372
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.35783017
+    offset: 0.86868685
+    baseAngle: 55.609493
+    angle: 55.609493
+    pitch: -2.175
+    rotation: {x: 0.22067189, y: 0.08150863, z: -0.018509367, w: 0.9717601}
+    matrix:
+      e00: 0.5171138
+      e01: 0.7629094
+      e02: -0.38802373
+      e03: 2.061038
+      e10: 0.043176
+      e11: -0.47601655
+      e12: -0.87837577
+      e13: 11.188077
+      e20: -0.8548269
+      e21: 0.43746692
+      e22: -0.27909407
+      e23: 1.9465865
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 84
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480784
+    animSeed: 0.81907463
+    visible: 1
+    triStart: 340
+    triEnd: 344
+    vertStart: 372
+    vertEnd: 380
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.46811578
+    offset: 0.64646465
+    baseAngle: 78.13791
+    angle: 78.13791
+    pitch: -2.175
+    rotation: {x: 0.2953094, y: -0.26092973, z: 0.084193274, w: 0.9152156}
+    matrix:
+      e00: 0.0348451
+      e01: 0.58712876
+      e02: -0.8087432
+      e03: 1.3037384
+      e10: -0.39869216
+      e11: -0.7338848
+      e12: -0.5499613
+      e13: 8.050374
+      e20: -0.9164224
+      e21: 0.34160295
+      e22: 0.2085115
+      e23: 1.6149256
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 85
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480788
+    animSeed: 0.2280726
+    visible: 1
+    triStart: 344
+    triEnd: 348
+    vertStart: 380
+    vertEnd: 388
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.55596834
+    offset: 0.5151515
+    baseAngle: 145.16374
+    angle: 145.16374
+    pitch: -2.175
+    rotation: {x: -0.2722502, y: 0.25857458, z: 0.076212436, w: 0.9236941}
+    matrix:
+      e00: -0.5796874
+      e01: 0.78882426
+      e02: -0.20425123
+      e03: 1.1560589
+      e10: 0.72541136
+      e11: 0.3854215
+      e12: -0.5702881
+      e13: 7.082834
+      e20: -0.3711344
+      e21: -0.4787551
+      e22: -0.7956461
+      e23: 0.79638404
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 86
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480792
+    animSeed: 0.63707054
+    visible: 1
+    triStart: 348
+    triEnd: 352
+    vertStart: 388
+    vertEnd: 396
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7433925
+    offset: 0.21212122
+    baseAngle: 336.73254
+    angle: 336.73254
+    pitch: -2.175
+    rotation: {x: 0.11251138, y: -0.091331035, z: 0.010385979, w: 0.98938966}
+    matrix:
+      e00: 0.8964626
+      e01: -0.4308572
+      e02: -0.103521846
+      e03: -0.7976219
+      e10: -0.24339312
+      e11: -0.28355256
+      e12: -0.9275547
+      e13: 2.5128582
+      e20: 0.37028974
+      e21: 0.8567146
+      e22: -0.35906196
+      e23: 1.4442648
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 87
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480796
+    animSeed: 0.046068523
+    visible: 1
+    triStart: 352
+    triEnd: 356
+    vertStart: 396
+    vertEnd: 404
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.43736038
+    offset: 0.6969697
+    baseAngle: 109.41873
+    angle: 109.41873
+    pitch: -2.175
+    rotation: {x: 0.5992715, y: -0.18606545, z: 0.14578448, w: 0.7648531}
+    matrix:
+      e00: -0.3980157
+      e01: 0.13344856
+      e02: -0.90762055
+      e03: 1.2632045
+      e10: -0.1740522
+      e11: -0.982378
+      e12: -0.06811367
+      e13: 8.574396
+      e20: -0.90071607
+      e21: 0.13086309
+      e22: 0.4142288
+      e23: 1.6071496
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 88
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480799
+    animSeed: 0.352817
+    visible: 1
+    triStart: 356
+    triEnd: 360
+    vertStart: 404
+    vertEnd: 412
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.57690287
+    offset: 0.4848485
+    baseAngle: 198.6712
+    angle: 198.6712
+    pitch: -2.175
+    rotation: {x: -0.04342092, y: -0.42687497, z: -0.020525578, w: 0.9030343}
+    matrix:
+      e00: -0.8018465
+      e01: -0.35468924
+      e02: 0.4808717
+      e03: 0.13321608
+      e10: -0.5884669
+      e11: 0.3291176
+      e12: -0.73850405
+      e13: 6.658851
+      e20: 0.103676185
+      e21: -0.8751441
+      e22: -0.47262463
+      e23: 0.41724187
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 89
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480803
+    animSeed: 0.76181495
+    visible: 1
+    triStart: 360
+    triEnd: 364
+    vertStart: 412
+    vertEnd: 420
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.68350214
+    offset: 0.32323232
+    baseAngle: 317.69754
+    angle: 317.69754
+    pitch: -2.175
+    rotation: {x: -0.29399028, y: 0.6151986, z: 0.26531237, w: 0.6816962}
+    matrix:
+      e00: 0.29573098
+      e01: -0.9552574
+      e02: 0.0051413993
+      e03: -1.1169977
+      e10: 0.9297313
+      e11: 0.28658396
+      e12: -0.23123427
+      e13: 4.5897264
+      e20: 0.21941476
+      e21: 0.07316324
+      e22: 0.9728845
+      e23: 0.83830816
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 90
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480807
+    animSeed: 0.17081293
+    visible: 1
+    triStart: 364
+    triEnd: 368
+    vertStart: 420
+    vertEnd: 428
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.46811578
+    offset: 0.64646465
+    baseAngle: 117.59432
+    angle: 117.59432
+    pitch: -2.175
+    rotation: {x: -0.37826017, y: 0.31395185, z: 0.13811794, w: 0.85981214}
+    matrix:
+      e00: -0.17295253
+      e01: 0.9341523
+      e02: 0.312165
+      e03: 1.5219526
+      e10: 0.8458031
+      e11: 0.30326703
+      e12: -0.43891487
+      e13: 8.702553
+      e20: -0.5046827
+      e21: 0.18811873
+      e22: -0.84255964
+      e23: 1.5184121
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 91
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480811
+    animSeed: 0.5798109
+    visible: 1
+    triStart: 368
+    triEnd: 372
+    vertStart: 428
+    vertEnd: 436
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.75663525
+    offset: 0.18181819
+    baseAngle: 152.95958
+    angle: 152.95958
+    pitch: -2.175
+    rotation: {x: -0.039779566, y: 0.52239186, z: 0.024406685, w: 0.85142744}
+    matrix:
+      e00: -0.48048878
+      e01: 0.5180742
+      e02: -0.70762223
+      e03: 0.27717865
+      e10: 0.8769974
+      e11: 0.28608012
+      e12: -0.38604876
+      e13: 2.7389212
+      e20: 0.0024345967
+      e21: -0.8060751
+      e22: -0.591808
+      e23: -0.46834627
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 92
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480814
+    animSeed: 0.88655937
+    visible: 1
+    triStart: 372
+    triEnd: 376
+    vertStart: 436
+    vertEnd: 444
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.43736038
+    offset: 0.6969697
+    baseAngle: 310.20764
+    angle: 310.20764
+    pitch: -2.175
+    rotation: {x: -0.23255302, y: -0.33397985, z: -0.08540192, w: 0.9094411}
+    matrix:
+      e00: 0.22172698
+      e01: -0.28561547
+      e02: -0.93234175
+      e03: 1.0221989
+      e10: -0.86436146
+      e11: 0.38500106
+      e12: -0.32350224
+      e13: 9.360782
+      e20: 0.45134974
+      e21: 0.8776094
+      e22: -0.16150987
+      e23: 2.0366066
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 93
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12480818
+    animSeed: 0.29555735
+    visible: 1
+    triStart: 376
+    triEnd: 380
+    vertStart: 444
+    vertEnd: 452
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.7070752
+    offset: 0.28282827
+    baseAngle: 25.936964
+    angle: 25.936964
+    pitch: -2.175
+    rotation: {x: -0.17055765, y: -0.024948077, z: -0.004319786, w: 0.9850223}
+    matrix:
+      e00: 0.8886215
+      e01: 0.45816883
+      e02: 0.020812497
+      e03: 0.22081667
+      e10: -0.06958878
+      e11: 0.17954323
+      e12: -0.9812857
+      e13: 3.9628925
+      e20: -0.45333126
+      e21: 0.8705431
+      e22: 0.19142933
+      e23: 1.534641
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 67
+    groupID: 68
+    _uniqueID: 94
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118711
+    animSeed: 0.038922694
+    visible: 1
+    triStart: 88
+    triEnd: 92
+    vertStart: 59
+    vertEnd: 67
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.30084556
+    offset: 0.97979796
+    baseAngle: 186.46608
+    angle: 186.46608
+    pitch: -0
+    rotation: {x: -0.39276877, y: -0.026494052, z: -0.011320928, w: 0.9191858}
+    matrix:
+      e00: -0.98990005
+      e01: -0.12918133
+      e02: -0.058397356
+      e03: 1.2671071
+      e10: -0.0462764
+      e11: 0.683799
+      e12: -0.7282015
+      e13: 10.393858
+      e20: 0.1340021
+      e21: -0.7181443
+      e22: -0.6828707
+      e23: -0.6257791
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 150
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118714
+    animSeed: 0.34567118
+    visible: 1
+    triStart: 92
+    triEnd: 96
+    vertStart: 67
+    vertEnd: 75
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.91165984
+    offset: 0.22222222
+    baseAngle: 297.11362
+    angle: 297.11362
+    pitch: -0
+    rotation: {x: 0.25872546, y: -0.5915156, z: 0.20830369, w: 0.7346972}
+    matrix:
+      e00: -0.032621488
+      e01: -0.9809423
+      e02: 0.19154087
+      e03: -0.87971073
+      e10: -0.9943354
+      e11: 0.012456051
+      e12: -0.105555154
+      e13: 2.3220825
+      e20: 0.10115772
+      e21: -0.19389923
+      e22: -0.97579193
+      e23: -0.07786245
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 151
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118718
+    animSeed: 0.75466913
+    visible: 1
+    triStart: 96
+    triEnd: 100
+    vertStart: 75
+    vertEnd: 83
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.31000406
+    offset: 0.9292929
+    baseAngle: 176.32724
+    angle: 176.32724
+    pitch: -0
+    rotation: {x: -0.5090736, y: 0.4176546, z: 0.31004012, w: 0.6857724}
+    matrix:
+      e00: -0.45284954
+      e01: 0.86550605
+      e02: -0.21407074
+      e03: 1.6021404
+      e10: 0.88898134
+      e11: 0.41997582
+      e12: -0.18257134
+      e13: 9.786033
+      e20: -0.06811217
+      e21: -0.2729824
+      e22: -0.9596047
+      e23: -0.44138262
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 152
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118722
+    animSeed: 0.1636671
+    visible: 1
+    triStart: 100
+    triEnd: 104
+    vertStart: 83
+    vertEnd: 91
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.9325473
+    offset: 0.1919192
+    baseAngle: 204.48949
+    angle: 204.48949
+    pitch: -0
+    rotation: {x: -0.5764191, y: 0.24831618, z: 0.1895615, w: 0.75508046}
+    matrix:
+      e00: -0.6573615
+      e01: 0.5079323
+      e02: -0.55666906
+      e03: 0.87637633
+      e10: 0.63191587
+      e11: 0.7740052
+      e12: -0.039978728
+      e13: 2.9343126
+      e20: 0.41055816
+      e21: -0.37804857
+      e22: -0.8297717
+      e23: -0.35273424
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 153
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118725
+    animSeed: 0.47041556
+    visible: 1
+    triStart: 104
+    triEnd: 108
+    vertStart: 91
+    vertEnd: 99
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.76977533
+    offset: 0.3838384
+    baseAngle: 268.39893
+    angle: 268.39893
+    pitch: -0
+    rotation: {x: 0.42132652, y: 0.36061898, z: -0.1874044, w: 0.8107512}
+    matrix:
+      e00: 0.13453093
+      e01: -0.68561935
+      e02: 0.71542096
+      e03: -0.21757697
+      e10: 0.74640256
+      e11: -0.40475863
+      e12: -0.528255
+      e13: 3.5849247
+      e20: 0.6517547
+      e21: 0.60505885
+      e22: 0.4572957
+      e23: 0.9004845
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 154
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118729
+    animSeed: 0.87941355
+    visible: 1
+    triStart: 108
+    triEnd: 112
+    vertStart: 99
+    vertEnd: 107
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.44500613
+    offset: 0.7070707
+    baseAngle: 92.07089
+    angle: 92.07089
+    pitch: -0
+    rotation: {x: 0.4469285, y: -0.3085509, z: 0.16760355, w: 0.822776}
+    matrix:
+      e00: -0.12703143
+      e01: 0.49874023
+      e02: -0.85739213
+      e03: 1.4239998
+      e10: -0.74735564
+      e11: -0.61646044
+      e12: -0.24786311
+      e13: 6.936344
+      e20: -0.6521676
+      e21: 0.6092904
+      e22: 0.45104623
+      e23: 0.20552227
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 155
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118733
+    animSeed: 0.2884115
+    visible: 1
+    triStart: 112
+    triEnd: 116
+    vertStart: 107
+    vertEnd: 115
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.9991545
+    offset: 0.02020202
+    baseAngle: 171.53531
+    angle: 171.53531
+    pitch: -0
+    rotation: {x: -0.5285716, y: -0.26639044, z: -0.17917976, w: 0.7858389}
+    matrix:
+      e00: -0.79495484
+      e01: -0.4895468
+      e02: 0.35831589
+      e03: -0.6435884
+      e10: -0.58961886
+      e11: 0.7624945
+      e12: -0.26636714
+      e13: 1.1685251
+      e20: -0.1428146
+      e21: -0.4230199
+      e22: -0.89479494
+      e23: -0.55723035
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 156
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118737
+    animSeed: 0.69740945
+    visible: 1
+    triStart: 116
+    triEnd: 120
+    vertStart: 115
+    vertEnd: 123
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.3610068
+    offset: 0.8181818
+    baseAngle: 294.21283
+    angle: 294.21283
+    pitch: -0
+    rotation: {x: -0.42370403, y: 0.4756624, z: 0.28072682, w: 0.71792245}
+    matrix:
+      e00: 0.25558856
+      e01: -0.74575406
+      e02: -0.6152441
+      e03: 0.97869503
+      e10: 0.9307938
+      e11: 0.3618387
+      e12: -0.051918056
+      e13: 8.537764
+      e20: 0.26133716
+      e21: -0.55939585
+      e22: 0.78662515
+      e23: -0.49259984
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 157
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118740
+    animSeed: 0.0041579492
+    visible: 1
+    triStart: 120
+    triEnd: 124
+    vertStart: 123
+    vertEnd: 131
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.5607346
+    offset: 0.5858586
+    baseAngle: 82.9879
+    angle: 82.9879
+    pitch: -0
+    rotation: {x: -0.13709103, y: 0.031338282, z: 0.00433936, w: 0.9900531}
+    matrix:
+      e00: 0.10389803
+      e01: 0.98923016
+      e02: 0.1030967
+      e03: 1.6316721
+      e10: -0.09680382
+      e11: 0.11322354
+      e12: -0.9888424
+      e13: 6.1145663
+      e20: -0.9898658
+      e21: 0.09275866
+      e22: 0.10752495
+      e23: 0.13011901
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 158
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118744
+    animSeed: 0.4131559
+    visible: 1
+    triStart: 124
+    triEnd: 128
+    vertStart: 131
+    vertEnd: 139
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.98001647
+    offset: 0.1010101
+    baseAngle: 354.8227
+    angle: 354.8227
+    pitch: -0
+    rotation: {x: -0.20933539, y: -0.5581653, z: -0.14806896, w: 0.78911704}
+    matrix:
+      e00: 0.20199014
+      e01: 0.40950012
+      e02: -0.8896683
+      e03: 0.63697267
+      e10: -0.9793658
+      e11: 0.09051319
+      e12: -0.18069321
+      e13: 1.1695882
+      e20: 0.006532861
+      e21: 0.9078089
+      e22: 0.41933316
+      e23: 1.245869
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 159
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118748
+    animSeed: 0.82215387
+    visible: 1
+    triStart: 128
+    triEnd: 132
+    vertStart: 139
+    vertEnd: 147
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.5302247
+    offset: 0.61616164
+    baseAngle: 82.11934
+    angle: 82.11934
+    pitch: -0
+    rotation: {x: -0.27869767, y: -0.047866724, z: -0.013909458, w: 0.9590844}
+    matrix:
+      e00: 0.08891672
+      e01: 0.920987
+      e02: 0.3793106
+      e03: 1.5997723
+      e10: -0.26657254
+      e11: 0.38893104
+      e12: -0.8818568
+      e13: 6.604015
+      e20: -0.95970446
+      e21: -0.022702137
+      e22: 0.2800924
+      e23: 0.009579924
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 160
+  - spline:
+      nodes: []
+      tension: 0.5
+    seed: 12118752
+    animSeed: 0.23115185
+    visible: 1
+    triStart: 132
+    triEnd: 136
+    vertStart: 147
+    vertEnd: 155
+    capRange: 0
+    breakOffset: 1
+    size: 0
+    scale: 0.74952054
+    offset: 0.4040404
+    baseAngle: 11.833907
+    angle: 11.833907
+    pitch: -0
+    rotation: {x: -0.40334588, y: 0.25609487, z: 0.11867131, w: 0.8704278}
+    matrix:
+      e00: 0.9021733
+      e01: -0.14434159
+      e02: 0.40650812
+      e03: 0.356167
+      e10: 0.37347448
+      e11: 0.7329375
+      e12: -0.56861174
+      e13: 4.894258
+      e20: -0.21587078
+      e21: 0.6648067
+      e22: 0.7151445
+      e23: 0.9308135
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    parentID: 4
+    groupID: 149
+    _uniqueID: 161
   mesh: {fileID: -3180026625089637452}
   optimizedSolidMaterial: {fileID: -8348091590682046006}
   optimizedCutoutMaterial: {fileID: -7984849669435546615}
@@ -744,14 +5035,24 @@ Mesh:
   m_SubMeshes:
   - serializedVersion: 2
     firstByte: 0
-    indexCount: 420
+    indexCount: 684
     topology: 0
     baseVertex: 0
     firstVertex: 0
-    vertexCount: 88
+    vertexCount: 244
     localAABB:
-      m_Center: {x: -0.077427864, y: 7.371292, z: -0.30755773}
-      m_Extent: {x: 0.5748199, y: 7.371292, z: 0.99303865}
+      m_Center: {x: 0.68684304, y: 6.571201, z: 0.7005135}
+      m_Extent: {x: 1.3097768, y: 6.571201, z: 1.1550686}
+  - serializedVersion: 2
+    firstByte: 1368
+    indexCount: 456
+    topology: 0
+    baseVertex: 0
+    firstVertex: 59
+    vertexCount: 393
+    localAABB:
+      m_Center: {x: 0.32538784, y: 6.4114943, z: 0.50214297}
+      m_Extent: {x: 2.2974386, y: 7.3235006, z: 2.1156976}
   m_Shapes:
     vertices: []
     shapes: []
@@ -768,10 +5069,10 @@ Mesh:
   m_KeepVertices: 1
   m_KeepIndices: 1
   m_IndexFormat: 0
-  m_IndexBuffer: 090000000a00000001000a000a0001000b00010002000b000b0002000c00020003000c000c0003000d00030004000d000d0004000e00040005000e000e0005000f00050006000f000f000600100006000700100010000700110007000800110012000900130009000a00130013000a0014000a000b00140014000b0015000b000c00150015000c0016000c000d00160016000d0017000d000e00170017000e0018000e000f00180018000f0019000f0010001900190010001a00100011001a001b0012001c00120013001c001c0013001d00130014001d001d0014001d00140015001d001d0015001e00150016001e001e0016001f00160017001f001f0017001f00170018001f001f001800200018001900200020001900210019001a00210022001b0023001b001c00230023001c0024001c001d00240024001d0025001d001e00250025001e0026001e001f00260026001f0027001f0020002700270020002800200021002800290022002a00220023002a002a0023002b00230024002b002b0024002c00240025002c002c0025002d00250026002d002d0026002e00260027002e002e0027002f00270028002f0030002900310029002a00310031002a0031002a002b00310031002b0032002b002c00320032002c0033002c002d00330033002d0033002d002e00330033002e0034002e002f0034003500300036003000310036003600310037003100320037003700320038003200330038003800330039003300340039003a0035003b00350036003b003b0036003c00360037003c003c0037003d00370038003d003d0038003e00380039003e003f003a0040003a003b00400040003b0041003b003c00410041003c0042003c003d00420042003d0043003d003e00430044003f0045003f0040004500450040004600400041004600460041004700410042004700470042004800420043004800490044004a00440045004a004a0045004b00450046004b004b0046004c00460047004c004c0047004d00470048004d004e0049004f0049004a004f004f004a0050004a004b00500050004b0051004b004c00510051004c0052004c004d00520053004e0054004e004f00540054004f0055004f0050005500550050005600500051005600560051005700510052005700
+  m_IndexBuffer: 070000000800000001000800080001000900010002000900090002000a00020003000a000a0003000b00030004000b000b0004000c00040005000c000c0005000d00050006000d000e0007000f00070008000f000f0008000f00080009000f000f000900100009000a00100010000a0011000a000b00110011000b0011000b000c00110011000c0012000c000d00120013000e0014000e000f00140014000f0015000f0010001500150010001600100011001600160011001700110012001700180013001900130014001900190014001a00140015001a001a0015001b00150016001b001b0016001c00160017001c001d0018001e00180019001e001e0019001f0019001a001f001f001a0020001a001b00200020001b0021001b001c00210022001d0023001d001e00230023001e0024001e001f00240024001f0025001f0020002500250020002600200021002600270022002800220023002800280023002900230024002900290024002a00240025002a002a0025002b00250026002b002c0027002d00270028002d002d0028002e00280029002e002e0029002f0029002a002f002f002a0030002a002b00300031002c0032002c002d00320032002d0033002d002e00330033002e0034002e002f00340034002f0035002f0030003500360031003700310032003700370032003800320033003800380033003900330034003900390034003a00340035003a00a4009b00a5009b009c00a500a5009c00a6009c009d00a600a6009d00a7009d009e00a700a7009e00a8009e009f00a800a8009f00a9009f00a000a900a900a000aa00a000a100aa00aa00a100ab00a100a200ab00ab00a200ac00a200a300ac00ad00a400ae00a400a500ae00ae00a500af00a500a600af00af00a600af00a600a700af00af00a700b000a700a800b000b000a800b100a800a900b100b100a900b100a900aa00b100b100aa00b200aa00ab00b200b200ab00b300ab00ac00b300b400ad00b500ad00ae00b500b500ae00b600ae00af00b600b600af00b700af00b000b700b700b000b800b000b100b800b800b100b900b100b200b900b900b200ba00b200b300ba00bb00b400bc00b400b500bc00bc00b500bd00b500b600bd00bd00b600be00b600b700be00be00b700bf00b700b800bf00bf00b800c000b800b900c000c000b900c100b900ba00c100c200bb00c300bb00bc00c300c300bc00c300bc00bd00c300c300bd00c400bd00be00c400c400be00c500be00bf00c500c500bf00c500bf00c000c500c500c000c600c000c100c600c700c200c800c200c300c800c800c300c900c300c400c900c900c400ca00c400c500ca00ca00c500cb00c500c600cb00cc00c700cd00c700c800cd00cd00c800ce00c800c900ce00ce00c900cf00c900ca00cf00cf00ca00d000ca00cb00d000d100cc00d200cc00cd00d200d200cd00d300cd00ce00d300d300ce00d400ce00cf00d400d400cf00d500cf00d000d500d600d100d700d100d200d700d700d200d800d200d300d800d800d300d900d300d400d900d900d400da00d400d500da00db00d600dc00d600d700dc00dc00d700dd00d700d800dd00dd00d800de00d800d900de00de00d900df00d900da00df00e000db00e100db00dc00e100e100dc00e200dc00dd00e200e200dd00e300dd00de00e300e300de00e400de00df00e400e500e000e600e000e100e600e600e100e700e100e200e700e700e200e800e200e300e800e800e300e900e300e400e900ea00e500eb00e500e600eb00eb00e600ec00e600e700ec00ec00e700ed00e700e800ed00ed00e800ee00e800e900ee00ef00ea00f000ea00eb00f000f000eb00f100eb00ec00f100f100ec00f200ec00ed00f200f200ed00f300ed00ee00f3003b003c003d003b003d003e003f00410040003f004200410043004400450043004500460047004900480047004a0049004b004c004d004b004d004e004f00510050004f005200510053005400550053005500560057005900580057005a0059005b005c005d005b005d005e005f00610060005f006200610063006400650063006500660067006900680067006a0069006b006c006d006b006d006e006f00710070006f007200710073007400750073007500760077007900780077007a0079007b007c007d007b007d007e007f00810080007f008200810083008400850083008500860087008900880087008a0089008b008c008d008b008d008e008f00910090008f009200910093009400950093009500960097009900980097009a009900f400f500f600f400f600f700f800fa00f900f800fb00fa00fc00fd00fe00fc00fe00ff0000010201010100010301020104010501060104010601070108010a01090108010b010a010c010d010e010c010e010f0110011201110110011301120114011501160114011601170118011a01190118011b011a011c011d011e011c011e011f0120012201210120012301220124012501260124012601270128012a01290128012b012a012c012d012e012c012e012f0130013201310130013301320134013501360134013601370138013a01390138013b013a013c013d013e013c013e013f0140014201410140014301420144014501460144014601470148014a01490148014b014a014c014d014e014c014e014f0150015201510150015301520154015501560154015601570158015a01590158015b015a015c015d015e015c015e015f0160016201610160016301620164016501660164016601670168016a01690168016b016a016c016d016e016c016e016f0170017201710170017301720174017501760174017601770178017a01790178017b017a017c017d017e017c017e017f0180018201810180018301820184018501860184018601870188018a01890188018b018a018c018d018e018c018e018f0190019201910190019301920194019501960194019601970198019a01990198019b019a019c019d019e019c019e019f01a001a201a101a001a301a201a401a501a601a401a601a701a801aa01a901a801ab01aa01ac01ad01ae01ac01ae01af01b001b201b101b001b301b201b401b501b601b401b601b701b801ba01b901b801bb01ba01bc01bd01be01bc01be01bf01c001c201c101c001c301c201
   m_VertexData:
     serializedVersion: 3
-    m_VertexCount: 88
+    m_VertexCount: 452
     m_Channels:
     - stream: 0
       offset: 0
@@ -829,8 +5130,8 @@ Mesh:
       offset: 0
       format: 0
       dimension: 0
-    m_DataSize: 6336
-    _typelessdata: 00000000000000007fd0ff3ebbac0f3b8e34553d00a77f3fd7ff7fbf00000000a8de0f3b000080bf000000000000000000000000f9ff7f3f0000403f000000000000000000000000b8bbb53e00000000b8bbb53e3d2e353f8d34553dc95d343f779c34bf00000000346d353f000080bf0000000000000000000000000000803f0000303f0000000000000000000000002caafe3e0000000080c2bab23fa57f3f8d34553d2f23fabb1c7afa3b0000000016fe7f3f000080bf0000000000000000000000000000803f0000203f000000000000000000000000d8f9b23e00000000d8f9b2be3d2e353f8e34553dca5d34bf779c343f00000000336d353f000080bf000000000000000000000000cfff7f3f0000103f000000000000000000000000589a3bb3000000007fd0ffbe51996a3c8d34553d6ea07fbf44f97f3f00000000d8ea6a3c000080bf00000000000000000000000032ff7f3f0000003f000000000000000000000000012fb8be00000000fd2eb8be2ee732bf8e34553d2da036bfa3df363f00000000592533bf000080bf000000000000000000000000c0fc7f3f0000e03e000000000000000000000000999102bf00000000affad0317fa67fbf8e34553d654e933b958193bb0000000056ff7fbf000080bf00000000000000000000000059f97f3f0000c03e0000000000000000000000006688b6be000000006f88b63e2ce732bf8d34553d2ea0363fa5df36bf00000000582533bf000080bf00000000000000000000000081fa7f3f0000a03e000000000000000000000000589abb33000000007fd0ff3ebbac0f3b8e34553d00a77f3fd7ff7fbf00000000a8de0f3b000080bf000000000000000000000000f9ff7f3f0000803e000000000000000000000000f6b68bbdd2636e3fe637173f1e7983bae3a4bbbd4eec7e3fbdfc7fbf0f59233c088ebcb8000080bf0000000000000000000000000000803f0000403f93b8a83eee911b3900000000c9fa853e55e1713f1794e93e7500353fc80a7ebddb56343fb60035bf9192a6bda5d5333f000080bf0000000000000000000000000000803f0000303f93b8a83eee911b3900000000eb24cb3e4e157c3f01cd033ebaed7f3ffc59c13c19fb2f3a2480153b1faeffbd19ff7d3f000080bf0000000000000000000000000000803f0000203f93b8a83eee911b3900000000f335853ebe75833fb5ad49be8b8b353f91b2e93dc61c32bf1d75343f1277c3bd99ed333f000080bf0000000000000000000000006cf87f3f0000103f93b8a83eee911b390000000040ad8bbd8c19863ff476abbeb777133ca690213e72c87cbf56fa7f3f965b32bc29aaf13b000080bf000000000000000000000000c8d27f3f0000003f93b8a83eee911b3900000000fcfccdbe1662843fa3ae4ebe431634bf71ac033ebff132bf04bf353fc6c4a53d4a1833bf000080bf000000000000000000000000d2dd7f3f0000e03e93b8a83eee911b3900000000c2310abf3a6f7e3ffcf6043ec1c07fbf8edd2b3df4bb543ce2a5fabbf8c7ff3df0fc7dbf000080bf000000000000000000000000e5fb7f3f0000c03e93b8a83eee911b39000000001164cbbee48f733f538ce93ee68d33bf220548bd3d0b363ff44536bf8bc9c13df71d32bf000080bf0000000000000000000000000000803f0000a03e93b8a83eee911b3900000000ebb68bbdd2636e3fe637173f1e7983bae3a4bbbd4eec7e3fbdfc7fbf0f59233c088ebcb8000080bf0000000000000000000000000000803f0000803e93b8a83eee911b39000000004b7fa43c3732fb3fad7b2f3f0d879f3bfdbe33bbfafe7f3ffe5b7fbf936d903d0b78a53b000080bf0000000000000000000000000000803f0000403f96f92e3fee919b3a000000008cb5a73e8900f93f3f540e3f1319353f54df2bbd1e9f343f1f8a34bfccf3c83ca363353f000080bf0000000000000000000000000000803f0000303f96f92e3fee919b3a000000002c8be93e3441f93f4b4e7d3e3ed27f3fccf518bdf69c9b3aac4e25bb9a5512bdf4d57f3f000080bf0000000000000000000000000000803f0000203f96f92e3fee919b3a000000002582a83effd4fb3fe5e07fbd5a18353f08de0f3cf8ed34bfd88a343fe73e9abdd077343f000080bf000000000000000000000000f2ff7f3f0000103f96f92e3fee919b3a000000003c269e3cdd39ff3f1fd441be3a0b283a95fa8d3d50627fbf1a5c7f3f827c90bd0ea68bbb000080bf00000000000000000000000034f77f3f0000003f96f92e3fee919b3a00000000995b94bea6b70040570c75bd3ddb33bf1d67de3d890a34bf6a92343f3d10c9bc5a5b35bf000080bf00000000000000000000000084cd7f3f0000e03e96f92e3fee919b3a00000000e03ed6be7f9600409d30803eca9c7ebf8ba2d43d087cb63b4862f0ba1599133d53d57fbf000080bf00000000000000000000000043d57f3f0000c03e96f92e3fee919b3a00000000b9c693be0394fe3fad200f3fac3733bff4d76b3d4d35363f7d3535bf426e9a3dd6cb33bf000080bf00000000000000000000000078fd7f3f0000a03e96f92e3fee919b3a00000000747fa43c3732fb3fad7b2f3f0d879f3bfdbe33bbfafe7f3ffe5b7fbf936d903d0b78a53b000080bf0000000000000000000000000000803f0000803e96f92e3fee919b3a00000000d8fa963d233d3e40d8fd183f1afffb3b92a9cf3c01e97f3f81e77fbfe570d83c6009e63b000080bf0000000000000000000000000000803f0000403f256c883f2243833b000000008bf2d43e4ec23d40478bcb3e95d75d3f73abd53b747eff3e4083ffbe88d2d23b3dd65d3f000080bf0000000000000000000000000000803faaaa2a3f256c883f2243833b00000000740ad63e68f43d4047548db9718d5d3f2b916b3ce53400bf0a42003fb431a4bc737e5d3f000080bf0000000000000000000000000000803f5655153f256c883f2243833b000000006450923d17a43e40c1114abe8c1c69bb1325293dafc77fbf61e87f3f4698d8bc016c98bb000080bf0000000000000000000000004afd7f3f0000003f256c883f2243833b00000000cd558bbe7f1f3f401fcf403b34545dbfd282763d1d70ffbe5eb9ff3ea83cd3bba5c65dbf000080bf00000000000000000000000042da7f3f5655d53e256c883f2243833b000000000a748cbe35ed3e40a206ce3e74db5cbf652f563d4dc2003f43ad00bf227da43c2c405dbf000080bf000000000000000000000000f2f07f3fabaaaa3e256c883f2243833b00000000e1fa963d223d3e40d8fd183f1afffb3b92a9cf3c01e97f3f81e77fbfe570d83c6009e63b000080bf0000000000000000000000000000803f0000803e256c883f2243833b00000000a485963d08037e4006331d3f32548d3ba3bfa43c22f27f3f2fea7fbf6fa1cfbc93049e3b000080bf0000000000000000000000000000803f0000403fdc9dbd3fee911b3c0000000097fac13e90a77e403378e13e03295c3fe0e9453d490c023fe4e601bf145cc7bc68815c3f000080bf0000000000000000000000000000803faaaa2a3fdc9dbd3fee911b3c00000000342ac63e67f97e40c094a73dc8695e3fe37c7d3dc488fbbe98fefb3eb24c573ac0d85e3f000080bf000000000000000000000000a3ff7f3f5655153fdc9dbd3fee911b3c000000006483923d299f7e408152d3bd47acacbbdcb63e3d03b87fbf6aea7f3f838dcf3ca41b86bb000080bf0000000000000000000000007cf87f3f0000003fdc9dbd3fee911b3c0000000056e176be93f47d4000d9ac3da8395fbf701c923c1a7cfabec4a4fa3e3fc8c43c82245fbf000080bf00000000000000000000000000dd7f3f5655d53edc9dbd3fee911b3c00000000e30b71be66a87d4096fce23e241a5cbf42fd9c3b20ba023fdcba02bf89bdbbba801a5cbf000080bf0000000000000000000000000000803fabaaaa3edc9dbd3fee911b3c00000000ac85963d08037e4006331d3f32548d3ba3bfa43c22f27f3f2fea7fbf6fa1cfbc93049e3b000080bf0000000000000000000000000000803f0000803edc9dbd3fee911b3c0000000031c4b73cceac9f404db10e3f463fd7bbecd5b33d6e017f3f18837ebfee67dcbd9814403b000080bf0000000000000000000000000000803f0000403fd9e1f73f83ec973c00000000f7479d3e5a5ea040c4f2c73e522f5b3fa9501d3e9b90fc3ed829ffbed790ccbb0ef05d3f000080bf000000000000000000000000f3ff7f3faaaa2a3fd9e1f73f83ec973c0000000035399e3e37ca9f401ffd703d6eab5b3f197bca3da6ff00bf407bfd3eea55cf3de3e85c3f000080bf0000000000000000000000004dfe7f3f5655153fd9e1f73f83ec973c00000000f660b23c3c809e408c0bdbbdb57b02bc221cb7bc8ced7fbfbe827e3f9892db3d1a0929bc000080bf0000000000000000000000008cfe7f3f0000003fd9e1f73f83ec973c00000000d60786bef2d19d4036a0843d03435ebf110fb3bdec13fabe77d6fa3e8ad5a53b482b5fbf000080bf000000000000000000000000b0cd7f3f5655d53ed9e1f73f83ec973c00000000ca7984be7f689e4072cdc83e45345dbf3a9904bdad97003fe089febe56a8cfbdd3995cbf000080bf0000000000000000000000000000803fabaaaa3ed9e1f73f83ec973c0000000050c4b73cceac9f404db10e3f463fd7bbecd5b33d6e017f3f18837ebfee67dcbd9814403b000080bf0000000000000000000000000000803f0000803ed9e1f73f83ec973c00000000f900d4bead1cfe40c07c953e1c55353bc57f853d5e747f3f72a77fbf625e53bd7b32c93b000080bf0000000000000000000000000000803f0000403f1cee6740ee919b3d00000000ec5a41bee23ffe40c417713dca117f3faad5ad3dada9ebbb3d5b933bb8a7023dfddd7f3f000080bf00000000000000000000000023fd7f3f0000203f1cee6740ee919b3d00000000f90ed5befaa4fd404ad929beeee0cbbbdecdba3aaafe7fbf72a77f3f625e533d7b32c9bb000080bf0000000000000000000000007cf57f3f0000003f1cee6740ee919b3d00000000b6f926bfb67bfd4079c37c3d37f47fbfb3aa95bcf383a63bc95b93bbb8a702bdfddd7fbf000080bf0000000000000000000000000000803f0000c03e1cee6740ee919b3d00000000f800d4bead1cfe40c07c953e1c55353bc57f853d5e747f3f72a77fbf625e53bd7b32c93b000080bf0000000000000000000000000000803f0000803e1cee6740ee919b3d000000007b1ad1be7e230f41a5a9803e759d1e3b1835c53d44cf7e3f2af97fbf9e6064bc61b7773b000080bf0000000000000000000000000000803f0000403fab828b404a81dd3d000000000cd158be14fb0e41bf2a503dc4b57f3fd168413d72a4c0bb1fa63d3b791b813d5f7d7f3f000080bf00000000000000000000000046f87f3f0000203fab828b404a81dd3d0000000072b2d1be0abc0e41ca1e18be607b5cbb5f74f3bcafe27fbf2af97f3f9e60643c61b777bb000080bf00000000000000000000000056ea7f3f0000003fab828b404a81dd3d00000000065c1bbf84e40e410649563da2f37fbf628e9e3cffbedb3a5ea73dbb791b81bd5f7d7fbf000080bf0000000000000000000000000000803f0000c03eab828b404a81dd3d000000007a1ad1be7e230f41a5a9803e759d1e3b1835c53d44cf7e3f2af97fbf9e6064bc61b7773b000080bf0000000000000000000000000000803f0000803eab828b404a81dd3d00000000e7e5e2be2c4b1f4152b4ca3d5a87193ad3e5573ed03e7a3fc1f37fbff5b799bc943f983b000080bf0000000000000000000000000000803f0000403f6058a74083ec173e0000000047f88abe6cde1e4168d487bd22a57f3f9037533dba622dbc5a32a13a0266363ee8e77b3f000080bf0000000000000000000000000afa7f3f0000203f6058a74083ec173e00000000d61be3be10571e41f4c76bbe136ff5ba75b214be3d497dbfc1f37f3ff5b7993c943f98bb000080bf00000000000000000000000031817f3f0000003f6058a74083ec173e000000005a821bbf97c41e41b0a184bd78f97fbf9a57663c67c2a9ba5735a1ba026636bee8e77bbf000080bf0000000000000000000000000000803f0000c03e6058a74083ec173e00000000e6e5e2be2c4b1f4151b4ca3d5a87193ad3e5573ed03e7a3fc1f37fbff5b799bc943f983b000080bf0000000000000000000000000000803f0000803e6058a74083ec173e00000000a61fe5be4fe42e4101bb30be4d04f03ad5048f3e2acf753f1d8e7fbf4dbd693d4dcd70bc000080bf0000000000000000000000000000803f0000403f6861c940ee354a3e0000000018829fbe4f3b2e41168c9abe86ea7f3f63eecabc4d9fd33b839a0cb9a7237d3ef40d783f000080bf000000000000000000000000b1b07f3f0000203f6861c940ee354a3e00000000e81ae5be1ad32d418f39debefa9e093b67f65bbe03067abf1d8e7f3f4dbd69bd4dcd703c000080bf00000000000000000000000009517f3f0000003f6861c940ee354a3e000000006f8014bf307a2e4151929cbee5e87ebf22e2b63db5c2bbbcdd7c0c39a7237dbef40d78bf000080bf00000000000000000000000096ff7f3f0000c03e6861c940ee354a3e00000000a51fe5be4fe42e4101bb30be4d04f03ad5048f3e2acf753f1d8e7fbf4dbd693d4dcd70bc000080bf0000000000000000000000000000803f0000803e6861c940ee354a3e000000002faba6bec2283e41fb4fedbeb030703b03d4a23e16b5723feec47fbfeeff283d7d7a23bc000080bf000000000000000000000000f9ff7f3f0000403fa52bf5402243833e00000000937b67be35a43d41fb9b0ebf32fd7f3f756317bc3328d839336b133b2e87923eb24a753f000080bf000000000000000000000000a6e27f3f0000203fa52bf5402243833e0000000088e5a6bec7403d41ea3227bf0ef459ba711082be209a77bfeec47f3feeff28bd7d7a233c000080bf000000000000000000000000ee5b7f3f0000003fa52bf5402243833e00000000aa40dabe13c63d41061f0fbf7f437fbfb7fa953ded01a0bc326b13bb2c8792beb24a75bf000080bf000000000000000000000000c5fb7f3f0000c03ea52bf5402243833e000000002faba6bec2283e41fa4fedbeb030703b03d4a23e16b5723feec47fbfeeff283d7d7a23bc000080bf000000000000000000000000f9ff7f3f0000803ea52bf5402243833e000000003fcdb9be362d4d41fe264fbfc93f5e3948be9e3e7f62733fa4ab7fbff44045bd5b7a823c000080bf000000000000000000000000acff7f3f0000403fc64619416ce3a63e00000000f9d196be0fee4c4137f95fbfb1187f3f2901a43d9f34cebc9448f93af8768e3ec0e3753f000080bf000000000000000000000000f1ff7f3f0000203fc64619416ce3a63e0000000001efb9bedf924c41567370bf7f2b6bbbaa0b7cbe551f78bfa4ab7f3ff440453d5b7a82bc000080bf000000000000000000000000d09d7f3f0000003fc64619416ce3a63e000000000a70dcbe34d34c411a6b5fbff9f57fbf4f7d84bc6969da3bf74ff9baf8768ebec0e375bf000080bf00000000000000000000000031f37f3f0000c03ec64619416ce3a63e000000003ecdb9be362d4d41fe264fbfc93f5e3948be9e3e7f62733fa4ab7fbff44045bd5b7a823c000080bf000000000000000000000000acff7f3f0000803ec64619416ce3a63e000000005b8cdabe3c7e5c41174f8abf1f47ac3b857f7d3e2707783f09ff7fbf01c0273bd3619c3b000080bf0000000000000000000000000efc7f3f0000403fef934c418570d03e000000000a2dc9be75605c41bd818ebf76dd7f3ff62cf73c942f44bc01c4aa3bd2185c3e5c037a3f000080bf000000000000000000000000dffa7f3f0000203fef934c418570d03e00000000f7b9dabe73435c41e7a792bfc30aa9bb61773abe67b77bbf09ff7f3f01c027bbd3619cbb000080bf000000000000000000000000d2e27f3f0000003fef934c418570d03e000000007721ebbe27615c415e778ebffdd67fbf188a103d70811fbb01c4aabbd2185cbe5c037abf000080bf0000000000000000000000000000803f0000c03eef934c418570d03e000000005b8cdabe3c7e5c41174f8abf1f47ac3b857f7d3e2707783f09ff7fbf01c0273bd3619c3b000080bf0000000000000000000000000efc7f3f0000803eef934c418570d03e00000000f2bab8bea0e16b41f179a6bfde7b0d3c6206763edd7d783f116c7fbfe4a2883dee42fabb000080bf0000000000000000000000004efe7f3f0000403fedaeb2417fd0ff3e00000000f2bab8bea0e16b41f179a6bfc8f77f3f387280bc5c0012bbca17a93b221e423ec95a7b3f000080bf00000000000000000000000050e67f3f0000203fedaeb2417fd0ff3e00000000f2bab8bea0e16b41f179a6bfa40ddbba60af0dbe8b897dbf116c7f3fe6a288bd3642fa3b000080bf00000000000000000000000026f97f3f0000003fedaeb2417fd0ff3e00000000f2bab8bea0e16b41f179a6bf5e2f7ebf91caf03ddd358fbc8616a9bb231e42bec95a7bbf000080bf0000000000000000000000000000803f0000c03eedaeb2417fd0ff3e00000000f2bab8bea0e16b41f179a6bf997c0d3c6206763edd7d783f116c7fbfe5a2883d7942fabb000080bf0000000000000000000000004efe7f3f0000803eedaeb2417fd0ff3e00000000
+    m_DataSize: 32544
+    _typelessdata: 0000000000000000de23b33eaef21b3bd15d633dc59a7f3fd1ff7fbf0000000054301c3b000080bf000000000000000000000000de3f6c3f0000403f000000000000000000000000c0599c3e00000000c089343eee9c5d3fd15d633dacbafe3e5f1fffbe000000008af45d3f000080bf000000000000000000000000e7ca6e3faaaa2a3f000000000000000000000000a3149a3e00000000bfea31bec5125d3fd15d633d914c00bf497f003f000000002a6a5d3f000080bf00000000000000000000000033777e3f5655153f000000000000000000000000955f03b300000000de23b3be3d870e3cd15d633d78987fbf83fd7f3f0000000095bf0e3c000080bf000000000000000000000000d767783f0000003f00000000000000000000000070cd9ebe00000000895e37be56c45cbfd15d633d58d300bf4606013f000000009c1b5dbf000080bf000000000000000000000000e6d3753f5655d53e00000000000000000000000092a59dbe00000000e608363ead7e5cbfd25d633d6f4a013f8b7d01bf00000000d7d55cbf000080bf00000000000000000000000074597b3fabaaaa3e000000000000000000000000955f833300000000de23b33eaef21b3bd15d633dc59a7f3fd1ff7fbf0000000054301c3b000080bf000000000000000000000000de3f6c3f0000803e0000000000000000000000007227ca3d08c0793f6973c83e30b0b53bd1e7a5bc8df17f3fa7dd7dbfd1af033e7fc9043c000080bf000000000000000000000000ca5b663f0000403f3d8cf43ef59e9e390000000067d2c03e3cba723f6be5683e68c65d3f6823d7bd7707fa3e2791fabe01bc8d3c74345f3f000080bf000000000000000000000000b071703faaaa2a3f3d8cf43ef59e9e3900000000026ebd3e844b773f7bfdbbbd715a5b3f530f4fbd715903bff975013f6af3e3bdbf015b3f000080bf0000000000000000000000001a087e3f5655153f3d8cf43ef59e9e39000000009e28ca3d5431813f397f78bec2768e3b5247b03d290c7fbfb4dd7d3f36c203be0a76debb000080bf0000000000000000000000008a535f3f0000003f3d8cf43ef59e9e390000000056c030beb1a8843ff861b4bd85fd58bf58c12e3e1c9e00bf18bd013f05aba4bc2ca15cbf000080bf0000000000000000000000007a9c4c3f5655d53e3d8cf43ef59e9e39000000004fbd38be199c823fcc8e6d3e43925bbfc8f8f23dff11003f2a96fabe3ca9e03d52785dbf000080bf0000000000000000000000004293573fabaaaa3e3d8cf43ef59e9e39000000007927ca3d08c0793f6973c83e30b0b53bd1e7a5bc8df17f3fa7dd7dbfd1af033e7fc9043c000080bf000000000000000000000000ca5b663f0000803e3d8cf43ef59e9e3900000000900e833e5de5f93f1821c63e22eafebafc3380bd587f7f3fbd787ebfe33adf3d0d8da03b000080bf0000000000000000000000001d36613f0000403fce11813ff59e1e3b0000000016370b3f4c58f93f3bbbd43df1427f3f18699bbdea99debaa31db7bbf101c4bd22d27e3f000080bf000000000000000000000000ed17773f0000203fce11813ff59e1e3b0000000061ad843eb96a004035fe34be5326173cfbcb033e19dc7dbfbd787e3fe33adfbd0d8da0bb000080bf0000000000000000000000006f4d4f3f0000003fce11813ff59e1e3b00000000363370bc7a970040745eda3dcd657dbf8866113e49a3043c321db73bf101c43d22d27ebf000080bf000000000000000000000000daa7063f0000c03ece11813ff59e1e3b00000000910e833e5de5f93f1821c63e22eafebafc3380bd587f7f3fbd787ebfe33adf3d0d8da03b000080bf0000000000000000000000001d36613f0000803ece11813ff59e1e3b00000000e904a13e9d343c402038023f70f233bb2ffc88bdfd6c7f3f12c37ebf7703c93d46bc7b3b000080bf00000000000000000000000022f9643f0000403f587fcd3f1ed6053c000000008635113f233a3c40e5f6833e1b757f3f154385bd414d03ba703ec5bb3abdccbd80b67e3f000080bf000000000000000000000000c1565e3f0000203f587fcd3f1ed6053c00000000eb95a23e1b753f40bb03423bea25183ce421083e71b77dbf12c37e3f7703c9bd46bc7bbb000080bf000000000000000000000000e005313f0000003f587fcd3f1ed6053c000000006bd7883dc1623f400ff4843e76c87dbf5745063e0230eb3bf33dc53b3abdcc3d80b67ebf000080bf00000000000000000000000084233c3f0000c03e587fcd3f1ed6053c00000000ea04a13e9d343c402038023f70f233bb2ffc88bdfd6c7f3f12c37ebf7703c93d46bc7b3b000080bf00000000000000000000000022f9643f0000803e587fcd3f1ed6053c00000000e8abe83e456a7d40d699033f46473b3cb67c5b3d8e9d7f3fc0757cbfacaf293ebe0d1d3b000080bf000000000000000000000000fe3c583f0000403faf6c1240f59e9e3c00000000fe5d283f7bf07a402ee79b3e22bc7d3f6ee107be34bb4bbbc574c13b8f60a93cd9f07f3f000080bf0000000000000000000000006170783f0000203faf6c1240f59e9e3c000000007667e73e3ddc7c40a454c23d9830c2b90dcf483c13fb7fbfc0757c3facaf29bebe0d1dbb000080bf00000000000000000000000022a2723f0000003faf6c1240f59e9e3c0000000039c7723e67767f40256d9c3e4be77abf8d4d4b3ee06edc3a5e75c1bb8f60a9bcd9f07fbf000080bf000000000000000000000000ddf1513f0000c03eaf6c1240f59e9e3c00000000e9abe83e456a7d40d699033f46473b3cb67c5b3d8e9d7f3fc0757cbfacaf293ebe0d1d3b000080bf000000000000000000000000ff3c583f0000803eaf6c1240f59e9e3c00000000ac71263fe97a9e40bba5cc3ef8dce63c6d4c103ec1577d3f1e5a79bf21cd673e7f5393bb000080bf00000000000000000000000033e1563f0000403f496245403ae71a3d000000002298543fe7779c40fc255e3e3c237b3f14a146beb5af533a0762a93c2ba2de3d866d7e3f000080bf00000000000000000000000061ad7b3f0000203f496245403ae71a3d00000000dc7c243fc8319d40cba6043ddf6c57bc216c9cbde23a7fbf1e5a793f21cd67be7f53933b000080bf000000000000000000000000cc587a3f0000003f496245403ae71a3d00000000d22ff23e63209f407d755c3e074a77bfb85b843e190306bc0762a9bc2ba2debd866d7ebf000080bf00000000000000000000000020df633f0000c03e496245403ae71a3d00000000ac71263fe97a9e40bba5cc3ef8dce63c6d4c103ec1577d3f1e5a79bf21cd673e7f5393bb000080bf00000000000000000000000033e1563f0000803e496245403ae71a3d00000000ff58683f2917bd40308b6d3edf29063da23d263ef8767c3fb00b7abfcf8c5b3e92073bbb000080bf0000000000000000000000008ad3693f0000403f6c4581401ed6853d00000000c4f9853f1077bb4086f8ac3d53b97b3f325f3abe67c6cdba554ad23c8042053ee8bc7d3f000080bf0000000000000000000000009672733f0000203f6c4581401ed6853d000000004a62663f99d8bb40917b83bd760498bce641c8bd9aba7ebfb00b7a3fcf8c5bbe92073b3b000080bf000000000000000000000000c4577d3f0000003f6c4581401ed6853d00000000ae69413fa582bd407f3aab3dd91678bfe17b7c3e705feebb554ad2bc804205bee8bc7dbf000080bf000000000000000000000000c2786f3f0000c03e6c4581401ed6853d00000000ff58683f2917bd40308b6d3edf29063da23d263ef8767c3fb00b7abfcf8c5b3e92073bbb000080bf0000000000000000000000008ad3693f0000803e6c4581401ed6853d00000000e2a2893fb14ddc405d018a3ddf3d153d4fec3d3ea4627b3f1c127cbf32af323e236c6a3b000080bf00000000000000000000000076835b3f0000403f7c80a740f886d43d00000000bba6973fd615db400ccb49bd6a657d3fae6611be4ed10fbc73bbfb3c60d31c3e8cdb7c3f000080bf00000000000000000000000025fa593f0000203f7c80a740f886d43d00000000a4b9883f142bdb40424825be9db2ccbc301bf7bd990c7ebf1c127c3f32af32be236c6abb000080bf000000000000000000000000a6497e3f0000003f7c80a740f886d43d00000000af38763f8a59dc40b17946bd21777abf65c5533e3b5fd5ba73bbfbbc60d31cbe8cdb7cbf000080bf0000000000000000000000009e3b743f0000c03e7c80a740f886d43d00000000e2a2893fb14ddc405d018a3ddf3d153d4fec3d3ea4627b3f1c127cbf32af323e236c6a3b000080bf00000000000000000000000076835b3f0000803e7c80a740f886d43d00000000fbe79f3fe700fb40848b13be83e3df3ce399133ee03a7d3fc5127ebfb203fa3d9cd01d3c000080bf000000000000000000000000c79d733f0000403fbb7dda40f59e1e3e00000000551daa3f6c61fa40007b6abedbf57e3f5653b6bd95c45bbc0210bf3c3cc8e33d74577e3f000080bf000000000000000000000000de0a7c3f0000203fbb7dda40f59e1e3e0000000019679f3f4067fa407e8e9fbe51059ebc9c1aa0bd342b7fbfc5127e3fb203fabd9cd01dbc000080bf000000000000000000000000b8227e3f0000003fbb7dda40f59e1e3e00000000aa03953f8707fb409ad768beeae67cbf41b61e3efc5ebf3b0210bfbc3cc8e3bd74577ebf000080bf0000000000000000000000001e5c773f0000c03ebb7dda40f59e1e3e00000000fbe79f3fe700fb40848b13be83e3df3ce399133ee03a7d3fc5127ebfb203fa3d9cd01d3c000080bf000000000000000000000000c79d733f0000803ebb7dda40f59e1e3e0000000007f2a73f795b0d41417c66bed5629d3cd697c93d93b57e3f19d77fbfdd99003d55a3843c000080bf0000000000000000000000009a68783f0000403f8882134152d9613e00000000a22aae3fc3460d411dec8cbebff47f3f3fb670bb7ad094bc1b92963cace2903db3507f3f000080bf000000000000000000000000194c7e3f0000203f8882134152d9613e00000000a5b6a73fe73e0d41c396a5bebea48fbc312230bd4cb97fbf19d77f3fdd9900bd55a384bc000080bf0000000000000000000000002692793f0000003f8882134152d9613e000000002a4da13fb2530d41ae168cbece867fbfe018723dcab2683c1b9296bcace290bdb3507fbf000080bf000000000000000000000000f9db743f0000c03e8882134152d9613e0000000007f2a73f795b0d41417c66bed5629d3cd697c93d93b57e3f19d77fbfdd99003d55a3843c000080bf0000000000000000000000009a68783f0000803e8882134152d9613e00000000b724a73f4c2225419c35d6becfe79a3cfd011d3e34ed7c3f91f37fbffc5ce1ba92f19e3c000080bf00000000000000000000000079f97b3f0000403f3a269641de23b33e00000000b724a73f4c2225419c35d6be9b797f3f4387713d9300ccbce9d99c3cd517c53dbec37e3f000080bf000000000000000000000000deb27c3f0000203f3a269641de23b33e00000000b724a73f4c2225419c35d6be3f479ebc43091fbd57c27fbf91f37f3fb45ce13ac0f19ebc000080bf00000000000000000000000054315f3f0000003f3a269641de23b33e00000000b724a73f4c2225419c35d6be95947fbf6f77633d4ab8623c98d99cbcd517c5bdbec37ebf000080bf000000000000000000000000bec8663f0000c03e3a269641de23b33e00000000b724a73f4c2225419c35d6be2de89a3cfd011d3e34ed7c3f91f37fbfce5ce1baaff19e3c000080bf00000000000000000000000079f97b3f0000803e3a269641de23b33e00000000a055c33fe3d0294128d461bf8f02c03e37ec33beb80369bf55896cbf09fe19be8a0cb4be0000803f676d1f3d0000803f000000002cd77f3f0000803e0000803f9931db3eb2f3ce3d9748cd3fa53b2341fa6be6be4e21003fff8914bfc87b24bf69255bbf3587e2be82da88be0000803f676d1f3d0000803f0000000000f7753f0000803e000000009931db3eb2f3ce3d820b813f99c92241eb23bdbe0a0219bf8eae21bf23dafcbe978f4abf8a19bb3ea406fb3e0000803f676d1f3d0000803f000000005a777a3f0000403f000000009931db3eb2f3ce3d16316e3fd75e294121304dbfd3d715bf17e561bef7bb47bf26ac4ebfca3a8e3d7a05163f0000803f676d1f3d0000803f000000000d347e3f0000403f0000803f9931db3eb2f3ce3da055c33fe3d0294128d461bf2685eb3eb64c623f2507ab3d0b7860bf5df6df3e7c594c3e000080bf676d1f3d0000803f00000000d2e47e3f0000803e0000803f9931db3eb2f3ce3d9748cd3fa53b2341fa6be6be0902193f8fae213f23dafc3e988f4abf8919bb3ea106fb3e000080bf676d1f3d0000803f0000000089617e3f0000803e000000009931db3eb2f3ce3d820b813f99c92241eb23bdbe4f2100bfff89143fc77b243f69255bbf3687e2be81da88be000080bf676d1f3d0000803f000000004aef7d3f0000403f000000009931db3eb2f3ce3d16316e3fd75e294121304dbf891600bf7dce563f97a25a3e70bd5abf59b304bf498d0e3d000080bf676d1f3d0000803f0000000030f27e3f0000403f0000803f9931db3eb2f3ce3dce43dfbf145b4f40d796b1be802aa4be62b8d23eda655abf43535cbe49a568bf3a10b7be0000803fd0fbb03e0000803f0000000088db7f3f0000803e0000803f5e84f03bf409813c4083353df9e64d40e517db3bd8b9353e256eed3e94365ebfce01a23d99c962bf7f09eabe0000803fd0fbb03e0000803f000000007442613f0000803e000000005e84f03bf409813caf7578bcd9bdb33f56b7433ec6aa103ec3ae23bfd67b41bf809708be25cf44bfda1c203f0000803fd0fbb03e0000803f000000008abdd03e0000403f000000005e84f03bf409813cd3e0e6bf0ea6b63f184f26be9a5eb4beed960dbf524641bf0fe7213e988c54bfb8d2083f0000803fd0fbb03e0000803f00000000153f7f3f0000403f0000803f5e84f03bf409813cce43dfbf145b4f40d796b1be4d7019bfe2ae103f521e113f1553bdbe4fd552bfc238dc3e000080bfd0fbb03e0000803f00000000a9b07a3f0000803e0000803f5e84f03bf409813c4083353df9e64d40e517db3bc2aa10bec8ae233fd27b413f7d9708be28cf44bfd61c203f000080bfd0fbb03e0000803f000000008e23503f0000803e000000005e84f03bf409813caf7578bcd9bdb33f56b7433ed6b935be326eedbe90365e3fc201a23d9dc962bf6e09eabe000080bfd0fbb03e0000803f000000007613e63e0000403f000000005e84f03bf409813cd3e0e6bf0ea6b63f184f26be5a8a21bf8688ccbedd3d2a3ffa1ca03e965c6abf85a381be000080bfd0fbb03e0000803f000000000000803f0000403f0000803f5e84f03bf409813c89b100400f401a41ae4001bf65acf73ea87eb8bef82e4cbf4f837fbec413513f413305bf0000803fff31413f0000803f00000000eb617e3f0000803e0000803fe854bc3e7dd5bf3d16b3bc3f8215164143d9abbe04aa953d7a2025bf75ba42bf41b7fdbe846e233f72c616bf0000803fff31413f0000803f00000000b157783f0000803e00000000e854bc3e7dd5bf3dcdc2983f1fe71e417278c1bef6cedbbe09b3ae3e991256bff31e84be7b48573f7b84f33e0000803fff31413f0000803f000000000cf47c3f0000403f00000000e854bc3e7dd5bf3dca72dd3fac11234146100cbfabe5353d7489003f7d195dbf69e00abf87f23c3f9d68cd3e0000803fff31413f0000803f00000000e3b67c3f0000403f0000803fe854bc3e7dd5bf3d89b100400f401a41ae4001bfe7954b3fb3ddc1bd754d193fff219dbd00ce763fcf31823e000080bfff31413f0000803f000000002acd7c3f0000803e0000803fe854bc3e7dd5bf3d16b3bc3f8215164143d9abbefacedb3e16b3aebe9512563ffa1e84be7d48573f6f84f33e000080bfff31413f0000803f00000000b212763f0000803e00000000e854bc3e7dd5bf3dcdc2983f1fe71e417278c1be1baa95bd7e20253f72ba423f40b7fdbe886e233f6cc616bf000080bfff31413f0000803f0000000012d47a3f0000403f00000000e854bc3e7dd5bf3dca72dd3fac11234146100cbf163cb63e188d443ff162083fff1c37bf4f38173fb72fbfbe000080bfff31413f0000803f0000000088707e3f0000403f0000803fe854bc3e7dd5bf3dcf45fb3fbd46444069488bbf390f243ea729233db97c7cbf97b029bff4a53e3f45eb9ebd0000803f5998273e0000803f000000000000803f0000803e0000803fba9f9c3bf3e6443c5003823fd4c5cf3f441fc4be50cec9bde47fc4beca0b6bbfed115bbf91ec003fdf08f3bd0000803f5998273e0000803f000000006462773f0000803e00000000ba9f9c3bf3e6443ce15c57bed150334078eec33eb3eb53bfdb6fa23ec1e3ecbec5e373be3e470c3ffb474d3f0000803f5998273e0000803f000000004c51223f0000403f00000000ba9f9c3bf3e6443cc5ad3c3f52da8740e613a5be827df4be5923273fbc8516bf4243f9be698fb83e40af4b3f0000803f5998273e0000803f0000000096aa773f0000403f0000803fba9f9c3bf3e6443ccf45fb3fbd46444069488bbfb964783f9dbac83db686623eb5a05abee0e8463f739a173f000080bf5998273e0000803f0000000007b67f3f0000803e0000803fba9f9c3bf3e6443c5003823fd4c5cf3f441fc4beb4eb533fe06fa2beb9e3ec3ed3e373be3f470c3ffa474d3f000080bf5998273e0000803f0000000081937b3f0000803e00000000ba9f9c3bf3e6443ce15c57bed150334078eec33e35cec93de77fc43ec90b6b3fed115bbf93ec003fc708f3bd000080bf5998273e0000803f0000000041c0163f0000403f00000000ba9f9c3bf3e6443cc5ad3c3f52da8740e613a5be4d44aa3e1508363fad981e3f0eaa6fbf9409a83e94dd003e000080bf5998273e0000803f0000000057d86c3f0000403f0000803fba9f9c3bf3e6443c105259bff7b82c4070525d3f6a51fb3d8a5871bfe5c29e3ec03c633efb43a93ef4d46a3f0000803f4fdaf03e0000803f00000000def44d3f0000803e0000803f9a6e0f3da588223dba98533e989a54408b2c89bdca48053f34835abf8e5b9b3c723f023f75f2a73eb2c34b3f0000803f4fdaf03e0000803f0000000017393c3f0000803e000000009a6e0f3da588223da1d7d33eed128f40deb96f3ff47d2b3ff6efd0bc21f53d3f62df91be59006a3f72c7933e0000803f4fdaf03e0000803f000000006dcb753f0000403f000000009a6e0f3da588223d6e4c24bf38447640f018ef3f1da7813e41e35fbe893f713fd7285b3c108e793f8bea633e0000803f4fdaf03e0000803f0000000098847f3f0000403f0000803f9a6e0f3da588223d105259bff7b82c4070525d3fbc1a6bbfcf3532beaef4b5bec00eb6be45cb413f81550c3f000080bf4fdaf03e0000803f000000005a4c743f0000803e0000803f9a6e0f3da588223dba98533e989a54408b2c89bdf37d2bbf88efd03c21f53dbf5ddf91be59006a3f76c7933e000080bf4fdaf03e0000803f0000000077eb643f0000803e000000009a6e0f3da588223da1d7d33eed128f40deb96f3fc84805bf35835a3f1c5b9bbc6f3f023f7ef2a73eb2c34b3f000080bf4fdaf03e0000803f000000009e37413f0000403f000000009a6e0f3da588223d6e4c24bf38447640f018ef3f5ab149bf49d20c3f85c78d3e3643173fc9640c3f187a173f000080bf4fdaf03e0000803f00000000ad86793f0000403f0000803f9a6e0f3da588223d9aead93fb5d3df402b52443f6ffea3bed650efbd2ca9703ff957a5be3d616bbfd3b365be0000803f3f21613f0000803f00000000de1c633f0000803e0000803f3c03373eae6b9f3d6219a13f4f62f1404efe653efd9624bfd152553e5aaf3c3f90cf14bf456342bfcbba95be0000803f3f21613f0000803f00000000c3486d3f0000803e000000003c03373eae6b9f3da6a0923f5b19dc40e92fb6bee6aa48bf4aec1ebf8ec45d3c6363bd3e6ffcf7be04f74abf0000803f3f21613f0000803f00000000ec686b3f0000403f000000003c03373eae6b9f3dde71cb3fc18aca408eea3e3e8f17e3be6c8657bfad619d3eff5dce3d0d78c6beed916abf0000803f3f21613f0000803f00000000edeb4a3f0000403f0000803f3c03373eae6b9f3d9aead93fb5d3df402b52443f52696d3f51b1793ec842913e1102bd3eff2838bfd1a116bf000080bf3f21613f0000803f00000000352e7e3f0000803e0000803f3c03373eae6b9f3d6219a13f4f62f1404efe653ee7aa483f49ec1e3f7cc45dbc6563bd3e6ffcf7be03f74abf000080bf3f21613f0000803f00000000b0bb7a3f0000803e000000003c03373eae6b9f3da6a0923f5b19dc40e92fb6befd96243fd65255be5aaf3cbf8fcf14bf456342bfcfba95be000080bf3f21613f0000803f00000000a3af7a3f0000403f000000003c03373eae6b9f3dde71cb3fc18aca408eea3e3ebfdc4d3ffc5ff6bee0adb2be476117bf457416bf105d0dbf000080bf3f21613f0000803f00000000f3675c3f0000403f0000803f3c03373eae6b9f3dd347adbe693f2140a65256bfce55d13e3b93ec3e6c7749bf67a92ebf88fdd5bee58f19bf0000803facaa933e0000803f00000000dd87763f0000803e0000803f9382c136c99a1539b7cb233f77ec7e3f7521053c8f353d3f2becd73dc9502abf07e5ecbeaf6a23bfe77b1dbf0000803facaa933e0000803f00000000ffab7c3f0000803e000000009382c136c99a153982e072bfdfd23abe4bf58dbeaf4012be1f770cbf39e052bf1a365cbf9788afbe7a49c13e0000803facaa933e0000803f000000000000803f0000403f000000009382c136c99a153911a8f6bf3baeab3fe9b08fbf7c87b9be562fe1bd7aef6cbfaa4335bfddfe1cbf2c3db33e0000803facaa933e0000803f000000000000803f0000403f0000803f9382c136c99a1539d347adbe693f2140a65256bf398ae6bdc584593f2ee0033fb8b478bf99ce4fbe20befa3d000080bfacaa933e0000803f00000000eaff333f0000803e0000803f9382c136c99a1539b7cb233f77ec7e3f7521053cc040123e21770c3f37e0523f1a365cbf9b88afbe7449c13e000080bfacaa933e0000803f00000000d271533f0000803e000000009382c136c99a153982e072bfdfd23abe4bf58dbe93353dbf48ecd7bdc6502a3f13e5ecbeaf6a23bfe27b1dbf000080bfacaa933e0000803f0000000012517f3f0000403f000000009382c136c99a153911a8f6bf3baeab3fe9b08fbff23f62bf712a8e3e3fd0c03eb970d6befb0954bf1e92bebe000080bfacaa933e0000803f000000004d197f3f0000403f0000803f9382c136c99a15390e011e3f60510541b3f449bfe4f16ebf1ea5a0beef6b323e29e166beb3ee633f277fca3e0000803f6d89323f0000803f000000003a4c783f0000803e0000803f8c89853e082bad3d47ec933f492301418a1ec5be2c5827bf0d3c0fbfbc71023f37b303be23e43e3f905e273f0000803f6d89323f0000803f000000008d026e3f0000803e000000008c89853e082bad3d3b8bab3ffce30b41660549bedc82bdbee33bf23e6daa4c3feace0d3fdea24d3f182660be0000803f6d89323f0000803f000000003e7d7a3f0000403f000000008c89853e082bad3df73e4d3f13121041c7a619bfc1772fbfa1d8163f3705db3ea5272c3f1bd03c3faa2a7c3d0000803f6d89323f0000803f000000000bb67d3f0000403f0000803f8c89853e082bad3d0e011e3f60510541b3f449bf06ec1bbdcbec73be957078bfa1d58a3e3aa96e3f183775be000080bf6d89323f0000803f00000000c6d87e3f0000803e0000803f8c89853e082bad3d47ec933f492301418a1ec5bed982bd3ee93bf2be6daa4cbfe9ce0d3fe0a24d3f0e2660be000080bf6d89323f0000803f0000000034af783f0000803e000000008c89853e082bad3d3b8bab3ffce30b41660549be2c58273f0e3c0f3fba7102bf32b303be24e43e3f8f5e273f000080bf6d89323f0000803f00000000b836793f0000403f000000008c89853e082bad3df73e4d3f13121041c7a619bf8fed563e00302a3ff58837bf2712343e9615323f0750323f000080bf6d89323f0000803f00000000a3a37e3f0000403f0000803f8c89853e082bad3dee3208404c6fc74017b83c3f7e24013fb61b1ebf80771a3f3d1acc3e5c15e8be01194cbf0000803f683f883b0000803f0000000097d47a3f0000803e0000803f88e2e03df6e8893d5565823f1a5fc340a516223f9f99e63cbee144bfaf77233f5d15133ede0921bfcd9343bf0000803f683f883b0000803f00000000625c693f0000803e0000000088e2e03df6e8893d684f913fc2e5bf404432f4be1cdb123eee5f60bf5952ebbeeeb3ef3c2999ef3e7a1d62bf0000803f683f883b0000803f00000000016d743f0000403f0000000088e2e03df6e8893df8a70f40f4f5c34060efbebe41f21a3f6d2636bfe0beb6bead215ebe3966913e8f186fbf0000803f683f883b0000803f000000008c957b3f0000403f0000803f88e2e03df6e8893dee3208404c6fc74017b83c3f8d78b53e1645523ff1d1e43e5f7ea13e6898b03e345162bf000080bf683f883b0000803f0000000081197b3f0000803e0000803f88e2e03df6e8893d5565823f1a5fc340a516223f1bdb12beeb5f603f5f52eb3ef0b3ef3c2799ef3e7a1d62bf000080bf683f883b0000803f00000000a8ab653f0000803e0000000088e2e03df6e8893d684f913fc2e5bf404432f4be8d99e6bcbbe1443fb17723bf5c15133ed90921bfd09343bf000080bf683f883b0000803f00000000c0c87a3f0000403f0000000088e2e03df6e8893df8a70f40f4f5c34060efbebe1414e93e5f3a3a3ffb6d03bff0e908bec7a303bf5fe058bf000080bf683f883b0000803f000000000bfa7e3f0000403f0000803f88e2e03df6e8893d4120573f24f50d40bd430840acf20bbf9b65c63ee6063e3f13fa93bd63ae67bf15a4d63e0000803f2c89d33e0000803f000000009b9d783f0000803e0000803f632a3b3aa047653b866d1a3d7a9a0240df18b33eda2f5abf512bc93edec8b03e329fa6beca446abfbcc0733e0000803f2c89d33e0000803f000000009ea1123f0000803e00000000632a3b3aa047653b0e02de3e96fdf73d33a7b93e07d220bfca8f31bfd37eb43e555c293f5ff336bfe09e68be0000803f2c89d33e0000803f0000000018a6433f0000403f00000000632a3b3aa047653b383d9e3fbbd4983e871509409390b3be8d0810bf41a63f3f64ded93eadcf4ebf81cad0be0000803f2c89d33e0000803f000000000000803f0000403f0000803f632a3b3aa047653b4120573f24f50d40bd430840ff7b3f3f5183263f3f3e073e3459253f835742bfb256a53d000080bf2c89d33e0000803f00000000c3a07a3f0000803e0000803f632a3b3aa047653b866d1a3d7a9a0240df18b33e05d2203fca8f313fd27eb4be555c293f5ff336bfe09e68be000080bf2c89d33e0000803f0000000056963a3f0000803e00000000632a3b3aa047653b0e02de3e96fdf73d33a7b93eda2f5a3f542bc9beddc8b0be2c9fa6becb446abfb7c0733e000080bf2c89d33e0000803f000000000000803f0000403f00000000632a3b3aa047653b383d9e3fbbd4983e8715094062a6713f177099beabbb0d3e8dd295be8e2674bf5bf08dbd000080bf2c89d33e0000803f000000000000803f0000403f0000803f632a3b3aa047653b089f02405673de408aa3013f6efa2d3f46b9a5be0387283f5a12f53ef200f8befd773bbf0000803fad78523f0000803f0000000089427f3f0000803e0000803f5a40003ed53e903dde3a883f9d40d14049cd073f4e56883e53fc15bf35f1433f289b913efe0136bfd4a524bf0000803fad78523f0000803f00000000ae025f3f0000803e000000005a40003ed53e903d9e4c943fd834c840c377f9becfd7ba3eaab161bf823d99becdb10bbef4e3883e203274bf0000803fad78523f0000803f00000000340e723f0000403f000000005a40003ed53e903de8a708409167d540a0e502bfb00f443f201115bf98a48bbe3e73a5bef2c4943c8b3872bf0000803fad78523f0000803f00000000dd2e7d3f0000403f0000803f5a40003ed53e903d089f02405673de408aa3013f08b0023e13a9753fdc5d803ee89c303ee3ea683e305975bf000080bfad78523f0000803f000000001cd67a3f0000803e0000803f5a40003ed53e903dde3a883f9d40d14049cd073fcdd7babea9b1613f8c3d993ec3b10bbeeae3883e223274bf000080bfad78523f0000803f00000000e756623f0000803e000000005a40003ed53e903d9e4c943fd834c840c377f9be4a5688be4ffc153f3af143bf249b913efa0136bfd9a524bf000080bfad78523f0000803f0000000075e67e3f0000403f000000005a40003ed53e903de8a708409167d540a0e502bf16055b3e9174333f682a2ebf2df58abc109531bf595738bf000080bfad78523f0000803f000000007f1d7f3f0000403f0000803f5a40003ed53e903d503fdbbee43ca54097a2cb3fd5f058bef31a75beaf91723f42066a3fefaf963e10b78e3e0000803f12b36c3e0000803f0000000042ff7d3f0000803e0000803f9f60253da75a2f3d7bed58be50148240ce25183fe71726bed3262ebfcffb363f8ee4793f49ae98bb07495e3e0000803f12b36c3e0000803f0000000008b8f83e0000803e000000009f60253da75a2f3d96fd913fa2fe9340d29c8a3e24b3563f392a88be8f59f33e1d71063fed4b203fcd8813bf0000803f12b36c3e0000803f000000001fd87e3f0000403f000000009f60253da75a2f3de4966c3f3627b740e436a23f4ed3293ff5d3fb3dc7f43c3f12e8293fb6beb73e740228bf0000803f12b36c3e0000803f00000000d3d47c3f0000403f0000803f9f60253da75a2f3d503fdbbee43ca54097a2cb3f71ac4dbf228d163fc2c6bebd8605163f2cd8403fdad898be000080bf12b36c3e0000803f000000002aa4573f0000803e0000803f9f60253da75a2f3d7bed58be50148240ce25183f26b356bf342a883e8b59f3be2171063fec4b203fcb8813bf000080bf12b36c3e0000803f000000006b69753f0000803e000000009f60253da75a2f3d96fd913fa2fe9340d29c8a3ef717263ed3262e3fcffb36bf8ee4793f79ad98bbfd485e3e000080bf12b36c3e0000803f00000000b2af753f0000403f000000009f60253da75a2f3de4966c3f3627b740e436a23fb818933d5e4e733f81eb9abed0e87d3fc706cdbdfdd3a1bd000080bf12b36c3e0000803f0000000056e66c3f0000403f0000803f9f60253da75a2f3d000000000000000076bbe83e48fa173ab73d593dc0a37f3ffdff7fbf000000001e31183a000080bf000000000000000000000000e576693f0000403f0000000000000000000000007927a63e000000007927a63e49b6343fb73d593d2ad1343f681235bf000000007df7343f000080bf0000000000000000000000005f99653f0000303f00000000000000000000000015dee83e000000004fc6aab2f4a07f3fb73d593d048917bcb1bf173c0000000030fd7f3f000080bf0000000000000000000000000ffa7a3f0000203f000000000000000000000000be1aa33e00000000be1aa3be48b6343fb53d593d2bd134bf6a12353f000000007df7343f000080bf000000000000000000000000bde77e3f0000103f000000000000000000000000ebac2ab30000000076bbe8bee3006d3cb73d593de59c7fbf20f97f3f0000000067566d3c000080bf000000000000000000000000712d7b3f0000003f00000000000000000000000062e6a7be000000005ee6a7be30a332bfb53d593deedd36bfea1f373f00000000a5e332bf000080bf0000000000000000000000006dd5753f0000e03e000000000000000000000000163eeebe000000003ea8be310ea37fbfb73d593d0b04983be43a98bb000000004bff7fbf000080bf000000000000000000000000f6ce783f0000c03e000000000000000000000000dc58a6be00000000e458a63e2fa332bfb73d593df0dd363feb1f37bf00000000a3e332bf000080bf000000000000000000000000dd597b3f0000a03e000000000000000000000000ebacaa330000000076bbe83e48fa173ab73d593dc0a37f3ffdff7fbf000000001e31183a000080bf000000000000000000000000e576693f0000803e00000000000000000000000006acdbbd5089683ff3770b3f5454e83acb8018be09257d3fe1bc7dbf799206be569693bc000080bf000000000000000000000000dab6683f0000403f6b17ba3e79f53b39000000004a30473e8183783f1debdb3e5635333f2dc146bb8ecf363f596632bf619862becba42e3f000080bf0000000000000000000000005036663f0000303f6b17ba3e79f53b39000000008f6ca03ef05c853f0442083e306f7c3f24b9293e6ba7623cda11873cf58038be5ec67b3f000080bf000000000000000000000000f9e9703f0000203f6b17ba3e79f53b39000000000e133d3e9e128a3f6c7723bebc26303fb6fc813ed3042ebfff70353fbf9e0cbde061343f000080bf00000000000000000000000030f5753f0000103f6b17ba3e79f53b3900000000deabdbbd83f8873fbdf491be4ec2d83a58c35c3ec7fa79bfedbc7d3f5d42043e925af73c000080bf000000000000000000000000f672463f0000003f6b17ba3e79f53b3900000000ab37cebe5b46803f6cca35be344131bf31ff953dcfc037bfc891363f81ae613e1b5b2abf000080bf0000000000000000000000008039453f0000e03e6b17ba3e79f53b39000000005f8308bf693d6e3fe13ee63da5b27ebfd4c3c1bd70a40dbd130d883c30f53c3e5b917bbf000080bf00000000000000000000000093d2693f0000c03e6b17ba3e79f53b3900000000f35fd3bee5e5633f1b44d63eb35434bfe8fa40bef02e2f3f358c33bf8f3e163dc33c36bf000080bf0000000000000000000000002c427e3f0000a03e6b17ba3e79f53b3900000000fcabdbbd5189683ff3770b3f5454e83acb8018be09257d3fe1bc7dbf799206be569693bc000080bf000000000000000000000000dab6683f0000803e6b17ba3e79f53b390000000049f786be59eeee3f14ad3f3f54e202bce23e2abecc6d7c3f3c817ebfa8a6d6bd50bfd2bc000080bf0000000000000000000000001e28503f0000403f0cc2413f79f5bb3a00000000f21e9e3d3c9bf83f3cc70f3f90025c3f34c1d43c02b8023fa143fcbecc1666be4637573f000080bf000000000000000000000000a2af513faaaa2a3f0cc2413f79f5bb3a00000000a56c943d504601400c80333e7cce593f22ef653e873ef3be73eb013f21e5eebd688d5a3f000080bf0000000000000000000000007ef51b3f5655153f0cc2413f79f5bb3a00000000aad287be5e570140c3946dbc99cb7bbc1d066b3e912279bf4c7d7e3f8a3fdd3de939203c000080bf0000000000000000000000000367413f0000003f0cc2413f79f5bb3a000000000d5117bfb951f93fdad02c3e020d5dbf7ba1253de0b400bff50cff3ec00a663e7f6556bf000080bf00000000000000000000000099c8503f5655d53e0cc2413f79f5bb3a0000000040fb18bf1b80ef3fde4e0b3f16865ebf69a320be9d0df03e00e4f9be58b8f73d42485dbf000080bf00000000000000000000000095027b3fabaaaa3e0cc2413f79f5bb3a0000000047f786be59eeee3f14ad3f3f54e202bce23e2abecc6d7c3f3c817ebfa8a6d6bd50bfd2bc000080bf0000000000000000000000001e28503f0000803e0cc2413f79f5bb3a00000000e6a4a5be7a333840411a5d3f23c863bc1430f1bd92317e3f55f17fbfa82c8f3c0b6343bc000080bf000000000000000000000000747e4f3f0000403fbcc1973f1e979e3b00000000c1ee6cbc2d903940fb57313fde1c5c3fbf796abd09e4013fc8ab02bf410afabda1e8593f000080bf000000000000000000000000f9896c3faaaa2a3fbcc1973f1e979e3b000000005c6502bc22083d4025c5ac3e1b645e3f1c74c13d12f2f8be6881fd3e0a270ebe798f5b3f000080bf0000000000000000000000006861463f5655153fbcc1973f1e979e3b00000000b389a4bef9113f408f00253e30a60cbc75833c3e6d9d7bbf6ff57f3f361c64bc9bcd39bc000080bf000000000000000000000000ac34613f0000003fbcc1973f1e979e3b0000000095781fbf70943d406857b03eb2cb5ebf3d85f63d3987f4be5724fb3e413afe3df2cf5cbf000080bf00000000000000000000000075916d3f5655d53ebcc1973f1e979e3b000000007b9c1ebf7d3d3a40f37e2f3f48315ebf47e4e8bccee0fd3e2a46fdbe8d2f0e3e37a05bbf000080bf000000000000000000000000e19b623fabaaaa3ebcc1973f1e979e3b00000000e4a4a5be7a333840411a5d3f23c863bc1430f1bd92317e3f55f17fbfa82c8f3c0b6343bc000080bf000000000000000000000000747e4f3f0000803ebcc1973f1e979e3b00000000687a70be096c7640ec917a3ff6297cbbf8912fbe0c357c3f7c9d7dbf4fff093ed56ea03c000080bf0000000000000000000000001e7c6b3f0000403f610cd43f79f53b3c000000009c612f3d432676409638503f01fb5b3f9e523ebefff8f33e2c0600bfee08e1bd8fe55b3f000080bf0000000000000000000000001095683faaaa2a3f610cd43f79f53b3c0000000020513d3dd35f7a40def7fd3e57f05d3f8f838d3cba06ffbeba39f93e67d579be79b9563f000080bf00000000000000000000000068bd623f5655153f610cd43f79f53b3c00000000dfe16dbe95f97e40fdb6ad3ee11e2e3c9830723ed1b878bf979e7d3f458309be2c07b3bc000080bf000000000000000000000000bb92733f0000003f610cd43f79f53b3c00000000c3a803bfa53c7f404026023f9e345bbf2d3b7f3e22a2e7be90acfa3ed77ce63d055a5dbf000080bf000000000000000000000000942d763f5655d53e610cd43f79f53b3c0000000022c401bf6def7a40c300533fc25e5abfaf8a383d5f1b053fa597fdbe6ff9793ea06e55bf000080bf00000000000000000000000053a4713fabaaaa3e610cd43f79f53b3c00000000657a70be096c7640ec917a3ff6297cbbf8912fbe0c357c3f7c9d7dbf4fff093ed56ea03c000080bf0000000000000000000000001e7c6b3f0000803e610cd43f79f53b3c0000000038cd56bd99d899409141993fe5607c3beb662fbeea367c3f376079bfa653633ea7b02d3d000080bf000000000000000000000000bced753f0000403f2a780b40b78db73c00000000cb55603e7cb49940aaea683f2b2b7b3f489742be686612bdc24c72bb5b2050bea0a77a3f000080bf000000000000000000000000cfdf4e3f0000203f2a780b40b78db73c000000008f414ebd28849d409e11253fdf2d383c949e703ebfd078bf3760793fa65363bea7b02dbd000080bf00000000000000000000000036b3703f0000003f2a780b40b78db73c000000005822adbecac49d405d206f3f124e77bf77e7813e33c9483d524b723b5b20503ea0a77abf000080bf000000000000000000000000ea9d633f0000c03e2a780b40b78db73c000000002bcd56bd99d899409141993fe5607c3beb662fbeea367c3f376079bfa653633ea7b02d3d000080bf000000000000000000000000bced753f0000803e2a780b40b78db73c0000000072a4613ef524b94039efa63fc5c5bb3ce611cdbd53a57e3fb89d74bf65af943e35ed513d000080bf000000000000000000000000468f7d3f0000403f6a0631401e971e3d000000003ca1ea3e0fd8b74000d7853f1cfe763f017084be322641bdb4e0563ccaf006becabe7d3f000080bf00000000000000000000000091e16c3f0000203f6a0631401e971e3d0000000061fc5a3e063cbb409f19503f37e257bb3732273e29907cbfb89d743f65af94be35ed51bd000080bf000000000000000000000000950b723f0000003f6a0631401e971e3d00000000bf5892bc7579bc40d31b893fd0f771bfa3c4a43ee978623d14e156bccaf0063ecabe7dbf000080bf00000000000000000000000020b4773f0000c03e6a0631401e971e3d0000000075a4613ef524b94039efa63fc5c5bb3ce611cdbd53a57e3fb89d74bf65af943e35ed513d000080bf000000000000000000000000468f7d3f0000803e6a0631401e971e3d000000004add0a3fa287d7400495b23f953cf33c38ae95bdc2337f3f46be77bf56727d3e9c63403d000080bf00000000000000000000000069f67e3f0000403fd3d75b40e4d57b3d0000000010fa423f3679d64085d1933f58c0793f315d5cbe6e0f33bd21a6ae3c60afd7bd92847e3f000080bf0000000000000000000000001c24623f0000203fd3d75b40e4d57b3d00000000ce59083ff914d940cff16f3f6bbd53bc30b90c3eae8c7dbf46be773f56727dbe9c6340bd000080bf000000000000000000000000d57f6a3f0000003fd3d75b40e4d57b3d00000000ed38a63ebd0cda407d88963f697575bfa31f8f3eba804d3d21a6aebc60afd73d92847ebf000080bf0000000000000000000000006ced7a3f0000c03ed3d75b40e4d57b3d000000004add0a3fa287d7400495b23f953cf33c38ae95bdc2337f3f46be77bf56727d3e9c63403d000080bf00000000000000000000000069f67e3f0000803ed3d75b40e4d57b3d00000000ca4e383f31d5f6407265b73f88159f3c9a14e0bd1b6a7e3fcc3979bfe5af653e0f12333d000080bf000000000000000000000000f7887a3f0000403fbbd1864079f5bb3d000000000a05653f3b5cf64004279f3f88097b3f859944befc7820bd0c74413c811411be4b667d3f000080bf0000000000000000000000000ad76d3f0000203fbbd1864079f5bb3d000000004730373fee82f840067c883f3e0b89bb56f5313e2b1a7cbfcc39793fe5af65be0f1233bd000080bf0000000000000000000000009c32773f0000003fbbd1864079f5bb3d000000008f71083fc706f940263ba13ff32277bf4642833e1c78453db97441bc8114113e4b667dbf000080bf0000000000000000000000008dcc7e3f0000c03ebbd1864079f5bb3d00000000cb4e383f31d5f6407265b73f88159f3c9a14e0bd1b6a7e3fcc3979bfe5af653e0f12333d000080bf000000000000000000000000f7887a3f0000803ebbd1864079f5bb3d00000000811d7e3f14710a41b84acb3f1dee1f3c40f128bec27a7c3f10fa71bfdcfea33efce4803d000080bf000000000000000000000000a0f7693f0000403f6690a44082cf053e000000008ca1913fdb240a416185b63fb1a0743f6c1694be8b4e68bd8cbc92ba3db048be04097b3f000080bf000000000000000000000000bb4a453f0000203f6690a44082cf053e000000001d347e3f75680b41ac9ca43fac98443cc435683edf4f79bf10fa713fdcfea3befce480bd000080bf000000000000000000000000efcd7c3f0000003f6690a44082cf053e00000000b64b5a3f78b00b4141f3b83f960e6fbfadb8b33e5f7e8d3d8cbc923a3db0483e04097bbf000080bf00000000000000000000000043587e3f0000c03e6690a44082cf053e00000000811d7e3f14710a41b84acb3f1dee1f3c40f128bec27a7c3f10fa71bfdcfea33efce4803d000080bf000000000000000000000000a0f7693f0000803e6690a44082cf053e000000009967af3f781819418d30df3f94df7b3c028e15be73397d3f363d74bf007b963e527b6e3d000080bf000000000000000000000000bfac773f0000403fd67fc940b78d373e00000000b5dfbd3feae21841fab9ce3f90aa763f525286bee55e57bd77b0af3b80ce35bed9ed7b3f000080bf0000000000000000000000004e567a3f0000203fd67fc940b78d373e00000000203caf3f6acc19415b05c03f5c96983b8cdb553e1e5a7abf363d743f007b96be527b6ebd000080bf000000000000000000000000b75a7d3f0000003fd67fc940b78d373e00000000ff1fa03f2d081a41bd8ad03fe58971bf1779a63e14aa823d77b0afbb80ce353ed9ed7bbf000080bf00000000000000000000000074fe773f0000c03ed67fc940b78d373e000000009967af3f781819418d30df3f94df7b3c028e15be73397d3f363d74bf007b963e527b6e3d000080bf000000000000000000000000bfac773f0000803ed67fc940b78d373e00000000c7e6cb3f19c52841b783ed3f27da343d5efe2fbd81837f3f0fa87abf0243493e0f12543d000080bf00000000000000000000000010077e3f0000403fc735fa40514f743e00000000ed6ed63f69992841fcfae13f5a397c3fddba27beb3d44abd299f193d58eb9abdfe157f3f000080bf0000000000000000000000000a627d3f0000203fc735fa40514f743e00000000bc0fcb3f50fb28418532d73f646ffcbc15aedd3da45f7ebf0fa87a3f024349be0f1254bd000080bf00000000000000000000000083be7a3f0000003fc735fa40514f743e000000007357c03f512729410a26e33f33cf78bf50926a3e86125d3d299f19bd58eb9a3dfe157fbf000080bf000000000000000000000000195d7a3f0000c03ec735fa40514f743e00000000c7e6cb3f19c52841b783ed3f27da343d5efe2fbd81837f3f0fa87abf0243493e0f12543d000080bf00000000000000000000000010077e3f0000803ec735fa40514f743e000000001db7e23f59a93841dd98e73fdd208c3dd2a1ac3d9f7c7e3f18157cbf09c5293efd065c3d000080bf000000000000000000000000adaf713f0000403ff5db20411e979e3e00000000c22ae93faf7838416440e03ffd537d3fbf1408be344064bdbc1d813dd006533d6c267f3f000080bf0000000000000000000000003c5b793f0000203ff5db20411e979e3e000000006bd5e13f4b923841d7a8d93f37ec6bbdbd1099bcbe877fbf18157c3f09c529befd065cbd000080bf000000000000000000000000afbf533f0000003ff5db20411e979e3e00000000ef6fdb3fa8c238412200e13fa58e7abf90434b3e538e533dbc1d81bdd00653bd6c267fbf000080bf0000000000000000000000008893653f0000c03ef5db20411e979e3e000000001db7e23f59a93841dd98e73fdd208c3dd2a1ac3d9f7c7e3f18157cbf09c5293efd065c3d000080bf000000000000000000000000adaf713f0000803ef5db20411e979e3e00000000103df53f6d6548412392d53f85dba73dc84f313e27427b3fd7c97cbf1002173ed131673d000080bf000000000000000000000000fe0b7c3f0000403fa211644133a2c93e00000000ffb4f73ffd4c48412bc3d23f5df67d3f7a76e0bd76ee7dbd7d159d3d44c20a3eaae07c3f000080bf0000000000000000000000009a667c3f0000203fa211644133a2c93e0000000086d4f43f574e4841d24fd03fd41292bd45fcc7bd151f7ebfd7c97c3f100217bed13167bd000080bf000000000000000000000000e6e2793f0000003fa211644133a2c93e00000000fb6bf23f3f6648418210d33f473d7bbfe28c3d3e901f503d7d159dbd44c20abeaae07cbf000080bf000000000000000000000000efcb7a3f0000c03ea211644133a2c93e00000000103df53f6d6548412392d53f85dba73dc84f313e27427b3fd7c97cbf1002173ed131673d000080bf000000000000000000000000fe0b7c3f0000803ea211644133a2c93e000000003d91ff3f474752411803c43f115db53d5fd2643ea17e783f97fb7cbfa446113ee6806b3d000080bf000000000000000000000000e338773f0000403fc76dbe4176bbe83e000000003d91ff3f474752411803c43f105b7e3fa6f1babd85f688bd89e5a73d1973313e7d407b3f000080bf0000000000000000000000007c26773f0000203fc76dbe4176bbe83e000000003d91ff3f474752411803c43f07fb99bd8034fbbd38567dbf97fb7c3fa64611befe806bbd000080bf00000000000000000000000053cd6d3f0000003fc76dbe4176bbe83e000000003d91ff3f474752411803c43fcdee7abff1b0443e9073443d75e5a7bd1a7331be7d407bbf000080bf00000000000000000000000089bb6f3f0000c03ec76dbe4176bbe83e000000003d91ff3f474752411803c43f285db53d5ed2643ea17e783f97fb7cbfa546113ef5806b3d000080bf000000000000000000000000e338773f0000803ec76dbe4176bbe83e00000000db7aaf3f78f25341b27a933fb1d476bfc49360be14c1183e1d7856bd556f353fce1a343f0000803f894e493f0000803f0000000028637c3f0000803e0000803faed3163fe25a193e2092eb3f8e094d4120b8ae3fdc1f37bfc7661bbf9038b13e4647f73ccfa1ef3e2519623f0000803f894e493f0000803f00000000663a793f0000803e00000000aed3163fe25a193e6af10740a0d954410272dd3fa3327dbe89514b3e79c9723f92022c3fd7873d3fd154a53c0000803f894e493f0000803f000000002632783f0000403f00000000aed3163fe25a193e8ecbd33f8ac25b419434c23f010c0ebf2c66f83e12032d3f644e4a3f44af0f3f92ce7b3e0000803f894e493f0000803f000000000000803f0000403f0000803faed3163fe25a193edb7aaf3f78f25341b27a933fffb6fabd62340d3e349c7bbff441d43ee228683fa0d39a3d000080bf894e493f0000803f00000000f1c87f3f0000803e0000803faed3163fe25a193e2092eb3f8e094d4120b8ae3fa2327d3e87514bbe79c972bf92022c3fd6873d3fc454a53c000080bf894e493f0000803f00000000a6ea7c3f0000803e00000000aed3163fe25a193e6af10740a0d954410272dd3fdc1f373fc8661b3f8e38b1be7e47f73cd4a1ef3e2419623f000080bf894e493f0000803f000000000000803f0000403f00000000aed3163fe25a193e8ecbd33f8ac25b419434c23f9de3923e1fa5573fc892e9becf8ba53e6febb93e01b45f3f000080bf894e493f0000803f000000000000803f0000403f0000803faed3163fe25a193e93bcf93ff2cf374160d3723fc9e9083f3b2b3ebfa72bcebede7e47bf962b1ebfd49dd63d0000803fd6acbe3d0000803f0000000028137b3f0000803e0000803ffcf8dc3ef369013e7dde0640a8533b41f59fcc3fa0183c3f1d252dbf75a6543d891624bfbccc2abffb4dc23e0000803fd6acbe3d0000803f00000000b16d783f0000803e00000000fcf8dc3ef369013e2dfbb83fe44c3941b279e63f0e3e9ebe694160bfe994bd3eefbc6cbf9344bc3eacc8c83d0000803fd6acbe3d0000803f00000000a94d713f0000403f00000000fcf8dc3ef369013ec7faa43f2ec935416d43933ff185c1be1edd6abff085febd87c45dbfdf309b3e2050cb3e0000803fd6acbe3d0000803f00000000e1d0793f0000403f0000803ffcf8dc3ef369013e93bcf93ff2cf374160d3723f3078263e07591d3f8c9945bf315b7cbfa8630a3e23cdccbd000080bfd6acbe3d0000803f00000000ef537f3f0000803e0000803ffcf8dc3ef369013e7dde0640a8533b41f59fcc3f0f3e9e3e6841603fea94bdbeefbc6cbf9444bc3ea6c8c83d000080bfd6acbe3d0000803f0000000062cf7e3f0000803e00000000fcf8dc3ef369013e2dfbb83fe44c3941b279e63fa0183cbf1d252d3f7aa654bd8b1624bfbacc2abffb4dc23e000080bfd6acbe3d0000803f00000000b047463f0000403f00000000fcf8dc3ef369013ec7faa43f2ec935416d43933fb70e40bf4b4ee13eeca8fcbe35e828bf1f58e6be6f151a3f000080bfd6acbe3d0000803f0000000092a17f3f0000403f0000803ffcf8dc3ef369013e43f65e3f2ea34b40891c1bbf6ef6553f6ca12dbdf2220cbf3e8f0bbfb4f73abe467651bf0000803fb289003f0000803f0000000065ed7f3f0000803e0000803fc5aabc3ae948aa3b64840d3ff42c01408743c13e51a5573f6425edbe340b8dbed64bffbed7b1f3be9b7539bf0000803fb289003f0000803f000000007264723f0000803e00000000c5aabc3ae948aa3b27ed51bf4da4e63fd145a5be9c8d0bbe5b141ebf2e5146bf2e2778bfb5597a3ec278c7bc0000803fb289003f0000803f0000000036bf443f0000403f00000000c5aabc3ae948aa3b487b00bf60c83d409a30a7bf15f0a3bce79835bee2e37bbf20677fbf27a178bd58d8ff3c0000803fb289003f0000803f000000000000803f0000403f0000803fc5aabc3ae948aa3b43f65e3f2ea34b40891c1bbf5a945f3edf12673fa1e9bd3e603d63bf8ae8ae3eb61c9ebe000080bfb289003f0000803f000000001445723f0000803e0000803fc5aabc3ae948aa3b64840d3ff42c01408743c13eb48d0b3e5a141e3f2e51463f2f2778bfa3597a3e4d79c7bc000080bfb289003f0000803f00000000564b5a3f0000803e00000000c5aabc3ae948aa3b27ed51bf4da4e63fd145a5be55a557bf5d25ed3e2a0b8d3ee24bffbecfb1f3be997539bf000080bfb289003f0000803f000000000a0d553f0000403f00000000c5aabc3ae948aa3b487b00bf60c83d409a30a7bfdf3023bfba86443f1d6186bd01b927bf45bc15bf54d2f4be000080bfb289003f0000803f0000000068337a3f0000403f0000803fc5aabc3ae948aa3bd24b9bbfa03fc040f75cc13e9a078d3dfae0273f7b7640bfc39999beaf8134bffc7b24bf0000803fc93d693f0000803f00000000abf17b3f0000803e0000803fb976143d4614223dd96bdebdb061b1406f516c3fc64b0b3fcede0d3f144321bf166eef3b210041bf292d28bf0000803fc93d693f0000803f0000000056bb693f0000803e00000000b976143d4614223d5bfafebef4ff894095da293f50355d3e752df7be7e4359bf0fb9ffbe2e304dbf0e59a83e0000803fc93d693f0000803f0000000047014e3f0000403f00000000b976143d4614223dab23cdbfe4dd984008bdf13d92495fbe4f8480be516f71bf56755ebe1dfc6dbfbb65983e0000803fc93d693f0000803f00000000a5d27a3f0000403f0000803fb976143d4614223dd24b9bbfa03fc040f75cc13ed78a18bf63e4173f598c0a3fb7312bbfdb5f3dbf2105993d000080bfc93d693f0000803f0000000045287f3f0000803e0000803fb976143d4614223dd96bdebdb061b1406f516c3f44355dbe802df73e7d43593f0cb9ffbe32304dbf0359a83e000080bfc93d693f0000803f00000000126a6a3f0000803e00000000b976143d4614223d5bfafebef4ff894095da293fc64b0bbfd3de0dbf0f43213f316cef3b250041bf252d28bf000080bfc93d693f0000803f0000000028464b3f0000403f00000000b976143d4614223dab23cdbfe4dd984008bdf13d32fe61bf8b7da0be0427b33ef51d1b3ef41d65bf7ed3d6be000080bfc93d693f0000803f000000006b647f3f0000403f0000803fb976143d4614223d7def8f3ff02442418fe202406eb35dbfb39b693e63cee3be3cc890bef61375bf9adf733d0000803f6b135f3e0000803f00000000fac87f3f0000803e0000803fe224e43e4260033e8bf8da3f0c2342412029d53f265806bf1562853ee0754fbfb69611be0a2977bf56895fbe0000803f6b135f3e0000803f00000000f2ca7b3f0000803e00000000e224e43e4260033e7d6bea3f5e8b37417c1ced3f6089aabe537f4abfba6003bfc005dc3e859f1cbf0d022a3f0000803f6b135f3e0000803f00000000cec45a3f0000403f00000000e224e43e4260033e6f629f3f428d37413ddc0e4000c932bf30ff30bfb37b3dbe30c2153f1e4b33bfc666d13e0000803f6b135f3e0000803f00000000a412733f0000403f0000803fe224e43e4260033e7def8f3ff02442418fe20240e93dedbd2829313f0267363ff18b083ed93333bf4e9a333f000080bf6b135f3e0000803f0000000094107f3f0000803e0000803fe224e43e4260033e8bf8da3f0c2342412029d53f5e89aa3e547f4a3fb960033fbd05dc3e869f1cbf0d022a3f000080bf6b135f3e0000803f00000000cf0a7e3f0000803e00000000e224e43e4260033e7d6bea3f5e8b37417c1ced3f2658063f196285bedf754f3fad9611be0a2977bf51895fbe000080bf6b135f3e0000803f00000000a0b4753f0000403f00000000e224e43e4260033e6f629f3f428d37413ddc0e40082b543ddaf368be48ef783f59ec2c3e3d2b75bfc3a36ebe000080bf6b135f3e0000803f00000000e4747f3f0000403f0000803fe224e43e4260033e0ee64fbd28ef993ff588cebfc0ca183f926e37bf41dcb8be9f4a2ebfb1bc30bfd3847a3e0000803ff278203f0000803f00000000ed547e3f0000803e0000803ffb42153b32e1e53bbd28a93ebee5f23fee0994be37ca513fded111bf0731813dba6404bf240630bf6879023f0000803ff278203f0000803f000000000644673f0000803e00000000fb42153b32e1e53bc58884bf424ac03f16709f3e6a1526be78915abf3c4cfd3ea09274bf7ecd853e501a0d3e0000803ff278203f0000803f000000009f7a713f0000403f00000000fb42153b32e1e53b2452b5bf59a74e3f75aa81bf21f285be700c77bf0560863c36e55dbfbd33783e9524df3e0000803ff278203f0000803f000000007a737d3f0000403f0000803ffb42153b32e1e53b0ee64fbd28ef993ff588cebf36a4b43c5937073fa44d59bff8e97fbf5b088c38bf65d4bc000080bff278203f0000803f00000000dd3b7f3f0000803e0000803ffb42153b32e1e53bbd28a93ebee5f23fee0994be7215263e78915a3f3c4cfdbea19274bf7dcd853e501a0d3e000080bff278203f0000803f000000000202533f0000803e00000000fb42153b32e1e53bc58884bf424ac03f16709f3e36ca51bfdfd1113f0b3181bdba6404bf240630bf6979023f000080bff278203f0000803f0000000058a76c3f0000403f00000000fb42153b32e1e53b2452b5bf59a74e3f75aa81bfb01e56bffa328f3e0859f1bede450cbf4268e5beadd6343f000080bff278203f0000803f00000000c6fe7f3f0000403f0000803ffb42153b32e1e53b40270340b41b5041df3c1340eda157be1efc40bf10551f3fa4ca5b3fe7e5e4be1c8480be0000803f92d0123d0000803f00000000e6db7a3f0000803e0000803faed3163fe25a193e49bcd93fb80651414635dd3fec2d07bff09150bf544f753e604e2c3f09d312bf2b13efbe0000803f92d0123d0000803f000000005e517a3f0000803e00000000aed3163fe25a193e4893114018c150413954b03f991ed63edbbf57bf7082adbe760d3f3f280e083ffc2bcdbe0000803f92d0123d0000803f0000000070d97a3f0000403f00000000aed3163fe25a193e64dc274014d64f41b298f93f83ec1d3f544347bf75b4ee3d1218223f0643ce3edc3029bf0000803f92d0123d0000803f00000000f5907b3f0000403f0000803faed3163fe25a193e40270340b41b5041df3c1340bb8beabd6412323f5b91353f7c6e693f94c0b63e29b24fbe000080bf92d0123d0000803f000000000000803f0000803e0000803faed3163fe25a193e49bcd93fb80651414635dd3f9a1ed6bedbbf573f7082ad3e760d3f3f280e083ffe2bcdbe000080bf92d0123d0000803f00000000d2bf793f0000803e00000000aed3163fe25a193e4893114018c150413954b03fee2d073fef91503f584f75be614e2c3f08d312bf2a13efbe000080bf92d0123d0000803f000000000000803f0000403f00000000aed3163fe25a193e64dc274014d64f41b298f93f8783363f2ccb2b3f664b503e3974143f7b63cdbe608635bf000080bf92d0123d0000803f000000000000803f0000403f0000803faed3163fe25a193e21833abdf8d6a23f57a3ff3f943620bf0aa030bf533dba3ee4f69e3e7df025bf0fff31bf0000803f41c2e33e0000803f0000000044827f3f0000803e0000803fed82b83bc5634e3c0e3b1cbf34441c4000589e3f0e816cbf373cb7bea9060b3eda229a3d5b8204bf2e305abf0000803f41c2e33e0000803f00000000d9375d3f0000803e00000000ed82b83bc5634e3c919b823e55e80540e7de673d3c5b92bec28d1dbf60093cbfcdb8613f8e6b063ebf00e8be0000803f41c2e33e0000803f0000000084f1053f0000403f00000000ed82b83bc5634e3ca4e0513f753e6c3f9d14513f4b1c8bbddd486abf116acbbe82ff313f23f8773e9f3b2dbf0000803f41c2e33e0000803f00000000c21a633f0000403f0000803fed82b83bc5634e3c21833abdf8d6a23f57a3ff3f3731dd3e4f13253ecd28633f40b3653f564b34be044acfbe000080bf41c2e33e0000803f000000002b937f3f0000803e0000803fed82b83bc5634e3c0e3b1cbf34441c4000589e3f375b923ec18d1d3f61093c3fccb8613f836b063ec400e8be000080bf41c2e33e0000803f0000000036173a3f0000803e00000000ed82b83bc5634e3c919b823e55e80540e7de673d0f816c3f333cb73eb2060bbee4229a3d5a8204bf2f305abf000080bf41c2e33e0000803f0000000086915a3f0000403f00000000ed82b83bc5634e3ca4e0513f753e6c3f9d14513fa86b7d3f022083bd6354013eab3dde3d7d7e6bbeae9577bf000080bf41c2e33e0000803f000000007aee7f3f0000403f0000803fed82b83bc5634e3c0757553f5f6b34412450df3f56d65cbfb48200bf4df77d3d6e8da03d56e63dbce4317f3f0000803f3268403f0000803f00000000e8f67a3f0000803e0000803f3ca8bb3e62fdf03d9055b73f81d82e411651bf3f211209bf721d56bf6950f0bd27d3693e75e28dbe4aed6e3f0000803f3268403f0000803f000000007e4c783f0000803e000000003ca8bb3e62fdf03d0f40e53f97983141cf55074098b89e3b4fd613bf8efe503f9202153fed5b2a3f3f3fef3e0000803f3268403f0000803f00000000d8c67a3f0000403f000000003ca8bb3e62fdf03d0296983f752b374156551740a3c6c7bec31a8dbed6e6603fb2f9453feee7d63e4046f33e0000803f3268403f0000803f00000000dc637e3f0000403f0000803f3ca8bb3e62fdf03d0757553f5f6b34412450df3f081dccbee5013c3f6a9e0cbfd0e9ab3efa9a2c3f9263283f000080bf3268403f0000803f00000000cde27d3f0000803e0000803f3ca8bb3e62fdf03d9055b73f81d82e411651bf3f5bb99ebb4dd6133f8ffe50bf9302153fec5b2a3f443fef3e000080bf3268403f0000803f00000000c08c763f0000803e000000003ca8bb3e62fdf03d0f40e53f97983141cf5507402112093f701d563f7c50f03d2bd3693e71e28dbe4aed6e3f000080bf3268403f0000803f00000000b3eb6a3f0000403f000000003ca8bb3e62fdf03d0296983f752b3741565517401624973d3af7753ff1d1883e7916043f323d88be7271503f000080bf3268403f0000803f00000000e92b7c3f0000403f0000803f3ca8bb3e62fdf03dd920763f3d39b63e8116f73f6022b9be6d9083bd6e1c6e3fbc2585be097a73bfcfc92abe0000803f2471243e0000803f00000000a8f57f3f0000803e0000803f74213e39b24dad3a10402e3e1cba9a3fd10d5b3f6fcc30bf1ba7663e6eef2f3f66de05bf88dc4fbf1acc84be0000803f2471243e0000803f000000005707513f0000803e0000000074213e39b24dad3a4bc9b33de71972bdad20b8bd15923fbfa7b129bf590bcc3cdf6bdf3e9c2c05bf92f03bbf0000803f2471243e0000803f000000005efd153f0000403f0000000074213e39b24dad3afe09613f397969bf1b1b7c3f4af8d2be794357bf15acb33ead242d3e30e5e5be019c60bf0000803f2471243e0000803f000000000000803f0000403f0000803f74213e39b24dad3ad920763f3d39b63e8116f73ff88f653f8b0ba33e485e9d3e2239e03e41223dbf972103bf000080bf2471243e0000803f00000000b5d07e3f0000803e0000803f74213e39b24dad3a10402e3e1cba9a3fd10d5b3f14923f3fa8b1293f380bccbcdc6bdf3e9e2c05bf91f03bbf000080bf2471243e0000803f00000000acab253f0000803e0000000074213e39b24dad3a4bc9b33de71972bdad20b8bd6ecc303f1ca766be6eef2fbf67de05bf87dc4fbf1bcc84be000080bf2471243e0000803f0000000032f27f3f0000403f0000000074213e39b24dad3afe09613f397969bf1b1b7c3f04a5583f4d97eabe812e8bbe436607bf614a29bfdf2c08bf000080bf2471243e0000803f000000000000803f0000403f0000803f74213e39b24dad3a93e2e13feaeac5404e90b93f6355f63d6c1a59bf251d043f398f7dbe4d6f07bf4bc94fbf0000803f60d0113f0000803f00000000f67b753f0000803e0000803fe5f6d03d7d008d3d5341653f3a41da40b112d53ff0669abedd1226bf78df323f550a08bf26fafcbe032730bf0000803f60d0113f0000803f000000005287733f0000803e00000000e5f6d03d7d008d3d75fd173f1c74d8403c451c3fb9441bbf1aa234bf1c9cbbbeae83973d764cd13e48dd68bf0000803f60d0113f0000803f00000000cbcb5d3f0000403f00000000e5f6d03d7d008d3da440bb3fcc1dc440ea80ca3eafe715becbd565bf07acd4be4fba6ebec8f6e03ed5155ebf0000803f60d0113f0000803f00000000fc5e4f3f0000403f0000803fe5f6d03d7d008d3d93e2e13feaeac5404e90b93f94146a3f962aac3e65e5663e607f453e96f8023ee40c79bf000080bf60d0113f0000803f0000000096ab7e3f0000803e0000803fe5f6d03d7d008d3d5341653f3a41da40b112d53fb8441b3f19a2343f1f9cbb3e9e83973d724cd13e49dd68bf000080bf60d0113f0000803f0000000022ba7a3f0000803e00000000e5f6d03d7d008d3d75fd173f1c74d8403c451c3ff1669a3ede12263f78df32bf560a08bf29fafcbe022730bf000080bf60d0113f0000803f0000000064ea6e3f0000403f00000000e5f6d03d7d008d3da440bb3fcc1dc440ea80ca3efccf253fd9b3923ed0b934bf3a722cbf3ac85ebe3cd234bf000080bf60d0113f0000803f0000000026b0543f0000403f0000803fe5f6d03d7d008d3dcb10b9bfae1c96404fb47e3ffdf88bbea71a76bfa484063d58c3aa3d033e293c48187f3f0000803f77847a3f0000803f00000000b0ea6d3f0000803e0000803f7969483dea12403df50199be9d999f4044fb0d3ff959433e001e78bf646f1fbe1696bf3eef4299bdb0a06c3f0000803f77847a3f0000803f000000008889483f0000803e000000007969483dea12403d521920bd3ed3b240bc61d13f9e6ad63e3b3ae2be63184b3f20cd03bdb3a95d3f559bff3e0000803f77847a3f0000803f00000000d1327a3f0000403f000000007969483dea12403d19d197bf4f56a94021df04400f8b97bd090c00bf51dd5c3f4e598d3ea32f523fddd5ff3e0000803f77847a3f0000803f00000000f0687d3f0000403f0000803f7969483dea12403dcb10b9bfae1c96404fb47e3fd5714ebffa908b3ebb5606bf6e6459befbdd313fdee92f3f000080bf77847a3f0000803f0000000059ff7f3f0000803e0000803f7969483dea12403df50199be9d999f4044fb0d3f9d6ad6be363ae23e64184bbf10cd03bdb3a95d3f599bff3e000080bf77847a3f0000803f00000000d99d6e3f0000803e000000007969483dea12403d521920bd3ed3b240bc61d13ff65943be001e783f656f1f3e1396bf3ed64299bdb0a06c3f000080bf77847a3f0000803f00000000cedd753f0000403f000000007969483dea12403d19d197bf4f56a94021df0440b9661bbf1cd73b3f9b3c9c3e2e5e123f7eda0b3e59194f3f000080bf77847a3f0000803f0000000017487f3f0000403f0000803f7969483dea12403d60b5a63fc19d34417b9aab3f581d8bbe0b916fbf93fa653e437a29bff3c6b33e5f82293f0000803f1217923e0000803f00000000f416763f0000803e0000803fe224e43e4260033ed060f63fcc5738412f1ec73f40ff3b3ec79962bf27e6da3e7778d4bec522a63e9e99593f0000803f1217923e0000803f0000000087105f3f0000803e00000000e224e43e4260033e3e67ce3fefd840415b25f13f2ef99fbe029e27bd24f5723fc57ca8be7a1e713ffab38abd0000803f1217923e0000803f0000000062b06c3f0000403f00000000e224e43e4260033e9c777d3fe41e3d41a7a1d53f739a34bfc7484abe7d3e2e3f3db5f5bdf3d37a3fe3da233e0000803f1217923e0000803f000000004eb97c3f0000403f0000803fe224e43e4260033e60b5a63fc19d34417b9aab3fb8d722bee6fe00be27ad7abff37919bf3ee34c3fad72b7bb000080bf1217923e0000803f00000000fa4f7c3f0000803e0000803fe224e43e4260033ed060f63fcc5738412f1ec73f2ef99f3e0d9e273d24f572bfc67ca8be7a1e713fffb38abd000080bf1217923e0000803f0000000020584c3f0000803e00000000e224e43e4260033e3e67ce3fefd840415b25f13f46ff3bbec899623f1fe6dabe7878d4becc22a63e9c99593f000080bf1217923e0000803f00000000c7537e3f0000403f00000000e224e43e4260033e9c777d3fe41e3d41a7a1d53fb7c117bf1ebf1c3f4ced05bfe4db3abe2fd4073f01e8533f000080bf1217923e0000803f00000000aa997f3f0000403f0000803fe224e43e4260033e2b490040a41c36410e147e3f4ebd5f3fc4b8b7bed3c9a7beb9c859be8d8763bf6cddcf3e0000803fa0bf313f0000803f00000000a5747d3f0000803e0000803ffcf8dc3ef369013ec6240040a26f3d41ff75c33f5a687f3f77e84abd94be3e3df0178bbd290842bf9d16263f0000803fa0bf313f0000803f00000000b7a17e3f0000803e00000000fcf8dc3ef369013efd57c93ff0a436411bc3f13f6e5ea43ee4fb37bfc5e51d3fb47272bf83af7bbea780533e0000803fa0bf313f0000803f000000005e59693f0000403f00000000fcf8dc3ef369013ec8a0c93ff2512f412357ad3f3785903e08a971bf4e082f3e19a35abfdb192abe5564fc3e0000803fa0bf313f0000803f000000005999783f0000403f0000803ffcf8dc3ef369013e2b490040a41c36410e147e3fd7f38ebe923ca03e8a6568bfc6335abff32104bf0377ac3d000080bfa0bf313f0000803f00000000885e7f3f0000803e0000803ffcf8dc3ef369013ec6240040a26f3d41ff75c33f705ea4bee3fb373fc4e51dbfb47272bf87af7bbea580533e000080bfa0bf313f0000803f00000000884e7e3f0000803e00000000fcf8dc3ef369013efd57c93ff0a436411bc3f13f5a687fbf69e84a3d8abe3ebded178bbd280842bf9e16263f000080bfa0bf313f0000803f00000000e05e613f0000403f00000000fcf8dc3ef369013ec8a0c93ff2512f412357ad3f9df45ebfbb5c8bbe1c7dd1be06865bbe11ec09bf0092503f000080bfa0bf313f0000803f00000000358b793f0000403f0000803ffcf8dc3ef369013efce76fbfc5b6054001ea8b3fb26aba3e815668bf403056be85b21a3fa8e7723d18684b3f0000803fba9dd33d0000803f000000001025603f0000803e0000803f17d08f3c419dd23c573a15bfdc6a4b4022eb863e0a280e3fe9521cbfff8810bf5d044b3f51c13c3e5ea3143f0000803fba9dd33d0000803f00000000982b383f0000803e0000000017d08f3c419dd23cd2e2aebd6df4774095ddb13f6c13723f7d8684bd623aa33e238d54bed072223fe8953e3f0000803fba9dd33d0000803f00000000ddae563f0000403f0000000017d08f3c419dd23cfe13e1be5640324067060e40df95343fee3edcbeef36103fecb9343c08254d3f041d193f0000803fba9dd33d0000803f00000000916f7c3f0000403f0000803f17d08f3c419dd23cfce76fbfc5b6054001ea8b3f02cb72bfff4ca2bef6e6bc3b2776fdbd3217c63e87ed693f000080bfba9dd33d0000803f0000000094fa7f3f0000803e0000803f17d08f3c419dd23c573a15bfdc6a4b4022eb863e6c1372bf7d86843d623aa3be268d54bed072223fe8953e3f000080bfba9dd33d0000803f000000000563733f0000803e0000000017d08f3c419dd23cd2e2aebd6df4774095ddb13f0a280ebfe9521c3fff88103f5c044b3f53c13c3e5fa3143f000080bfba9dd33d0000803f00000000e70f733f0000403f0000000017d08f3c419dd23cfe13e1be5640324067060e407c6a1bbf2a42243ecd3c473f33343d3fd38ff23e2b2ff53e000080bfba9dd33d0000803f00000000a2ff7f3f0000403f0000803f17d08f3c419dd23c1289094066093041312d1a40c80327becd1564bf33fad83e0c39003f2bc2e3becc113ebf0000803fce27033f0000803f000000007ab87a3f0000803e0000803f3d27cf3eb25ffb3d562fcd3fc47c3541ba23064031151cbfbe3a41bf60c2773e49305c3e3012e7beefb65dbf0000803fce27033f0000803f0000000010496f3f0000803e000000003d27cf3eb25ffb3d0c8efc3f54fb35411cf9bd3f638113bd9af734bf2cd634bf973f253fcded053f38730ebf0000803fce27033f0000803f00000000a3446d3f0000403f000000003d27cf3eb25ffb3d6d382140f68730410b0ce63f8a59ad3eb55c59bf56a0cfbe319cce3edf35053fbda940bf0000803fce27033f0000803f00000000f3c07a3f0000403f0000803f3d27cf3eb25ffb3d1289094066093041312d1a40e398cd3ed847c63efe75543ff267503ffd43873e696504bf000080bfce27033f0000803f0000000076dc7f3f0000803e0000803f3d27cf3eb25ffb3d562fcd3fc47c3541ba2306405881133d9af7343f2ed6343f973f253fcaed053f39730ebf000080bfce27033f0000803f00000000739a7a3f0000803e000000003d27cf3eb25ffb3d0c8efc3f54fb35411cf9bd3f32151c3fbd3a413f6cc277be4d305c3e2c12e7bef0b65dbf000080bfce27033f0000803f000000008b477f3f0000403f000000003d27cf3eb25ffb3d6d382140f68730410b0ce63f2a3a673f08badb3ee5e1223aa5f9b83dcc3441be22567abf000080bfce27033f0000803f00000000e9ab7f3f0000403f0000803f3d27cf3eb25ffb3d7ff8c73f4497fc40810b0d40271fa4be411010bfeb0e433ffc450dbec8a044bfd01420bf0000803fe0ae513f0000803f00000000c1fa793f0000803e0000803ffe9e383eea1eb63d4e9c813ff04909412a27f13fdf3631bf8e1d72be888c2e3f0cd8d6be0b0523bfdb9725bf0000803fe0ae513f0000803f000000001ab57b3f0000803e00000000fe9e383eea1eb63d4dc9853f08510341c254833f705127bf92c22dbf2871abbe5788f43ed177dabcd2cf60bf0000803fe0ae513f0000803f00000000829e6c3f0000403f00000000fe9e383eea1eb63d7e25cc3f74a5f0409a44ac3f4dd092becf1473bf2d2a02bea6ad4b3e20f8903dc33a7abf0000803fe0ae513f0000803f00000000c2266b3f0000403f0000803ffe9e383eea1eb63d7ff8c73f4497fc40810b0d405f395b3fd243733ed1c2ea3eeccd033f6ef6a5be4f2b4bbf000080bfe0ae513f0000803f00000000e07d7f3f0000803e0000803ffe9e383eea1eb63d4e9c813ff04909412a27f13f7151273f92c22d3f2871ab3e5788f43eef77dabcd2cf60bf000080bfe0ae513f0000803f000000008522693f0000803e00000000fe9e383eea1eb63d4dc9853f08510341c254833fdf36313f871d723e898c2ebf0cd8d6be0a0523bfdb9725bf000080bfe0ae513f0000803f00000000639b7a3f0000403f00000000fe9e383eea1eb63d7e25cc3f74a5f0409a44ac3fcae0633f6bce18be1d70dcbe0968e8be210dbfbe44244fbf000080bfe0ae513f0000803f00000000093a7c3f0000403f0000803ffe9e383eea1eb63d3e5df53f189adc40918e3c3fe1e4033f077214bf2b9121bf9c14c1befe04023f114546bf0000803fdd8b693e0000803f0000000095f4713f0000803e0000803fa906c63d3e5a893db117853f4be3ce402c6ba23f7a3e1b3e267c60bf658ce9be087b18bf1c11933eab0940bf0000803fdd8b693e0000803f00000000a652493f0000803e00000000a906c63d3e5a893df058ca3e0eb3e84015315b3fe5a5fbbef9b493bdc72d5ebfa2f1bcbebb7f6b3f36b9073e0000803fdd8b693e0000803f00000000cee1713f0000403f00000000a906c63d3e5a893dc9dba23fdb69f6409cd2a53e943341bdc3b8fd3d9ebd7dbffb0023bf0dc5423fe067003e0000803fdd8b693e0000803f000000003d4a7b3f0000403f0000803fa906c63d3e5a893d3e5df53f189adc40918e3c3f19fc4f3f6d03803eb8d6063fc75459bededd773f0b6a07be000080bfdd8b693e0000803f00000000a2fd7d3f0000803e0000803fa906c63d3e5a893db117853f4be3ce402c6ba23fe8a5fb3ecdb4933dc62d5e3fa5f1bcbeba7f6b3f2ab9073e000080bfdd8b693e0000803f0000000034cf7d3f0000803e00000000a906c63d3e5a893df058ca3e0eb3e84015315b3f833e1bbe267c603f5f8ce93e087b18bf2611933eaa0940bf000080bfdd8b693e0000803f000000008151723f0000403f00000000a906c63d3e5a893dc9dba23fdb69f6409cd2a53ef907803ed82a743f04a92a3e1b364dbf57d8993e9c5004bf000080bfdd8b693e0000803f0000000002be793f0000403f0000803fa906c63d3e5a893d4e65e4bf8ae91e40ba26e73f641b38bf96c231bfe64ccfbc1150203f30db29bfa09dd13e0000803f0e17233f0000803f00000000dd297f3f0000803e0000803fe6d8f73b6e1c793c626692bfbbe43940f238083fee5915bfd50223bf751001bf2040303f488f37bfae15df3d0000803f0e17233f0000803f00000000e7d9683f0000803e00000000e6d8f73b6e1c793cd4a2413eccbb22409c948a3ffa7fd23ee42268bf5932bfbdc0a64d3f64be9f3e8adc013f0000803f0e17233f0000803f00000000f2f25d3f0000403f00000000e6d8f73b6e1c793c432ae7be9bc007406ecf16402c241a3e57356ebfb1f8aa3eb70f713fb686733eeded733e0000803f0e17233f0000803f000000000b7b793f0000403f0000803fe6d8f73b6e1c793c4e65e4bf8ae91e40ba26e73fa18a11bf47c9273fdf91fe3e7fb4353f0c8cae3d9901333f000080bf0e17233f0000803f0000000036a67d3f0000803e0000803fe6d8f73b6e1c793c626692bfbbe43940f238083ffe7fd2bee422683f5732bf3dc1a64d3f5ebe9f3e8bdc013f000080bf0e17233f0000803f000000009d54703f0000803e00000000e6d8f73b6e1c793cd4a2413eccbb22409c948a3fef59153fd302233f7610013f2140303f488f37bfab15df3d000080bf0e17233f0000803f00000000991b703f0000403f00000000e6d8f73b6e1c793c432ae7be9bc007406ecf16409f339a3e0badd63eb03f5b3f4bab5b3f05cb02bfd17453bd000080bf0e17233f0000803f000000008a327e3f0000403f0000803fe6d8f73b6e1c793c5371bf3fab8803418abb0340a820cebeae20e2beca414d3fffaf2dbff456e3be75d315bf0000803f59b23c3d0000803f00000000486c7a3f0000803e0000803f6f83623ed9c7c53d4f80b03f634811412bd0f83fdece08bf9b51233d2b23583f13aa55bf40fc3abefa0805bf0000803f59b23c3d0000803f00000000c261763f0000803e000000006f83623ed9c7c53d0bf0833fc9d80e4114f7933fdcd879bfece51cbefdaf1ebe596c303e7636dbbdc2ad7abf0000803f59b23c3d0000803f000000008a03753f0000403f000000006f83623ed9c7c53d0fe1923f11190141fd9da23fdfe949bf734a1cbf938893bdff8690bc0cf70e3ed6737dbf0000803f59b23c3d0000803f000000002e73653f0000403f0000803f6f83623ed9c7c53d5371bf3fab8803418abb03406e0e6b3fd360afbe05c54b3eb9e25d3d5d30c7bea26c6bbf000080bf59b23c3d0000803f00000000c4c37e3f0000803e0000803f6f83623ed9c7c53d4f80b03f634811412bd0f83fdcd8793fece51c3e08b01e3e556c303e7836dbbdc2ad7abf000080bf59b23c3d0000803f00000000a0af7d3f0000803e000000006f83623ed9c7c53d0bf0833fc9d80e4114f7933fddce083fa05123bd2c2358bf12aa55bf3ffc3abefc0805bf000080bf59b23c3d0000803f0000000092ac7b3f0000403f000000006f83623ed9c7c53d0fe1923f11190141fd9da23fe334083f86ea02bf9cc12cbf601240bfbf53ad3daada27bf000080bf59b23c3d0000803f00000000a371703f0000403f0000803f6f83623ed9c7c53d0f49c83ecd05e6401dfb16be1119113fdeebbcbd2e9551bfa5401abf135f39bf31cfabbe0000803f6ea4b43e0000803f000000007d74783f0000803e0000803f1e51a73d01807c3da5e84c3ffeded940f2bf5c3ff84a583f427b93be96c9e6be1906cdbe603766bf701f34be0000803f6ea4b43e0000803f000000008d6b543f0000803e000000001e51a73d01807c3d0c7dffbdd124c440815f7b3f2bfd36bd83de70bfe4e5abbe24156fbfa5cfa3bd4165b23e0000803f6ea4b43e0000803f00000000af885c3f0000403f000000001e51a73d01807c3dbfb308bfa04bd04008e7e3bcfc2e58bec7c329bf87d537bf53c24cbf03359cbedd52043f0000803f6ea4b43e0000803f00000000caf0733f0000403f0000803f1e51a73d01807c3d0f49c83ecd05e6401dfb16be802c08bed4807b3f000e06be4d9f7dbf880d03be7e2c3c3d000080bf6ea4b43e0000803f00000000e67e7c3f0000803e0000803f1e51a73d01807c3da5e84c3ffeded940f2bf5c3f63fd363d84de703fe2e5ab3e24156fbfbbcfa3bd4065b23e000080bf6ea4b43e0000803f00000000cd3d603f0000803e000000001e51a73d01807c3d0c7dffbdd124c440815f7b3ff94a58bf3b7b933e94c9e63e1f06cdbe5e3766bf691f34be000080bf6ea4b43e0000803f00000000eb707b3f0000403f000000001e51a73d01807c3dbfb308bfa04bd04008e7e3bcf32f69bf0eb5d23e117bf8bc5cc7d2be32b666bff8a10a3e000080bf6ea4b43e0000803f0000000043f97f3f0000403f0000803f1e51a73d01807c3d2a6cfcbfe6cd84402c043d3f4b631abf63dff5be2c0e233f3d786f3bc3fb4b3f0fae1a3f0000803f4e06433f0000803f00000000e86a7e3f0000803e0000803feab4d33c5ff5043dbe8c2abf2c897040a169233f399923be664735bf4f12303f92e37e3e8933253fa1e3383f0000803f4e06433f0000803f00000000e470323f0000803e00000000eab4d33c5ff5043d981d86be2ef0a0408e32703f0e5c2c3eaf8aa53e03636e3f5a0c793e93df663f26d5b6be0000803f4e06433f0000803f00000000d68f5b3f0000403f00000000eab4d33c5ff5043d31adc8bf7e79ad408de6843fe0e1a1bee0efd73e688c593ff478033f3f49543fa9c361be0000803f4e06433f0000803f00000000f8457f3f0000403f0000803feab4d33c5ff5043d2a6cfcbfe6cd84402c043d3fa14d1cbf972c13bebc6047bf7a0d02ba52c47b3f897239be000080bf4e06433f0000803f00000000f38c7e3f0000803e0000803feab4d33c5ff5043dbe8c2abf2c897040a169233f115c2cbeb48aa5be02636ebf5c0c793e94df663f21d5b6be000080bf4e06433f0000803f00000000eda95a3f0000803e00000000eab4d33c5ff5043d981d86be2ef0a0408e32703f3d99233e6947353f4d1230bf95e37e3e8c33253f9ee3383f000080bf4e06433f0000803f000000003b03623f0000403f00000000eab4d33c5ff5043d31adc8bf7e79ad408de6843f89b6a5be801c423f7fe210bff088043fb280243fc599103f000080bf4e06433f0000803f0000000078b77d3f0000403f0000803feab4d33c5ff5043dbb920240652d07415cdeeb3fde9f433f6f2015bf2cd28dbebc86673ec9e2243f1a143bbf0000803f96e92e3e0000803f00000000efa6793f0000803e0000803ffe9e383eea1eb63d2333953f6da202412c53d53fe11ab63e099955bffd9ad7be8ea3ef3c6daaeb3e652563bf0000803f96e92e3e0000803f00000000f076513f0000803e00000000fe9e383eea1eb63d3979803feb4d0f414cd8983f3ebb273e27edd43dca227bbf1d56a2becd7c723f5a57423d0000803f96e92e3e0000803f0000000090a57c3f0000403f00000000fe9e383eea1eb63d8d6bf03fe3d813417c63af3fadab183f6abc733e714044bf5a5107bf6fce553fcd881bbe0000803f96e92e3e0000803f0000000081897e3f0000403f0000803ffe9e383eea1eb63dbb920240652d07415cdeeb3f15aa9e3e2926663de3f8723f8206d4bce2957f3fc57b4fbd000080bf96e92e3e0000803f0000000010ea7f3f0000803e0000803ffe9e383eea1eb63d2333953f6da202412c53d53f3bbb27be32edd4bdca227b3f1a56a2bece7c723f2357423d000080bf96e92e3e0000803f00000000b0b77e3f0000803e00000000fe9e383eea1eb63d3979803feb4d0f414cd8983fe01ab6be0a99553ff89ad73e67a3ef3c6daaeb3e652563bf000080bf96e92e3e0000803f00000000dabd783f0000403f00000000fe9e383eea1eb63d8d6bf03fe3d813417c63af3f6083113eee71603f1043eb3ef09e8dbeaf36f63e8efe54bf000080bf96e92e3e0000803f000000008e927b3f0000403f0000803ffe9e383eea1eb63d6330843f0ead12407e408abffad3f9bc924911bf45a252bf0cfe10bfcc25303f7340e8be0000803f7d6e143f0000803f00000000f5f27c3f0000803e0000803fa9439d3bdb473a3cbfb57e3e4bf0ed3fd0110f3ef6fda4be4cc44ebfb7cefcbec4d44abf0efc033f480aa7be0000803f7d6e143f0000803f0000000084453e3f0000803e00000000a9439d3bdb473a3cd3ecf4beeae74b409bd7123e3ef55abf9639293eb36cfbbef050eebbfb9f713f4e1da93e0000803f7d6e143f0000803f00000000ff8c733f0000403f00000000a9439d3bdb473a3cd9799c3ed29c6740c4c789bf7f47febe920a913e7a0752bf57468cbee882583f936eea3e0000803f7d6e143f0000803f000000001af57f3f0000403f0000803fa9439d3bdb473a3c6330843f0ead12407e408abf89ce7f3f4c45bcbba75c1d3d06f99d3b36ec7f3f4d62c53c000080bf7d6e143f0000803f00000000dfb17f3f0000803e0000803fa9439d3bdb473a3cbfb57e3e4bf0ed3fd0110f3e3ff55a3fb13929bead6cfb3e6054eebbfd9f713f451da93e000080bf7d6e143f0000803f00000000e221703f0000803e00000000a9439d3bdb473a3cd3ecf4beeae74b409bd7123eeafda43e50c44e3fb1cefc3ec2d44abf15fc033f3f0aa7be000080bf7d6e143f0000803f00000000cdd34f3f0000403f00000000a9439d3bdb473a3cd9799c3ed29c6740c4c789bf6379083f5756583f4609273d315d58bf80bc083fd180a2bc000080bf7d6e143f0000803f000000003319783f0000403f0000803fa9439d3bdb473a3cf3e04c3fe8831e4137460e406daa6cbf7fc5bd3e05c9b63db5bc84beff6748bf24ce103f0000803f8ef5623f0000803f0000000031f27f3f0000803e0000803f6f83623ed9c7c53d076b863f80201941a649ba3f4b1466bfa056573eb3fdc4be4d55aabe320d66bfd868923e0000803f8ef5623f0000803f00000000e2947e3f0000803e000000006f83623ed9c7c53d5a3e9f3f9e070d419ed2ec3f7c1b27bf50a63fbfa886ed3de09f333fc02c0abf3226ee3e0000803f8ef5623f0000803f000000003e5b593f0000403f000000006f83623ed9c7c53d9b877e3f066b1241b38a27402f9935bf6b91efbe9bf1063f84a4253f5b983abfab1c653e0000803f8ef5623f0000803f00000000ec657b3f0000403f0000803f6f83623ed9c7c53df3e04c3fe8831e4137460e40f053dd3ec966573f4508a63e3597fc3e5b8e05bf322e323f000080bf8ef5623f0000803f000000001d117d3f0000803e0000803f6f83623ed9c7c53d076b863f80201941a649ba3f7b1b273f50a63f3fa486edbde09f333fbf2c0abf3226ee3e000080bf8ef5623f0000803f00000000c588793f0000803e000000006f83623ed9c7c53d5a3e9f3f9e070d419ed2ec3f4c14663f925657beb2fdc43e5255aabe310d66bfd568923e000080bf8ef5623f0000803f00000000f46a713f0000403f000000006f83623ed9c7c53d9b877e3f066b1241b38a274037bb253f80573b3b9d1c433f722bd8bdfe717dbfe638bf3d000080bf8ef5623f0000803f000000007fed7f3f0000403f0000803f6f83623ed9c7c53d0a1aabbd1473844045201e40004e46be40d817bfaf0d483f3da4683f4e33d1be34efadbd0000803f4b53973e0000803f000000006eca7d3f0000803e0000803f17d08f3c419dd23c50413bbf3da678408eac9e3f0a82f3be052347bfc14cd23e753c403f232b1abfa1c18abe0000803f4b53973e0000803f0000000027746a3f0000803e0000000017d08f3c419dd23c2372063fe8597240623b193fce9e023f85e65abf03cbbcbd44533a3fc80bf93ea17df7be0000803f4b53973e0000803f00000000204b5b3f0000403f0000000017d08f3c419dd23c1928963fe94c8140ae31ea3f671e2b3fa72029bf6deeae3ecc38253fe7e2923e8c3a35bf0000803f4b53973e0000803f00000000c3717c3f0000403f0000803f17d08f3c419dd23c0a1aabbd1473844045201e407a5165bedfb7553f48bd003f3c57643fef5ac43eed3275be000080bf4b53973e0000803f0000000010ad7b3f0000803e0000803f17d08f3c419dd23c50413bbf3da678408eac9e3fcf9e02bf83e65a3f0bcbbc3d46533a3fc30bf93ea17df7be000080bf4b53973e0000803f00000000b45c6d3f0000803e0000000017d08f3c419dd23c2372063fe8597240623b193f0e82f33e0323473fc24cd2be763c403f212b1abfa3c18abe000080bf4b53973e0000803f00000000973d643f0000403f0000000017d08f3c419dd23c1928963fe94c8140ae31ea3f8b5d233f786f443f7636813dce85293fae5501bfb7ab0dbf000080bf4b53973e0000803f0000000027227b3f0000403f0000803f17d08f3c419dd23c
   m_CompressedMesh:
     m_Vertices:
       m_NumItems: 0
@@ -884,8 +5185,8 @@ Mesh:
       m_BitSize: 0
     m_UVInfo: 0
   m_LocalAABB:
-    m_Center: {x: -0.077427864, y: 7.371292, z: -0.30755773}
-    m_Extent: {x: 0.5748199, y: 7.371292, z: 0.99303865}
+    m_Center: {x: 0.32538784, y: 6.4114943, z: 0.50214297}
+    m_Extent: {x: 2.2974386, y: 7.3235006, z: 2.1156976}
   m_MeshUsageFlags: 0
   m_CookingOptions: 30
   m_BakedConvexCollisionMesh: 
@@ -906,6 +5207,11 @@ Mesh:
       m_LodBias: 0
     m_NumLevels: 1
     m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
     - serializedVersion: 2
       m_Levels:
       - serializedVersion: 1
