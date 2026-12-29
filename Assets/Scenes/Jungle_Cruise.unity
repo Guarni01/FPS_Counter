@@ -1529,7 +1529,6 @@ GameObject:
   - component: {fileID: 165190685}
   - component: {fileID: 165190684}
   - component: {fileID: 165190683}
-  - component: {fileID: 165190687}
   m_Layer: 0
   m_Name: Cube (1)
   m_TagString: Untagged
@@ -1630,38 +1629,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1568097106}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &165190687
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 165190682}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshSurface
-  m_SerializedVersion: 0
-  m_AgentTypeID: 0
-  m_CollectObjects: 0
-  m_Size: {x: 10, y: 10, z: 10}
-  m_Center: {x: 0, y: 2, z: 0}
-  m_LayerMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_UseGeometry: 0
-  m_DefaultArea: 0
-  m_GenerateLinks: 0
-  m_IgnoreNavMeshAgent: 1
-  m_IgnoreNavMeshObstacle: 1
-  m_OverrideTileSize: 0
-  m_TileSize: 256
-  m_OverrideVoxelSize: 0
-  m_VoxelSize: 0.16666667
-  m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: 809438f8b33266b41bf618fd80765c6e, type: 2}
-  m_BuildHeightMesh: 0
 --- !u!1 &165416670
 GameObject:
   m_ObjectHideFlags: 0
@@ -19287,15 +19254,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1824394405322961918, guid: 04b6fc668ec13174d9ef0b1def193e80, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 342.02298
+      value: 339.11
       objectReference: {fileID: 0}
     - target: {fileID: 1824394405322961918, guid: 04b6fc668ec13174d9ef0b1def193e80, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.5
+      value: 8.94
       objectReference: {fileID: 0}
     - target: {fileID: 1824394405322961918, guid: 04b6fc668ec13174d9ef0b1def193e80, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.529438
+      value: -4.55
       objectReference: {fileID: 0}
     - target: {fileID: 1824394405322961918, guid: 04b6fc668ec13174d9ef0b1def193e80, type: 3}
       propertyPath: m_LocalRotation.w
@@ -19371,7 +19338,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
@@ -19707,6 +19674,70 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 4.594878, y: 14.647001, z: 16.85}
   m_Center: {x: 0.3253841, y: 6.4114943, z: 0.50218123}
+--- !u!1 &2000336962
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2000336964}
+  - component: {fileID: 2000336963}
+  m_Layer: 0
+  m_Name: NavMeshManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2000336963
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2000336962}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshSurface
+  m_SerializedVersion: 0
+  m_AgentTypeID: 0
+  m_CollectObjects: 0
+  m_Size: {x: 10, y: 10, z: 10}
+  m_Center: {x: 0, y: 2, z: 0}
+  m_LayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_UseGeometry: 0
+  m_DefaultArea: 0
+  m_GenerateLinks: 0
+  m_IgnoreNavMeshAgent: 1
+  m_IgnoreNavMeshObstacle: 1
+  m_OverrideTileSize: 0
+  m_TileSize: 256
+  m_OverrideVoxelSize: 0
+  m_VoxelSize: 0.16666667
+  m_MinRegionArea: 2
+  m_NavMeshData: {fileID: 23800000, guid: b8a2c7fde0c15f6488b151509cd9d920, type: 2}
+  m_BuildHeightMesh: 0
+--- !u!4 &2000336964
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2000336962}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 282.28058, y: 13.05276, z: 208.3286}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &2001070888
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21426,3 +21457,4 @@ SceneRoots:
   - {fileID: 165416671}
   - {fileID: 1695034004}
   - {fileID: 1957379219}
+  - {fileID: 2000336964}
