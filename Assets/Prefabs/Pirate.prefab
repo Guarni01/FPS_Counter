@@ -171,7 +171,7 @@ MonoBehaviour:
   idleTime: 5
   attackDistance: 20
   maxVisionDistance: 80
-  minChasingHealth: 120
+  minChasingHealth: 60
   patrolPoints: []
   state: 0
 --- !u!195 &606527476847174209
