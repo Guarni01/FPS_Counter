@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: 58497540352040749}
   m_Layer: 0
   m_Name: Trolls
-  m_TagString: Damage
+  m_TagString: Troll
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -182,8 +182,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Troll
   Velocita: 5
-  ForzaSpintaPlayer: 20
-  ForzaSpintaTroll: 40
+  ForzaSpintaPlayer: 10
+  ForzaSpintaTroll: 20
   DurataStordimento: 5
 --- !u!1 &5448139853736710831
 GameObject:

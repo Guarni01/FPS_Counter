@@ -159,7 +159,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   healt: 100
-  bulletPrefab: {fileID: 5341742223406746680, guid: 9c3cddd6060b7cc4eadfb9cefcf6e7db, type: 3}
+  bulletPrefab: {fileID: 5341742223406746680, guid: ef9f032247043a34ea86e8e7b5b938e2, type: 3}
   bulletSpawnPoint: {fileID: 664808642439039962}
   muzzleFlash: {fileID: 3020946203683035557, guid: 64a4996c67b110448946b4c65e3a235a, type: 3}
   bloom: 0.75
